@@ -183,7 +183,7 @@
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
                                 <tr>
-                                    <td class="text-start">日英UI言語切り替え &amp; 設定自動保存<br><small class="text-white-50">([F2]キー切替 / settings.json自動保存)</small></td>
+                                    <td class="text-start">全16言語UI切り替え &amp; 設定自動保存<br><small class="text-white-50">(OS言語自動判定 / 2列ポップオーバー・[F2]・[Ctrl+L]即時切替 / settings.json自動保存)</small></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
@@ -379,6 +379,10 @@
                                         <td>生成するサイズをカンマ区切りで指定 (例: <code>16,32,48,256</code>)</td>
                                     </tr>
                                     <tr>
+                                        <td><code>-l, --lang &lt;コード&gt;</code></td>
+                                        <td>表示言語を一時指定 (<code>settings.json</code> 非変更。単体指定時はその言語でGUIを起動、CLI出力・ヘルプにも対応)</td>
+                                    </tr>
+                                    <tr>
                                         <td><code>-h, --help</code></td>
                                         <td>コマンドラインのヘルプを表示</td>
                                     </tr>
@@ -406,7 +410,10 @@ PinSharpICO.exe "D:\Images" --subfolder
 PinSharpICO.exe "icon.png" -s 16,32,48,256
 
 # 7. 元の画像形式のままサイズ別ファイルとして出力
-PinSharpICO.exe "icon.png" -f same -s 16,32,48,256</code></pre>
+PinSharpICO.exe "icon.png" -f same -s 16,32,48,256
+
+# 8. 表示言語を一時指定してGUI起動（CLI出力・ヘルプにも対応）
+PinSharpICO.exe --lang en</code></pre>
                     </div>
                 </section>
 
@@ -634,7 +641,18 @@ PinSharpICO.exe "icon.png" -f same -s 16,32,48,256</code></pre>
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-danger me-2">v26.11.28.0</span> <span class="text-white-50 small">2026.11.28</span>
+                                <span class="badge bg-danger me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">全16言語対応 ＆ 2列ポップオーバー言語メニュー・起動引数言語指定</strong>
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>対応言語を全16言語に拡大（Free / Pro共通）：英語・日本語に加え、中国語（簡体字・繁体字）、韓国語、スペイン語、ドイツ語、フランス語、ポルトガル語（ブラジル）、イタリア語、ロシア語、トルコ語、インドネシア語、ベトナム語、タイ語、ポーランド語に対応し、初回起動時は OS の表示言語を自動判定</li>
+                                        <li>ヘッダーの言語切り替えを2列ダークポップオーバーメニューに刷新し、画面を再生成せずチラつきなしで即時切り替えに対応（<code>[F2]</code> / <code>[Ctrl+L]</code> での順送り切り替えにも対応）</li>
+                                        <li>起動引数での言語指定（<code>-l, --lang &lt;コード&gt;</code>）を追加：<code>settings.json</code> を変更せずに任意の言語で CLI 出力・ヘルプ表示、または単体指定でその言語のまま GUI を起動可能</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="badge bg-secondary me-2">v26.11.28.0</span> <span class="text-white-50 small">2026.11.28</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">「元の拡張子 (サイズ別)」出力対応 &amp; 縮小アルゴリズム改善</strong>
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">
@@ -753,6 +771,7 @@ PinSharpICO.exe "icon.png" -f same -s 16,32,48,256</code></pre>
                                 <tr><th>出力サイズ</th><td>16〜256px（全11サイズ）</td></tr>
                                 <tr><th>形状マスク</th><td>四角 (Free)<br>四角・角丸・円形 (Pro)</td></tr>
                                 <tr><th>CLI実行</th><td>対応 (Pro)</td></tr>
+                                <tr><th>対応言語</th><td>全16言語（日・英・中・韓ほか）</td></tr>
                                 <tr><th>Runtime</th><td>不要（Native AOT）</td></tr>
                             </tbody>
                         </table>

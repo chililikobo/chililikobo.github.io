@@ -21,9 +21,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>PinSharp ICO</Program_Name>
-    <Program_Version>26.11.28.0</Program_Version>
+    <Program_Version>26.11.29.0</Program_Version>
     <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>28</Program_Release_Day>
+    <Program_Release_Day>29</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Cost_Other_CP />
@@ -32,8 +32,8 @@
     <Program_Release_Status>Minor Update</Program_Release_Status>
     <Program_Install_Support>No Install Support</Program_Install_Support>
     <Program_OS_Support>Win10,Win11</Program_OS_Support>
-    <Program_Language>English,Japanese</Program_Language>
-    <Program_Change_Info>Added "Same Format (Per Size)" output mode for Free &amp; Pro (GUI and Pro CLI -f / --format same), refined the perceptual downscaling engine for sharper micro-size clarity, and added output format persistence via settings.json.</Program_Change_Info>
+    <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean,Spanish,German,French,Portuguese,Italian,Russian,Turkish,Indonesian,Vietnamese,Thai,Polish</Program_Language>
+    <Program_Change_Info>Expanded UI language support to 16 languages (Free &amp; Pro) with automatic OS language detection, redesigned the language switcher into a 2-column dark popover with zero-flicker live updates ([F2] / [Ctrl+L]), and added the -l / --lang &lt;code&gt; command-line option for GUI launch and CLI output without modifying settings.json.</Program_Change_Info>
     <Program_Specific_Category>Graphics</Program_Specific_Category>
     <Program_Category_Class>Graphic Apps::Converters &amp; Optimizers</Program_Category_Class>
     <Program_System_Requirements>Windows 10/11 (64-bit x64)</Program_System_Requirements>
@@ -84,8 +84,8 @@ Save next to source, auto-create an 'icons/' subfolder, or choose a custom folde
 7. Headless Command Line Interface (Pro Edition)
 Run batch icon generation directly from Command Prompt, PowerShell, or local build scripts.
 
-8. Native AOT Compilation &amp; Portability
-Standalone portable app built with .NET 10 Native AOT. Zero registry impact and no runtime installation required.
+8. 16 Languages &amp; Native AOT Portability
+16 UI languages (OS auto-detect, popover menu, -l/--lang). Standalone .NET 10 Native AOT portable app; zero registry impact.
 
 Editions:
 - Free Edition: 100% free for personal &amp; commercial use (PNG input, ICO or per-size PNG output, 1 file at a time, square shape).

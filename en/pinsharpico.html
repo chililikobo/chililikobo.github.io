@@ -183,7 +183,7 @@
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
                                 <tr>
-                                    <td class="text-start">Bilingual UI &amp; Settings Persistence<br><small class="text-white-50">([F2] EN/JA toggle, auto-saves to settings.json)</small></td>
+                                    <td class="text-start">16-Language UI &amp; Settings Persistence<br><small class="text-white-50">(Auto OS detection / 2-column popover, [F2] &amp; [Ctrl+L] live switch / settings.json)</small></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
@@ -379,6 +379,10 @@
                                         <td>Comma-separated sizes (e.g., <code>16,32,48,256</code>)</td>
                                     </tr>
                                     <tr>
+                                        <td><code>-l, --lang &lt;code&gt;</code></td>
+                                        <td>Temporarily override display language without modifying <code>settings.json</code> (launches GUI in that language when passed alone; also applies to CLI output &amp; <code>--help</code>)</td>
+                                    </tr>
+                                    <tr>
                                         <td><code>-h, --help</code></td>
                                         <td>Display command-line help information</td>
                                     </tr>
@@ -406,7 +410,10 @@ PinSharpICO.exe "D:\Assets\Images" --subfolder
 PinSharpICO.exe "icon.png" -s 16,32,48,256
 
 # 7. Export each selected size as an individual image in the original format
-PinSharpICO.exe "icon.png" -f same -s 16,32,48,256</code></pre>
+PinSharpICO.exe "icon.png" -f same -s 16,32,48,256
+
+# 8. Launch GUI (or run CLI) temporarily in a specific language
+PinSharpICO.exe --lang ja</code></pre>
                     </div>
                 </section>
 
@@ -634,7 +641,18 @@ PinSharpICO.exe "icon.png" -f same -s 16,32,48,256</code></pre>
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-danger me-2">v26.11.28.0</span> <span class="text-white-50 small">2026.11.28</span>
+                                <span class="badge bg-danger me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">16-Language Support, 2-Column Popover Switcher &amp; CLI Language Option</strong>
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>Expanded UI language support to 16 languages (Free &amp; Pro): added Simplified Chinese (<code>zh-Hans</code>), Traditional Chinese (<code>zh-Hant</code>), Korean (<code>ko</code>), Spanish (<code>es</code>), German (<code>de</code>), French (<code>fr</code>), Brazilian Portuguese (<code>pt-BR</code>), Italian (<code>it</code>), Russian (<code>ru</code>), Turkish (<code>tr</code>), Indonesian (<code>id</code>), Vietnamese (<code>vi</code>), Thai (<code>th</code>), and Polish (<code>pl</code>) alongside English and Japanese, with automatic OS language detection on first launch</li>
+                                        <li>Redesigned the header language badge into a 2-column dark popover menu with zero-flicker live UI updates without reopening the window (<code>[F2]</code> / <code>[Ctrl+L]</code> quick-cycle also supported)</li>
+                                        <li>Added command-line language option (<code>-l, --lang &lt;code&gt;</code>) to temporarily launch the GUI (when passed alone) or output CLI messages and <code>--help</code> in any supported language without modifying <code>settings.json</code></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="badge bg-secondary me-2">v26.11.28.0</span> <span class="text-white-50 small">2026.11.28</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">"Same Format (Per Size)" Export &amp; Downscaling Engine Improvements</strong>
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">
@@ -753,6 +771,7 @@ PinSharpICO.exe "icon.png" -f same -s 16,32,48,256</code></pre>
                                 <tr><th>Output Sizes</th><td>16 to 256px (All 11 sizes)</td></tr>
                                 <tr><th>Shape Masks</th><td>Square (Free)<br>Square, Rounded, Circle (Pro)</td></tr>
                                 <tr><th>CLI Execution</th><td>Supported (Pro)</td></tr>
+                                <tr><th>Languages</th><td>16 Languages (EN, JA, ZH, KO, etc.)</td></tr>
                                 <tr><th>Runtime</th><td>None required (Native AOT)</td></tr>
                             </tbody>
                         </table>
