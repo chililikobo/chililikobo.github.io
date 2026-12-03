@@ -108,7 +108,7 @@
                     <div class="row g-4">
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-bullseye text-accent me-2"></i>Extreme Downscaling Clarity</h3>
-                            <p class="small text-white-75 mb-0">Retains high contrast and vibrant edge intensity for delicate outlines and slits even at micro-pixel dimensions.</p>
+                            <p class="small text-white-75 mb-0">Keeps fine outlines, text, and tight slits crisp at 16×16 to 32×32—eliminating gray bleed on white backgrounds while keeping curves and gradients smooth.</p>
                         </div>
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-box-arrow-in-down text-accent me-2"></i>Drag-and-Drop Auto Saving</h3>
@@ -173,7 +173,7 @@
                                     <td><i class="bi bi-check-circle-fill text-success me-1"></i>Yes (All 11 sizes)</td>
                                 </tr>
                                 <tr>
-                                    <td class="text-start">Ultra-Sharp Small-Size Scaling<br><small class="text-white-50">(Edge preservation & zero halo on 16×16 / 24×24)</small></td>
+                                    <td class="text-start">Ultra-Sharp Small-Size Scaling<br><small class="text-white-50">(16–32px edge clarity, clean light backgrounds &amp; 11-size mirror symmetry)</small></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
@@ -599,7 +599,7 @@ PinSharpICO.exe --lang ja</code></pre>
                             </h3>
                             <div id="faq-c7" class="accordion-collapse collapse" aria-labelledby="faq-h7" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Standard image scaling algorithms (Bilinear, Bicubic, Lanczos) average surrounding pixel values, which washes out thin 1px white lines and narrow black gaps into muddy gray. PinSharp ICO incorporates specialized edge-preservation filtering and mathematical boundary clamping to eliminate halos and keep contrast vivid down to 16×16px.
+                                    <strong>A.</strong> Standard image scaling algorithms (Bilinear, Bicubic, Lanczos) average surrounding pixel values, which washes out thin 1px white lines and narrow black gaps into muddy gray. PinSharp ICO incorporates specialized edge-preservation filtering and mathematical boundary clamping to eliminate halos and keep contrast vivid down to 16×16px on both transparent and white/light backgrounds, while preserving smooth curves and gradients.
                                 </div>
                             </div>
                         </div>
@@ -613,7 +613,7 @@ PinSharpICO.exe --lang ja</code></pre>
                             </h3>
                             <div id="faq-c8" class="accordion-collapse collapse" aria-labelledby="faq-h8" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> As an independently developed executable, Windows SmartScreen may present a blue prompt on the very first launch. Simply click <strong>"More info"</strong> and then click <strong>"Run anyway"</strong>. The software is thoroughly verified clean on VirusTotal (0/66 detections).
+                                    <strong>A.</strong> As an independently developed executable, Windows SmartScreen may present a blue prompt on the very first launch. Simply click <strong>"More info"</strong> and then click <strong>"Run anyway"</strong>. The software is thoroughly verified clean on VirusTotal (0/67 detections).
                                 </div>
                             </div>
                         </div>
@@ -641,7 +641,18 @@ PinSharpICO.exe --lang ja</code></pre>
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-danger me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
+                                <span class="badge bg-danger me-2">v26.12.2.0</span> <span class="text-white-50 small">2026.12.02</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">Major Upgrade to Small-Size Engine, Clean White Backgrounds &amp; Exact Mirror Symmetry</strong>
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>Overhauled the ultra-sharp downscaling engine for tiny sizes (16×16, 20×20, 24×24, and 32×32; Free &amp; Pro): keeps fine wireframes, tight slits, and crisp straight borders open and high-contrast while keeping circular rims, rounded curves, soft drop shadows, and photographic gradients smooth and natural</li>
+                                        <li>Eliminated gray smudges and pale edge tinting on flat white and light-colored backgrounds, delivering transparent-cutout clarity while preserving subtle light-toned details and crisp JPEG borders</li>
+                                        <li>Refined subpixel sampling and multi-stage precision across downscaling, near-scale resizing, and upscaling so symmetric designs maintain exact mirror symmetry across all 11 sizes (16px to 256px)</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="badge bg-secondary me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">16-Language Support, 2-Column Popover Switcher &amp; CLI Language Option</strong>
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">

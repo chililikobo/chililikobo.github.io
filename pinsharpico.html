@@ -108,7 +108,7 @@
                     <div class="row g-4">
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-bullseye text-accent me-2"></i>極小特化の鮮鋭化設計</h3>
-                            <p class="small text-white-75 mb-0">16×16や24×24などの極小化でも、細い枠線や文字、微小な隙間が背景に埋もれずパキッと浮かび上がります。</p>
+                            <p class="small text-white-75 mb-0">16×16〜32×32の極小〜小サイズでも細い枠線や文字・隙間をパキッと際立たせつつ、白背景のにじみ防止と曲線・グラデーションの滑らかさを両立します。</p>
                         </div>
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-box-arrow-in-down text-accent me-2"></i>ドラッグ＆ドロップ全自動保存</h3>
@@ -173,7 +173,7 @@
                                     <td><i class="bi bi-check-circle-fill text-success me-1"></i>全11サイズ</td>
                                 </tr>
                                 <tr>
-                                    <td class="text-start">極小サイズ高鮮明処理<br><small class="text-white-50">(16×16 / 24×24のエッジ保護・ハロー防止)</small></td>
+                                    <td class="text-start">極小サイズ高鮮明処理<br><small class="text-white-50">(16〜32pxのエッジ保護・白背景にじみ防止・全11サイズ対称性維持)</small></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
@@ -599,7 +599,7 @@ PinSharpICO.exe --lang en</code></pre>
                             </h3>
                             <div id="faq-c7" class="accordion-collapse collapse" aria-labelledby="faq-h7" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> 一般的な画像編集ソフトの汎用縮小（バイリニアやバイキュービック等）は、平均化処理によって細い線や微小なスリットのコントラストを薄いグレーに沈めてしまいます。PinSharp ICOは極小アイコン専用のエッジ保護アルゴリズムと白フチ浮き（ハロー）を防ぐ数学的クランプ処理を施すため、16×16pxでも鮮明なコントラストが維持されます。
+                                    <strong>A.</strong> 一般的な画像編集ソフトの汎用縮小（バイリニアやバイキュービック等）は、平均化処理によって細い線や微小なスリットのコントラストを薄いグレーに沈めてしまいます。PinSharp ICOは極小アイコン専用のエッジ保護アルゴリズムと白フチ浮き（ハロー）を防ぐ数学的クランプ処理を施すため、透過画像はもちろん白背景のアイコンでも、曲線やグラデーションの滑らかさを保ったまま16×16pxまで鮮明なコントラストが維持されます。
                                 </div>
                             </div>
                         </div>
@@ -641,7 +641,18 @@ PinSharpICO.exe --lang en</code></pre>
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-danger me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
+                                <span class="badge bg-danger me-2">v26.12.2.0</span> <span class="text-white-50 small">2026.12.02</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">極小サイズ高鮮明化エンジン大幅刷新 ＆ 白背景にじみ解消・全11サイズ対称性向上</strong>
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>極小〜小サイズ（16×16 / 20×20 / 24×24 / 32×32）向け縮小アルゴリズムを大幅刷新（Free / Pro共通）：極細の枠線・文字・狭いスリットの抜け感と直線のキレを引き上げつつ、円形・曲線の滑らかなアンチエイリアスやソフトな影、写真・グラデーションの自然な階調を両立</li>
+                                        <li>白背景・明色単色背景のにじみ・くすみを解消：隙間のグレー濁りや境界の色薄まりを抑え、淡い色のパーツや JPEG 画像の輪郭も含めて透過アイコンと同等のクリアな仕上がりを実現</li>
+                                        <li>全11サイズ（16〜256px）の縮小・近等倍縮小・拡大における演算精度とサブピクセル集約を見直し、左右・上下・斜め対称なデザインの美しいバランスを全サイズで厳密に維持</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="badge bg-secondary me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">全16言語対応 ＆ 2列ポップオーバー言語メニュー・起動引数言語指定</strong>
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">
