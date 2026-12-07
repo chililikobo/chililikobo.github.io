@@ -103,6 +103,19 @@
                 <!-- Show top 5 announcements (older items are placed in the accordion below) -->
                 <div class="accordion-item bg-dark text-white">
                     <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-25">
+                            <span class="text-accent fw-bold me-3">2026.12.08</span> Robocopy Scheduler v26.12.8.0 Update
+                        </button>
+                    </h2>
+                    <div id="info-item-25" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                        <div class="accordion-body text-white-50 border-top border-secondary small">
+                            Added multilingual UI support for 16 languages with automatic OS language detection and instant switching in General Settings. Also added folder path safety validations to prevent infinite-loop copies and accidental parent folder deletion in Mirror (/MIR) mode, enhanced the [Full Copy] preset with /DCOPY:DAT, improved Task Scheduler auto-start priority to normal (5), and strengthened sleep/resume schedule handling and corrupted-file recovery.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-dark text-white">
+                    <h2 class="accordion-header border-top border-secondary">
                         <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-24">
                             <span class="text-accent fw-bold me-3">2026.12.02</span> PinSharp ICO v26.12.2.0 Update
                         </button>
@@ -153,19 +166,6 @@
                     </div>
                 </div>
 
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header border-top border-secondary">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-20">
-                            <span class="text-accent fw-bold me-3">2026.11.27</span> Simple Stats v26.11.27.0 Update
-                        </button>
-                    </h2>
-                    <div id="info-item-20" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            Fixed Ghost Overlay occasionally dropping behind windows (window switches, Win+D, DPI changes) and fixed per-monitor Fullscreen Auto-Pause to temporarily hide/restore during fullscreen apps (stays visible on other monitors). Added 2-per-row multi-drive wrapping in Compact Mini and polished Pure Wallpaper full transparency.
-                        </div>
-                    </div>
-                </div>
-
                 <!-- Older Announcements (Items older than the top 5 are stored in this accordion) -->
                 <div class="accordion-item bg-dark text-white border-top border-secondary">
                     <h3 class="accordion-header" id="olderInfoHeading">
@@ -177,6 +177,19 @@
                         <div class="accordion accordion-flush" id="olderInfoAccordion">
 
                             <div class="accordion-item bg-dark text-white">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-20">
+                                        <span class="text-accent fw-bold me-3">2026.11.27</span> Simple Stats v26.11.27.0 Update
+                                    </button>
+                                </h3>
+                                <div id="info-item-20" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                    <div class="accordion-body text-white-50 border-top border-secondary small">
+                                        Fixed Ghost Overlay occasionally dropping behind windows (window switches, Win+D, DPI changes) and fixed per-monitor Fullscreen Auto-Pause to temporarily hide/restore during fullscreen apps (stays visible on other monitors). Added 2-per-row multi-drive wrapping in Compact Mini and polished Pure Wallpaper full transparency.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item bg-dark text-white border-top border-secondary">
                                 <h3 class="accordion-header">
                                     <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-19">
                                         <span class="text-accent fw-bold me-3">2026.11.26</span> Simple Stats v26.11.26.0 Update

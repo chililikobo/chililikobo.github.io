@@ -88,7 +88,7 @@
                     <p class="lead fw-bold text-accent mb-3">"The full power of Robocopy, made simple with an intuitive GUI and scheduling."</p>
                     <p class="text-white-75 mb-4">Robocopy Scheduler is an intuitive GUI frontend and scheduler management tool for Windows Robocopy. Without memorizing complicated command-line parameters, you can easily configure mirror syncs (/MIR), multithreading (/MT), and SMB compression (/COMPRESS) right within an elegant interface to run automated background backups seamlessly.</p>
 
-                    <!-- 4 Feature Highlights Grid -->
+                    <!-- 6 Feature Highlights Grid -->
                     <div class="row g-4">
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-sliders text-accent me-2"></i>Intuitive GUI & Advanced Options</h3>
@@ -105,6 +105,14 @@
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-bell text-accent me-2"></i>External Webhooks & CSV Logs</h3>
                             <p class="small text-white-75 mb-0">Automatically send backup notifications to Slack Webhooks or ntfy.sh. Includes real-time log viewer and CSV export functionality.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h3 class="h6 fw-bold text-white"><i class="bi bi-translate text-accent me-2"></i>Multilingual UI (16 Languages)</h3>
+                            <p class="small text-white-75 mb-0">Supports 16 languages including English, Japanese, Chinese (Simplified &amp; Traditional), Korean, and major European/Asian languages with automatic OS language detection and instant switching.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-check text-accent me-2"></i>Path Safety &amp; High Reliability</h3>
+                            <p class="small text-white-75 mb-0">Built-in folder path validation prevents infinite-loop copying and accidental parent folder deletion in Mirror (/MIR) mode, backed by automatic corrupted-file recovery and sleep/resume resilience.</p>
                         </div>
                     </div>
                 </section>
@@ -169,6 +177,11 @@
                                 </tr>
                                 <tr>
                                     <td class="text-start">Sleep prevention & system tray background service</td>
+                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td class="text-start">Multilingual UI (16 Languages)<br><small class="text-white-50">(Auto OS language detection &amp; instant switching in Global Settings)</small></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
@@ -287,7 +300,7 @@
                             </div>
                             <div class="screenshot-description">
                                 <h4 class="h6 fw-bold text-accent"><i class="bi bi-gear me-1"></i>Global Settings (Notifications & Resident)</h4>
-                                <p class="text-white-75 small mb-0">Configure auto-start, sleep prevention, and Slack Webhook / ntfy.sh notification destinations.</p>
+                                <p class="text-white-75 small mb-0">Configure auto-start, sleep prevention, instant UI language switching (16 languages), and Slack Webhook / ntfy.sh notification destinations.</p>
                             </div>
                         </div>
                     </div>
@@ -334,7 +347,7 @@
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
                                     <strong>A.</strong> Yes, it is completely safe. As an indie PC utility without an expensive corporate EV certificate, Windows SmartScreen presents this initial advisory dialog for new executables.<br>
                                     To launch, click <strong>"More info"</strong> and select <strong>"Run anyway"</strong>.<br>
-                                    Additionally, the binary is thoroughly verified clean on VirusTotal with 0/59 detections (<a href="https://www.virustotal.com/gui/file/7f0d97b6e058bdba79bbab743f21f992abcca0e7bf4751404440cafb54de20d4" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/59)</a>).
+                                    Additionally, the binary is thoroughly verified clean on VirusTotal with 0/66 detections (<a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/66)</a>).
                                 </div>
                             </div>
                         </div>
@@ -404,7 +417,7 @@
                                     <i class="bi bi-question-circle text-accent me-2"></i>Q. Robocopy logs exit codes—how does the app determine whether a backup succeeded or failed?
                                 </button>
                             </h3>
-                            <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h6" data-bs-parent="#faqAccordion">
+                            <div id="faq-c6" class="accordion-collapse collapse" aria-labelledby="faq-h6" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
                                     <strong>A.</strong> Robocopy returns exit codes in bitmask format. Values <strong>0 to 7</strong> indicate successful syncs (including warnings for mismatched timestamps or extra files in target), whereas exit codes <strong>8 or higher</strong> indicate failed copies or critical errors, triggering error log highlights and external webhook alerts.
                                 </div>
@@ -448,7 +461,19 @@
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
+                                <span class="badge bg-accent me-2">v26.12.8.0</span> <span class="text-white-50 small">2026.12.08</span>
+                                <div class="mt-1 ps-1 text-white-75 small">
+                                    Added multilingual UI support for 16 languages (English, Japanese, Simplified &amp; Traditional Chinese, Korean, Spanish, German, French, Portuguese (Brazil), Italian, Russian, Turkish, Indonesian, Vietnamese, Thai, and Polish) with automatic OS language detection and instant switching<br>
+                                    Added folder path safety validations to prevent infinite-loop copying and accidental parent folder deletion in Mirror (/MIR) mode<br>
+                                    Enhanced [Full Copy] preset to preserve directory timestamps and attributes (/DCOPY:DAT)<br>
+                                    Improved Windows Task Scheduler auto-start task priority from background (7) to normal (5)<br>
+                                    Improved schedule handling after sleep/resume or system clock changes, and enhanced data file recovery and input validations<br>
+                                    UI/UX improvements, localization layout refinements, bug fixes, and general stability enhancements
+                                </div>
+                            </li>
+
+                            <li class="changelog-item mt-3">
+                                <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
                                 <div class="mt-1 ps-1 text-white-75 small">
                                     Added 14-day free trial feature for corporate environments (evaluate Pro features)<br>
                                     Added "Discard Settings" button in General Settings<br>
@@ -591,6 +616,7 @@
                             <tbody>
                                 <tr><th>OS</th><td>Windows 10 / Windows 11<br>Windows Server 2016 to 2025</td></tr>
                                 <tr><th>Arch</th><td>64-bit (x64)</td></tr>
+                                <tr><th>Languages</th><td>16 Languages (EN, JA, ZH, KO, etc.)</td></tr>
                                 <tr><th>Runtime</th><td>None (.NET 10 Native AOT)</td></tr>
                             </tbody>
                         </table>
