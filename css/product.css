@@ -462,7 +462,8 @@
 .product-page #demo,
 .product-page #pro-plans,
 .product-page section[id],
-.product-page div[id] {
+.product-page div[id],
+.product-page .accordion-header[id] {
     scroll-margin-top: 125px;
 }
 

@@ -38,6 +38,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // --- 5. サイドバー法的リンクの自動生成 ---
     initSidebarLegalLinks();
+
+    // --- 6. FAQ アンカーリンク時の自動展開＆スムーズスクロール ---
+    initFaqAnchorScroll();
 });
 
 // --- ヘッダーのリンクを英語対応にする ---
@@ -394,6 +397,48 @@ function initProPlansScroll() {
 
     if (window.location.hash === '#pro-plans') {
         setTimeout(scrollToProPlans, 200);
+    }
+}
+
+// ==========================================
+// 共通 FAQ アンカーリンク時の自動展開＆スクロール
+// ==========================================
+function initFaqAnchorScroll() {
+    function openAndScrollFaq(hash, e) {
+        if (!hash || !hash.startsWith('#faq-')) return;
+        const headerEl = document.querySelector(hash);
+        if (!headerEl || !headerEl.classList.contains('accordion-header')) return;
+
+        if (e) e.preventDefault();
+
+        const btn = headerEl.querySelector('[data-bs-target]');
+        const collapseSelector = btn ? btn.getAttribute('data-bs-target') : null;
+        const collapseEl = collapseSelector ? document.querySelector(collapseSelector) : null;
+
+        const scrollToHeader = () => {
+            headerEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        };
+
+        if (collapseEl && typeof bootstrap !== 'undefined' && !collapseEl.classList.contains('show')) {
+            collapseEl.addEventListener('shown.bs.collapse', scrollToHeader, { once: true });
+            bootstrap.Collapse.getOrCreateInstance(collapseEl, { toggle: false }).show();
+        }
+
+        scrollToHeader();
+
+        try {
+            history.replaceState(null, null, hash);
+        } catch (_) {}
+    }
+
+    document.querySelectorAll('a[href^="#faq-"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            openAndScrollFaq(this.getAttribute('href'), e);
+        });
+    });
+
+    if (window.location.hash && window.location.hash.startsWith('#faq-')) {
+        setTimeout(() => openAndScrollFaq(window.location.hash), 200);
     }
 }
 

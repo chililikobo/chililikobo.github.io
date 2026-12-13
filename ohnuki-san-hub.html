@@ -129,7 +129,7 @@
                         </div>
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-lock text-accent me-2"></i>オフライン完結・外部送信ゼロ</h3>
-                            <p class="small text-white-75 mb-0"><code>OhnukiSan.exe</code> は外部通信ゼロ。資産データの外部送信もなく安全に運用できます。</p>
+                            <p class="small text-white-75 mb-0"><code>OhnukiSan.exe</code> は外部通信ゼロ。資産データの外部送信もなく安全に運用できます（<a href="#faq-h-location" class="text-accent text-decoration-none">Windows 位置情報履歴について</a>）。</p>
                         </div>
                     </div>
                 </section>
@@ -486,6 +486,21 @@
                             <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
                                     <strong>A.</strong> 送信されません。<code>OhnukiSan.exe</code> は外部通信を行わず、Hub の外部通信も Pro ライセンス認証・検証時の Gumroad API のみです（最大30日間のオフライン猶予に対応）。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item bg-dark border-secondary border-top">
+                            <h3 class="accordion-header" id="faq-h-location">
+                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-location" aria-expanded="false" aria-controls="faq-c-location">
+                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Windows の「位置情報」アクセス履歴に OhnukiSan が記録されるのはなぜですか？
+                                </button>
+                            </h3>
+                            <div id="faq-c-location" class="accordion-collapse collapse" aria-labelledby="faq-h-location" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white-75 small border-top border-secondary">
+                                    <strong>A.</strong> <code>OhnukiSan.exe</code> が GPS 座標や住所などの<strong>物理的な位置情報を取得・外部送信することは一切ありません</strong>のでご安心ください。<br>
+                                    Windows 11（バージョン 24H2 以降）のプライバシー仕様により、現在接続中の Wi-Fi の状態・電波強度・周波数帯・チャネル等を確認するための Windows 標準 Wi-Fi API（<code>wlanapi.dll</code>）の呼び出しが OS 側で位置情報アクセスとして扱われるため、Windows の「設定 ＞ プライバシーとセキュリティ ＞ 位置情報」に <code>OhnukiSan</code> のアクセス履歴が記録される場合があります。<br>
+                                    なお、Windows の位置情報設定が<strong>オフの環境でもエラーにならず安全に動作</strong>します（保存済み Wi-Fi プロファイルは引き続き取得され、現在接続中の無線詳細のみ省略されます）。
                                 </div>
                             </div>
                         </div>

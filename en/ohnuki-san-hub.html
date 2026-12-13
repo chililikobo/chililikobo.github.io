@@ -129,7 +129,7 @@
                         </div>
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-lock text-accent me-2"></i>100% Local &amp; Offline-Safe</h3>
-                            <p class="small text-white-75 mb-0"><code>OhnukiSan.exe</code> makes zero network requests, and inventory data never leaves your PC.</p>
+                            <p class="small text-white-75 mb-0"><code>OhnukiSan.exe</code> makes zero network requests, and inventory data never leaves your PC (<a href="#faq-h-location" class="text-accent text-decoration-none">About Windows Location log</a>).</p>
                         </div>
                     </div>
                 </section>
@@ -486,6 +486,21 @@
                             <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
                                     <strong>A.</strong> Never. <code>OhnukiSan.exe</code> performs zero network communication, and Hub only contacts the Gumroad API for Pro license activation/verification (with a 30-day offline grace period).
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item bg-dark border-secondary border-top">
+                            <h3 class="accordion-header" id="faq-h-location">
+                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-location" aria-expanded="false" aria-controls="faq-c-location">
+                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Why does OhnukiSan appear in Windows "Location" access history?
+                                </button>
+                            </h3>
+                            <div id="faq-c-location" class="accordion-collapse collapse" aria-labelledby="faq-h-location" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-white-75 small border-top border-secondary">
+                                    <strong>A.</strong> Rest assured—<code>OhnukiSan.exe</code> <strong>never collects or transmits physical location data</strong> (such as GPS coordinates or addresses).<br>
+                                    Due to Windows 11 (version 24H2 and later) privacy specifications, calling Windows standard Wi-Fi APIs (<code>wlanapi.dll</code>) to check active Wi-Fi connection status, signal quality, frequency band, and channel is classified by the OS as location access, so <code>OhnukiSan</code> may appear under <strong>Settings &gt; Privacy &amp; security &gt; Location</strong>.<br>
+                                    Even if Windows Location services are turned <strong>OFF</strong>, <code>OhnukiSan.exe</code> completes safely without errors (saved Wi-Fi profiles are still collected; only active wireless link details are omitted).
                                 </div>
                             </div>
                         </div>
