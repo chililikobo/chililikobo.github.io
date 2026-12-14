@@ -103,6 +103,19 @@
                 <!-- Show top 5 announcements (older items are placed in the accordion below) -->
                 <div class="accordion-item bg-dark text-white">
                     <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-26">
+                            <span class="text-accent fw-bold me-3">2026.12.15</span> Ohnuki-san Hub v26.12.15.0 Update
+                        </button>
+                    </h2>
+                    <div id="info-item-26" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                        <div class="accordion-body text-white-50 border-top border-secondary small">
+                            Bundled OhnukiSan.exe v26.12.15.0 and added 17-language localization across Hub UI, the scanner, and generated HTML reports (automatic OS language detection, sidebar and in-report language switching, and --lang &lt;Code&gt; CLI option with --lang-en / --lang-ja compatibility). Also updated licensing guidance (1 license per management PC and license.dat carry-over on updates), terms, and FAQ for Windows 11 24H2+ Location access history, and improved localized adapter/Wi-Fi/VPN detection, SYSTEM profile resolution, international date parsing, HTML report exports, and UI language-switch cleanup.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-dark text-white">
+                    <h2 class="accordion-header border-top border-secondary">
                         <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-25">
                             <span class="text-accent fw-bold me-3">2026.12.08</span> Robocopy Scheduler v26.12.8.0 Update
                         </button>
@@ -153,19 +166,6 @@
                     </div>
                 </div>
 
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header border-top border-secondary">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-21">
-                            <span class="text-accent fw-bold me-3">2026.11.28</span> PinSharp ICO v26.11.28.0 Update
-                        </button>
-                    </h2>
-                    <div id="info-item-21" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            Added "Same Format (Per Size)" export mode (Free &amp; Pro) to save each selected size in its original file format (auto-organized into {name}_{ext}/ for multiple sizes; supported in both GUI and Pro CLI via -f, --format same). Refined the downscaling engine for sharper micro-size clarity and added automatic output format persistence.
-                        </div>
-                    </div>
-                </div>
-
                 <!-- Older Announcements (Items older than the top 5 are stored in this accordion) -->
                 <div class="accordion-item bg-dark text-white border-top border-secondary">
                     <h3 class="accordion-header" id="olderInfoHeading">
@@ -177,6 +177,19 @@
                         <div class="accordion accordion-flush" id="olderInfoAccordion">
 
                             <div class="accordion-item bg-dark text-white">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-21">
+                                        <span class="text-accent fw-bold me-3">2026.11.28</span> PinSharp ICO v26.11.28.0 Update
+                                    </button>
+                                </h3>
+                                <div id="info-item-21" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                    <div class="accordion-body text-white-50 border-top border-secondary small">
+                                        Added "Same Format (Per Size)" export mode (Free &amp; Pro) to save each selected size in its original file format (auto-organized into {name}_{ext}/ for multiple sizes; supported in both GUI and Pro CLI via -f, --format same). Refined the downscaling engine for sharper micro-size clarity and added automatic output format persistence.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item bg-dark text-white border-top border-secondary">
                                 <h3 class="accordion-header">
                                     <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-20">
                                         <span class="text-accent fw-bold me-3">2026.11.27</span> Simple Stats v26.11.27.0 Update

@@ -21,19 +21,19 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Ohnuki-san Hub</Program_Name>
-    <Program_Version>26.11.22.0</Program_Version>
-    <Program_Release_Month>11</Program_Release_Month>
-    <Program_Release_Day>22</Program_Release_Day>
+    <Program_Version>26.12.15.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>15</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Cost_Other_CP />
     <Program_Cost_Other>Pro License: $7 USD / month ($49 USD / year / Lifetime $99 USD Special Offer, Reg. $119)</Program_Cost_Other>
     <Program_Type>Freeware</Program_Type>
-    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Release_Status>Minor Update</Program_Release_Status>
     <Program_Install_Support>No Install Support</Program_Install_Support>
     <Program_OS_Support>Win10,Win11,WinServer</Program_OS_Support>
-    <Program_Language>English,Japanese</Program_Language>
-    <Program_Change_Info>Initial release of Ohnuki-san Hub (with bundled OhnukiSan.exe v26.11.22.0): Analytics Dashboard, Create Scanner, Pro License management, and Quick Guide.</Program_Change_Info>
+    <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean,German,French,Spanish,Portuguese,Italian,Dutch,Polish,Turkish,Russian,Vietnamese,Thai,Indonesian</Program_Language>
+    <Program_Change_Info>Bundled OhnukiSan.exe v26.12.15.0, added 17-language localization across Hub UI, scanner, and HTML reports with OS auto-detection and --lang CLI option, updated licensing/FAQ including Windows 11 24H2+ Location access history guidance, and improved multi-locale, SYSTEM profile, date-parsing, and report/UI stability.</Program_Change_Info>
     <Program_Specific_Category>Utilities</Program_Specific_Category>
     <Program_Category_Class>System Utilities::System Analysis</Program_Category_Class>
     <Program_System_Requirements>Windows 10, Windows 11, or Windows Server (64-bit x64)</Program_System_Requirements>
@@ -66,7 +66,7 @@ Key Features:
 - Unlimited Excel CSV Export: Export inventory data to UTF-8 (BOM) CSV files with zero device or row limits.
 - Free &amp; Pro Audits: Collect hardware, OS, storage, network, security, users/groups, apps, updates, printers, and paths in Free mode; unlock Share/NTFS ACLs, VPN, Proxy, Routing, Event Logs, AD/Entra ID, Services, Tasks, and PnP in Pro.
 - Local &amp; Offline Security: Inventory stays local with zero OhnukiSan.exe network requests. Licensed Hubs use machine-bound AES-256-GCM and 30-day offline grace.
-- Sample Demo &amp; Bilingual UI: Test with "Try with 5 Sample PCs". Supports EN/JP (--lang-en / --lang-ja) with no .NET required.
+- Sample Demo &amp; 17-Language UI: Test with "Try with 5 Sample PCs". Supports 17 languages across Hub, scanner, and HTML reports (--lang &lt;Code&gt;, backward compatible with --lang-en / --lang-ja) with no .NET required.
 
 Editions:
 - Hub &amp; Standard (Free): 100% free with unlimited Analytics, CSV export, Free scanner export, and a 24h one-shot Pro Trial (Trial stamp).

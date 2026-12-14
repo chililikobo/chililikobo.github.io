@@ -81,7 +81,7 @@
                     </a>
                     <span class="text-secondary">|</span>
                     <a href="#how-to-use" class="text-accent text-decoration-none">
-                        <i class="bi bi-diagram-3 me-1"></i>3ステップの使い方 ↓
+                        <i class="bi bi-diagram-3 me-1"></i>構成図・3ステップの使い方 ↓
                     </a>
                 </div>
             </div>
@@ -113,7 +113,7 @@
                         </span>
                     </div>
 
-                    <!-- 特徴 4選グリッド -->
+                    <!-- 特徴 6選グリッド -->
                     <div class="row g-4">
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-box-seam text-accent me-2"></i>調査ツールをワンクリック作成</h3>
@@ -130,6 +130,14 @@
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-lock text-accent me-2"></i>オフライン完結・外部送信ゼロ</h3>
                             <p class="small text-white-75 mb-0"><code>OhnukiSan.exe</code> は外部通信ゼロ。資産データの外部送信もなく安全に運用できます（<a href="#faq-h-location" class="text-accent text-decoration-none">Windows 位置情報履歴について</a>）。</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h3 class="h6 fw-bold text-white"><i class="bi bi-translate text-accent me-2"></i>17言語マルチリンガル対応</h3>
+                            <p class="small text-white-75 mb-0">Hub UI・スキャナー（<code>OhnukiSan.exe</code>）・生成済み HTML レポートのすべてが 17 言語に対応。OS 言語自動判定、サイドバー／レポート内での即時切替、<code>--lang &lt;Code&gt;</code> 起動引数にも対応しています。</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-check text-accent me-2"></i>ワンショット保護 ＆ 柔軟な運用設計</h3>
+                            <p class="small text-white-75 mb-0">管理 PC の <code>license.dat</code> は端末固有 AES-256-GCM 暗号化＋最大 30 日オフライン猶予に対応。現場用トークンの有効期限設定や実行後の自動削除・本体自己削除も選べます。</p>
                         </div>
                     </div>
                 </section>
@@ -171,6 +179,11 @@
                                 </tr>
                                 <tr>
                                     <td class="text-start">基本情報<br><small class="text-white-50">ハード・OS・空き容量・ネットワーク・セキュリティ・ソフト・更新</small></td>
+                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <td class="text-start">17言語マルチリンガル対応<br><small class="text-white-50">Hub UI・スキャナー・生成済み HTML レポート（OS言語自動判定・即時切替・<code>--lang</code> 対応）</small></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
@@ -388,9 +401,9 @@
                     </div>
                 </section>
 
-                <!-- 5. 3ステップの使い方 -->
+                <!-- 5. 仕組み・3ステップの使い方 -->
                 <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">使い方（3ステップ）</h2>
+                    <h2 class="section-title">仕組み・使い方（3ステップ）</h2>
                     <div class="card-custom text-center">
                         <div class="row g-4">
                             <div class="col-md-4">
@@ -410,6 +423,98 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- 役割・全体構成図 -->
+                    <div class="card-custom arch-diagram mt-4">
+                        <h3 class="h6 fw-bold text-white mb-3 text-center">
+                            <i class="bi bi-diagram-3 text-accent me-2"></i>Hub（親機）とスキャナー（現場）の役割・データの流れ
+                        </h3>
+                        <div class="arch-flow">
+                            <!-- Zone 1: Admin PC -->
+                            <div class="arch-zone arch-zone-admin">
+                                <div class="arch-zone-title text-accent">
+                                    <span class="text-nowrap"><i class="bi bi-pc-display me-1"></i>【親機】管理用 PC</span>
+                                </div>
+                                <div class="arch-node">
+                                    <div class="fw-bold text-white small">Ohnuki-san Hub</div>
+                                    <div class="text-white-50" style="font-size: 0.72rem;"><code>OhnukiHub.exe</code></div>
+                                </div>
+                                <div class="arch-inner-arrow">
+                                    <i class="bi bi-arrow-down me-1 text-accent"></i>一括集計
+                                </div>
+                                <div class="arch-node">
+                                    <div class="fw-bold text-white small">集計ダッシュボード</div>
+                                    <div class="text-white-75" style="font-size: 0.72rem;">＆ Excel用 CSV出力</div>
+                                </div>
+                                <div class="arch-inner-arrow">
+                                    <i class="bi bi-arrow-down-up me-1 text-secondary"></i>オンライン認証<br><span class="text-white-50">（Pro利用時のみ）</span>
+                                </div>
+                                <div class="arch-node-sub">
+                                    <div class="fw-bold text-white-75" style="font-size: 0.75rem;">Gumroad API</div>
+                                    <div class="text-white-50" style="font-size: 0.7rem;">最大30日オフライン猶予</div>
+                                </div>
+                            </div>
+
+                            <!-- Connector 1 -->
+                            <div class="arch-connector">
+                                <span class="arch-step-pill">1</span>
+                                <span class="text-white-75 fw-bold arch-conn-label" style="font-size: 0.72rem;">調査ツール作成</span>
+                                <i class="bi bi-arrow-right text-accent fs-5 arch-arrow-desktop"></i>
+                                <i class="bi bi-arrow-down text-accent fs-5 arch-arrow-mobile"></i>
+                            </div>
+
+                            <!-- Zone 2: Portable Media -->
+                            <div class="arch-zone arch-zone-media">
+                                <div class="arch-zone-title text-white-75">
+                                    <span class="text-nowrap"><i class="bi bi-usb-drive me-1"></i>持ち出し・配布媒体</span>
+                                </div>
+                                <div class="arch-node my-auto">
+                                    <div class="fw-bold text-white small mb-1">ZIP / USBメモリ<br>共有フォルダ</div>
+                                    <div class="text-white-75" style="font-size: 0.72rem;">
+                                        <code>OhnukiSan.exe</code><br>
+                                        <span class="text-white-50">＋ 任意で <code>ohnuki-pro.dat</code></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Connector 2 -->
+                            <div class="arch-connector">
+                                <span class="arch-step-pill">2</span>
+                                <span class="text-white-75 fw-bold arch-conn-label" style="font-size: 0.72rem;">対象PCで実行</span>
+                                <i class="bi bi-arrow-right text-accent fs-5 arch-arrow-desktop"></i>
+                                <i class="bi bi-arrow-down text-accent fs-5 arch-arrow-mobile"></i>
+                            </div>
+
+                            <!-- Zone 3: Target PCs -->
+                            <div class="arch-zone arch-zone-target">
+                                <div class="arch-zone-title text-success">
+                                    <span class="text-nowrap"><i class="bi bi-laptop me-1"></i>【現場】調査対象 PC</span>
+                                    <span class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-50 text-nowrap" style="font-size: 0.65rem;">完全オフライン</span>
+                                </div>
+                                <div class="arch-node">
+                                    <div class="fw-bold text-white small"><span class="text-nowrap">Ohnuki-san</span> <span class="text-nowrap">スキャナー</span></div>
+                                    <div class="text-white-50" style="font-size: 0.72rem;"><code>OhnukiSan.exe</code><br>外部通信ゼロ</div>
+                                </div>
+                                <div class="arch-inner-arrow">
+                                    <i class="bi bi-arrow-down me-1 text-success"></i>自動生成
+                                </div>
+                                <div class="arch-node">
+                                    <div class="fw-bold text-white small">HTML レポート</div>
+                                    <div class="text-white-75" style="font-size: 0.72rem;">単一ファイル</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Return Flow 3 -->
+                        <div class="arch-return-bar small">
+                            <span class="arch-step-pill">3</span>
+                            <i class="bi bi-arrow-return-left text-accent"></i>
+                            <span class="text-white-75">
+                                HTML レポートを回収し、管理用 PC の <strong class="text-white">Ohnuki-san Hub</strong> にドラッグ＆ドロップして一括集計・CSV出力
+                            </span>
+                        </div>
+                    </div>
+
                     <p class="small text-white-50 text-center mt-3 mb-0">
                         <i class="bi bi-stars me-1 text-accent"></i> 「サンプル5台で体験する」から、手元にレポートがなくてもすぐ試せます。
                     </p>
@@ -513,7 +618,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です（フォルダ削除でアンインストール完了）。SmartScreen が表示された場合は<strong>「詳細情報」→「実行」</strong>で起動できます。UI 言語は OS に合わせて自動切替（<code>--lang-ja</code> / <code>--lang-en</code> も可）します。
+                                    <strong>A.</strong> Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です（フォルダ削除でアンインストール完了）。SmartScreen が表示された場合は<strong>「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/e3bf2a7e946de897a9fcb560085a3b125a806b73fa8c31e55f4e943e82377f82?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/66)</a>）。UI 言語は OS に合わせて全 17 言語から自動判定され、サイドバー・HTML レポート内・起動引数（<code>--lang &lt;Code&gt;</code>、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）で切り替えられます。
                                 </div>
                             </div>
                         </div>
@@ -541,7 +646,19 @@
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.11.22.0</span> <span class="text-white-50 small">2026.11.22</span>
+                                <span class="badge bg-accent me-2">v26.12.15.0</span> <span class="text-white-50 small">2026.12.15</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">17言語マルチリンガル対応・多言語環境改善</strong>（内蔵スキャナー v26.12.15.0 同梱）
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>Hub UI・<code>OhnukiSan.exe</code>・生成済み HTML レポートを 17 言語（<code>en</code>, <code>ja</code>, <code>zh-Hans</code>, <code>zh-Hant</code>, <code>ko</code>, <code>de</code>, <code>fr</code>, <code>es</code>, <code>pt-BR</code>, <code>it</code>, <code>nl</code>, <code>pl</code>, <code>tr</code>, <code>ru</code>, <code>vi</code>, <code>th</code>, <code>id</code>）に対応（OS 言語自動判定・サイドバー言語ピッカー・HTML レポート内言語切替・<code>--lang &lt;Code&gt;</code> 起動引数追加、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）</li>
+                                        <li>ライセンス案内・FAQ・利用規約を更新（1ライセンス1管理PC の原則およびアップデート時の <code>license.dat</code> 引き継ぎ案内を明記、Windows 11 24H2 以降の Wi-Fi API 呼び出しに伴う位置情報アクセス履歴についての FAQ を追加）</li>
+                                        <li>各国語 Windows での仮想ネットワークアダプタ／Wi-Fi 状態／VPN 判定改善、および <code>SYSTEM</code> 権限実行時のユーザープロファイル・シェルフォルダ・環境変数解決を改善</li>
+                                        <li>HTML レポートの Markdown / CSV 出力および CLI 言語指定反映の改善、非グレゴリオ暦を含む国際日時パース対応、言語切替時の UI メッセージ残留やエラー表示のローカライズ修正を実施</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item mt-3">
+                                <span class="badge bg-secondary me-2">v26.11.22.0</span> <span class="text-white-50 small">2026.11.22</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">Ohnuki-san Hub 初版リリース</strong>（内蔵スキャナー v26.11.22.0 同梱）
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">
@@ -654,7 +771,7 @@
                                 <tr><th>Arch</th><td>64bit (x64)</td></tr>
                                 <tr><th>Runtime</th><td>不要 (Native AOT)</td></tr>
                                 <tr><th>出力</th><td>HTML / UTF-8 (BOM付) CSV</td></tr>
-                                <tr><th>言語</th><td>日本語 / English</td></tr>
+                                <tr><th>言語</th><td>全17言語（日・英・中・韓ほか）</td></tr>
                             </tbody>
                         </table>
                         <p class="small text-white-50 mt-3 mb-0">
