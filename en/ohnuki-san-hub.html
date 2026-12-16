@@ -618,7 +618,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Compiled with Native AOT—no .NET Runtime or registry edits required (delete the folder to uninstall). If SmartScreen appears on first launch, click <strong>"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/e3bf2a7e946de897a9fcb560085a3b125a806b73fa8c31e55f4e943e82377f82?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/66)</a>). The UI automatically detects your OS language across 17 supported languages and can be switched anytime in the sidebar, inside HTML reports, or via <code>--lang &lt;Code&gt;</code> (backward compatible with <code>--lang-en</code> / <code>--lang-ja</code>).
+                                    <strong>A.</strong> Compiled with Native AOT—no .NET Runtime or registry edits required (delete the folder to uninstall). If SmartScreen appears on first launch, click <strong>"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/758b0ae50b96bbf0069d90eb81cb219e6c9af760c79b3cf4741609610980be1a?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/66)</a>). The UI automatically detects your OS language across 17 supported languages and can be switched anytime in the sidebar, inside HTML reports, or via <code>--lang &lt;Code&gt;</code> (backward compatible with <code>--lang-en</code> / <code>--lang-ja</code>).
                                 </div>
                             </div>
                         </div>
@@ -646,7 +646,17 @@
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.12.15.0</span> <span class="text-white-50 small">2026.12.15</span>
+                                <span class="badge bg-accent me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">Network Summary &amp; CSV Export Fix</strong> (bundled <code>OhnukiSan.exe</code> v26.12.16.0)
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>Fixed an issue on dual-stack (IPv4/IPv6) network adapters where an IPv6 prefix length (such as <code>64</code>) could be output as the subnet mask in Hub Analytics, CSV export, and HTML report summaries</li>
+                                        <li>Aligned primary IP address, subnet mask, default gateway, and DNS server extraction consistently to the same IP address family</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item mt-3">
+                                <span class="badge bg-secondary me-2">v26.12.15.0</span> <span class="text-white-50 small">2026.12.15</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">17-Language Localization &amp; Multi-Locale Improvements</strong> (bundled <code>OhnukiSan.exe</code> v26.12.15.0)
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">

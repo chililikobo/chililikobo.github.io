@@ -103,6 +103,19 @@
                 <!-- Show top 5 announcements (older items are placed in the accordion below) -->
                 <div class="accordion-item bg-dark text-white">
                     <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-27">
+                            <span class="text-accent fw-bold me-3">2026.12.16</span> Ohnuki-san Hub v26.12.16.0 Update
+                        </button>
+                    </h2>
+                    <div id="info-item-27" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                        <div class="accordion-body text-white-50 border-top border-secondary small">
+                            Bundled OhnukiSan.exe v26.12.16.0. Fixed an issue on dual-stack (IPv4/IPv6) network adapters where an IPv6 prefix length (such as 64) could be output as the subnet mask in Hub Analytics, CSV export, and HTML report summaries; primary IP address, subnet mask, default gateway, and DNS servers are now consistently aligned to the same IP family.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item bg-dark text-white">
+                    <h2 class="accordion-header border-top border-secondary">
                         <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-26">
                             <span class="text-accent fw-bold me-3">2026.12.15</span> Ohnuki-san Hub v26.12.15.0 Update
                         </button>
@@ -153,19 +166,6 @@
                     </div>
                 </div>
 
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header border-top border-secondary">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-22">
-                            <span class="text-accent fw-bold me-3">2026.11.28</span> Simple Stats v26.11.28.0 Update
-                        </button>
-                    </h2>
-                    <div id="info-item-22" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            Added vendor-neutral, zero-dependency real-time GPU telemetry via native DXGI &amp; D3DKMT APIs (GPU utilization, 60s sparklines, Dedicated VRAM / Shared GPU memory, temperature, and model across NVIDIA, AMD &amp; Intel). Integrated across all 3 layouts (including Compact Mini's 5-gauge bar), 4 themes, 1-click copy, full snapshot report, and tray tooltip, with smart multi-GPU handling and hybrid laptop D3cold sleep protection.
-                        </div>
-                    </div>
-                </div>
-
                 <!-- Older Announcements (Items older than the top 5 are stored in this accordion) -->
                 <div class="accordion-item bg-dark text-white border-top border-secondary">
                     <h3 class="accordion-header" id="olderInfoHeading">
@@ -177,6 +177,19 @@
                         <div class="accordion accordion-flush" id="olderInfoAccordion">
 
                             <div class="accordion-item bg-dark text-white">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-22">
+                                        <span class="text-accent fw-bold me-3">2026.11.28</span> Simple Stats v26.11.28.0 Update
+                                    </button>
+                                </h3>
+                                <div id="info-item-22" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                    <div class="accordion-body text-white-50 border-top border-secondary small">
+                                        Added vendor-neutral, zero-dependency real-time GPU telemetry via native DXGI &amp; D3DKMT APIs (GPU utilization, 60s sparklines, Dedicated VRAM / Shared GPU memory, temperature, and model across NVIDIA, AMD &amp; Intel). Integrated across all 3 layouts (including Compact Mini's 5-gauge bar), 4 themes, 1-click copy, full snapshot report, and tray tooltip, with smart multi-GPU handling and hybrid laptop D3cold sleep protection.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item bg-dark text-white border-top border-secondary">
                                 <h3 class="accordion-header">
                                     <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-21">
                                         <span class="text-accent fw-bold me-3">2026.11.28</span> PinSharp ICO v26.11.28.0 Update

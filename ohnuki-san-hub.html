@@ -618,7 +618,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です（フォルダ削除でアンインストール完了）。SmartScreen が表示された場合は<strong>「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/e3bf2a7e946de897a9fcb560085a3b125a806b73fa8c31e55f4e943e82377f82?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/66)</a>）。UI 言語は OS に合わせて全 17 言語から自動判定され、サイドバー・HTML レポート内・起動引数（<code>--lang &lt;Code&gt;</code>、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）で切り替えられます。
+                                    <strong>A.</strong> Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です（フォルダ削除でアンインストール完了）。SmartScreen が表示された場合は<strong>「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/758b0ae50b96bbf0069d90eb81cb219e6c9af760c79b3cf4741609610980be1a?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/66)</a>）。UI 言語は OS に合わせて全 17 言語から自動判定され、サイドバー・HTML レポート内・起動引数（<code>--lang &lt;Code&gt;</code>、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）で切り替えられます。
                                 </div>
                             </div>
                         </div>
@@ -646,7 +646,17 @@
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.12.15.0</span> <span class="text-white-50 small">2026.12.15</span>
+                                <span class="badge bg-accent me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">ネットワーク概要・CSV 出力の不具合修正</strong>（内蔵スキャナー v26.12.16.0 同梱）
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>IPv4 / IPv6 混在環境において、Hub の集計表示・CSV 出力・HTML レポート概要で IPv6 プレフィックス長（<code>64</code> 等）がサブネットマスクとして出力される不具合を修正</li>
+                                        <li>主 IP アドレスのアドレスファミリに合わせて、サブネットマスク・デフォルトゲートウェイ・DNS サーバーが一貫して抽出・出力されるよう改善</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item mt-3">
+                                <span class="badge bg-secondary me-2">v26.12.15.0</span> <span class="text-white-50 small">2026.12.15</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">17言語マルチリンガル対応・多言語環境改善</strong>（内蔵スキャナー v26.12.15.0 同梱）
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">
