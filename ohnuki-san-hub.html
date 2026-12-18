@@ -618,7 +618,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です（フォルダ削除でアンインストール完了）。SmartScreen が表示された場合は<strong>「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/055c27a644565fd7cb0a38fbf251e5f46f327a5cf5747bf8f1d46b78db2967a6?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/65)</a>）。UI 言語は OS に合わせて全 17 言語から自動判定され、サイドバー・HTML レポート内・起動引数（<code>--lang &lt;Code&gt;</code>、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）で切り替えられます。
+                                    <strong>A.</strong> Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です（フォルダ削除でアンインストール完了）。SmartScreen が表示された場合は<strong>「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/471fe436e676d4dfb333fe9d998bcc26800a83b8cadd100fbc382a286e699ea5?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/64)</a>）。UI 言語は OS に合わせて全 17 言語から自動判定され、サイドバー・HTML レポート内・起動引数（<code>--lang &lt;Code&gt;</code>、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）で切り替えられます。
                                 </div>
                             </div>
                         </div>
@@ -646,7 +646,17 @@
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
+                                <span class="badge bg-accent me-2">v26.12.18.0</span> <span class="text-white-50 small">2026.12.18</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">OneDrive Web での HTML レポート表示不具合を修正</strong>（内蔵スキャナー v26.12.18.0 同梱）
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>生成された HTML レポートを OneDrive Web 上で開いた際に画面が真っ白になる原因となっていた <code>&lt;script&gt;</code> ブロック内の生の <code>&lt;!--</code> 出力を解消</li>
+                                        <li>Markdown エクスポート処理および埋め込み JSON スクリプトのエスケープを強化（Markdown エクスポート時の復元機能は従来通り維持）</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item mt-3">
+                                <span class="badge bg-secondary me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">ネットワーク概要・CSV 出力の不具合修正</strong>（内蔵スキャナー v26.12.16.0 同梱）
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">

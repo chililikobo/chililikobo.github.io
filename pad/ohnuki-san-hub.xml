@@ -21,9 +21,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Ohnuki-san Hub</Program_Name>
-    <Program_Version>26.12.16.0</Program_Version>
+    <Program_Version>26.12.18.0</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>16</Program_Release_Day>
+    <Program_Release_Day>18</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Cost_Other_CP />
@@ -33,7 +33,7 @@
     <Program_Install_Support>No Install Support</Program_Install_Support>
     <Program_OS_Support>Win10,Win11,WinServer</Program_OS_Support>
     <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean,German,French,Spanish,Portuguese,Italian,Dutch,Polish,Turkish,Russian,Vietnamese,Thai,Indonesian</Program_Language>
-    <Program_Change_Info>Bundled OhnukiSan.exe v26.12.16.0 and fixed an issue on dual-stack (IPv4/IPv6) network adapters where an IPv6 prefix length (such as 64) could be output as the subnet mask in Hub Analytics, CSV export, and HTML report summaries; primary IP address, subnet mask, default gateway, and DNS servers are now consistently aligned to the same IP family.</Program_Change_Info>
+    <Program_Change_Info>Bundled OhnukiSan.exe v26.12.18.0 and fixed an issue where generated HTML reports rendered as a blank page when opened on OneDrive Web by preventing raw &lt;!-- sequences inside &lt;script&gt; blocks, and hardened embedded script JSON escaping while preserving full Markdown export restoration.</Program_Change_Info>
     <Program_Specific_Category>Utilities</Program_Specific_Category>
     <Program_Category_Class>System Utilities::System Analysis</Program_Category_Class>
     <Program_System_Requirements>Windows 10, Windows 11, or Windows Server (64-bit x64)</Program_System_Requirements>

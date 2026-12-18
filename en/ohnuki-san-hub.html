@@ -618,7 +618,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Compiled with Native AOT—no .NET Runtime or registry edits required (delete the folder to uninstall). If SmartScreen appears on first launch, click <strong>"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/055c27a644565fd7cb0a38fbf251e5f46f327a5cf5747bf8f1d46b78db2967a6?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/65)</a>). The UI automatically detects your OS language across 17 supported languages and can be switched anytime in the sidebar, inside HTML reports, or via <code>--lang &lt;Code&gt;</code> (backward compatible with <code>--lang-en</code> / <code>--lang-ja</code>).
+                                    <strong>A.</strong> Compiled with Native AOT—no .NET Runtime or registry edits required (delete the folder to uninstall). If SmartScreen appears on first launch, click <strong>"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/471fe436e676d4dfb333fe9d998bcc26800a83b8cadd100fbc382a286e699ea5?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/64)</a>). The UI automatically detects your OS language across 17 supported languages and can be switched anytime in the sidebar, inside HTML reports, or via <code>--lang &lt;Code&gt;</code> (backward compatible with <code>--lang-en</code> / <code>--lang-ja</code>).
                                 </div>
                             </div>
                         </div>
@@ -646,7 +646,17 @@
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
+                                <span class="badge bg-accent me-2">v26.12.18.0</span> <span class="text-white-50 small">2026.12.18</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">OneDrive Web HTML Report Preview Fix</strong> (bundled <code>OhnukiSan.exe</code> v26.12.18.0)
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>Fixed an issue where generated HTML reports rendered as a blank page when opened on OneDrive Web by preventing raw <code>&lt;!--</code> sequences from appearing inside <code>&lt;script&gt;</code> blocks</li>
+                                        <li>Updated the Markdown export script and hardened embedded script JSON escaping while preserving full Markdown export restoration</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item mt-3">
+                                <span class="badge bg-secondary me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">Network Summary &amp; CSV Export Fix</strong> (bundled <code>OhnukiSan.exe</code> v26.12.16.0)
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">
