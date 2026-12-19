@@ -5,6 +5,7 @@ plugins:
 exclude:
   - template-product.html
   - .vs
+  - .agents
 
 defaults:
   - scope:
