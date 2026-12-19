@@ -9,11 +9,27 @@
     border-bottom: 1px solid var(--border-dark);
 }
 
+.hero-lockup {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.hero-symbol {
+    width: 140px;
+    height: 140px;
+    display: block;
+    border-radius: 0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
 .hero-logo {
-    max-width: 600px;
+    max-width: 420px;
+    width: 100%;
     height: auto;
     filter: drop-shadow(0 0 10px rgba(220, 53, 69, 0.2));
-    margin-bottom: 10px;
 }
 
 .hero-brand-sub {
@@ -67,8 +83,18 @@
 
 /* スマホ対応 */
 @media (max-width: 768px) {
+    .hero-lockup {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .hero-symbol {
+        width: 96px;
+        height: 96px;
+    }
+
     .hero-logo {
-        max-width: 300px;
+        max-width: 260px;
     }
 }
 

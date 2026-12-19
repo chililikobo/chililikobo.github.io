@@ -76,10 +76,22 @@ html[lang="en"] body {
 
 /* ロゴ画像の設定 */
 .brand-logo {
-    height: 60px;
+    height: 56px;
+    width: 56px;
+    vertical-align: middle;
+    border-radius: 0;
+    transition: 0.3s ease; /* transition に ease を足すとより滑らかに */
+}
+
+.brand-wordmark {
+    height: 44px;
     width: auto;
     vertical-align: middle;
-    transition: 0.3s ease; /* transition に ease を足すとより滑らかに */
+    transition: 0.3s ease;
+}
+
+.navbar-brand:hover .brand-wordmark {
+    opacity: 0.8;
 }
 
 /* ロゴホバー時の演出 */
@@ -171,6 +183,18 @@ footer ul.list-inline a {
 footer .list-inline-item {
     margin-left: 1rem !important;
     margin-right: 1rem !important;
+}
+
+/* フッター サブマーク（ilili） */
+.footer-submark img {
+    width: 28px;
+    height: 28px;
+    opacity: 0.75;
+    transition: opacity 0.3s ease;
+}
+
+.footer-submark img:hover {
+    opacity: 1;
 }
 
 /* コピーライト（small クラス用） */
