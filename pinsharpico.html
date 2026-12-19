@@ -108,7 +108,7 @@
                     <div class="row g-4">
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-bullseye text-accent me-2"></i>極小特化の鮮鋭化設計</h3>
-                            <p class="small text-white-75 mb-0">16×16〜32×32の極小〜小サイズでも細い枠線や文字・隙間をパキッと際立たせつつ、白背景のにじみ防止と曲線・グラデーションの滑らかさを両立します。</p>
+                            <p class="small text-white-75 mb-0">16〜32pxの文字・細線ロゴや狭い隙間をパキッと際立たせ、32〜64pxの細線幅均一化・直線エッジ引き締めや色滲み抑制にも対応。白背景のにじみ防止と曲線・グラデーションの滑らかさを両立します。</p>
                         </div>
                         <div class="col-md-6">
                             <h3 class="h6 fw-bold text-white"><i class="bi bi-box-arrow-in-down text-accent me-2"></i>ドラッグ＆ドロップ全自動保存</h3>
@@ -173,7 +173,7 @@
                                     <td><i class="bi bi-check-circle-fill text-success me-1"></i>全11サイズ</td>
                                 </tr>
                                 <tr>
-                                    <td class="text-start">極小サイズ高鮮明処理<br><small class="text-white-50">(16〜32pxのエッジ保護・白背景にじみ防止・全11サイズ対称性維持)</small></td>
+                                    <td class="text-start">極小サイズ高鮮明処理<br><small class="text-white-50">(16〜32px文字・細線強化 / 32〜64px細線幅均一化 / 色滲み・白背景にじみ防止 / 全11サイズ対称性維持)</small></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                     <td><i class="bi bi-check-circle-fill text-success"></i></td>
                                 </tr>
@@ -613,7 +613,7 @@ PinSharpICO.exe --lang en</code></pre>
                             </h3>
                             <div id="faq-c8" class="accordion-collapse collapse" aria-labelledby="faq-h8" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> 個人開発による配布ファイルのため、初回起動時にWindows SmartScreenの警告画面が表示される場合があります。アプリを起動するには、画面上の<strong>「詳細情報」</strong>をクリックし、次に現れる<strong>「実行」</strong>ボタンを選択してください。
+                                    <strong>A.</strong> 個人開発による配布ファイルのため、初回起動時にWindows SmartScreenの警告画面が表示される場合があります。アプリを起動するには、画面上の<strong>「詳細情報」</strong>をクリックし、次に現れる<strong>「実行」</strong>ボタンを選択してください（<a href="https://www.virustotal.com/gui/file/5324e635e120a6c26a4e398da9b9f15e560f9a286df1e8b91ec39e5265573224" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/64)</a>）。
                                 </div>
                             </div>
                         </div>
@@ -641,7 +641,18 @@ PinSharpICO.exe --lang en</code></pre>
                     <div class="card-custom">
                         <ul class="changelog-list mb-0">
                             <li class="changelog-item">
-                                <span class="badge bg-danger me-2">v26.12.2.0</span> <span class="text-white-50 small">2026.12.02</span>
+                                <span class="badge bg-danger me-2">v26.12.20.0</span> <span class="text-white-50 small">2026.12.20</span>
+                                <div class="mt-2 ps-1 text-white-75 small">
+                                    <strong class="text-white">16〜32px文字・細線ロゴ再現性強化 ＆ 32〜64px細線幅エネルギー保存・色滲み抑制</strong>
+                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                        <li>16〜32px の文字・細線ロゴ再現性を強化（Free / Pro共通）：独立した文字の幹・点・狭い隙間・T字接合部に対するシーム集約と直線連続スムージング、エッジ端点補正を強化し、曲線の滑らかさを保ちながら視認性と抜け感を向上</li>
+                                        <li>32〜64px の細線幅エネルギー保存と直線エッジ引き締めを導入：2セルを跨ぐ細線・極細線の幅エネルギー保存（不透明・透過切り抜き両対応）と直線エッジ引き締めにより、2px肥大・1px痩せ・2セル割れボケを抑えて均一で引き締まった輪郭を実現</li>
+                                        <li>無彩色×有彩色の2色境界保護により文字フチやロゴ輪郭の不自然な色滲みを抑制したほか、内部ライブラリを最新化して動作の安定性を向上</li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="changelog-item">
+                                <span class="badge bg-secondary me-2">v26.12.2.0</span> <span class="text-white-50 small">2026.12.02</span>
                                 <div class="mt-2 ps-1 text-white-75 small">
                                     <strong class="text-white">極小サイズ高鮮明化エンジン大幅刷新 ＆ 白背景にじみ解消・全11サイズ対称性向上</strong>
                                     <ul class="mb-0 mt-1 ps-3 text-white-75">
