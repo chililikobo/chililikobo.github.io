@@ -1,0 +1,155 @@
+# chilili kobo (ちりり工房 / chililikobo) — Full Product Reference
+
+Official Website: https://chililikobo.github.io/ (JP) | https://chililikobo.github.io/en/ (EN)  
+GitHub: https://github.com/chililikobo  
+Contact: chilili.kobo@gmail.com  
+Last Updated: 2026-12-21
+
+All tools are built by chilili kobo, focusing on zero-install portability, zero registry footprint, fast native startup (.NET 10 Native AOT), and transparent security (VirusTotal scan reports published on product pages).
+
+---
+
+## 1. ClickCapture (v26.11.7.0)
+- **URL (JP)**: https://chililikobo.github.io/clickcapture.html
+- **URL (EN)**: https://chililikobo.github.io/en/clickcapture.html
+- **Download**: https://github.com/chililikobo/ClickCapture/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/clickcapture.xml
+- **Category**: Screen Capture / Windows PSR Alternative / Documentation
+- **Problem Solved**: Modern replacement for the deprecated Windows Problem Steps Recorder (PSR). Automatically captures screenshots on every mouse left-click or Ctrl+drag rectangle without touching the registry.
+- **Key Features**:
+  - Left-click synced active-window or full-screen sequential capture
+  - Ctrl+drag rectangular area capture (red frame / dot indicator)
+  - Smart duplicate skipping when screen is unchanged
+  - Hotkey ON/OFF toggle (`F9` default / `F8`) & clipboard auto-transfer
+  - Ideal for 2-minute AI documentation workflows (feed images into ChatGPT/Claude/Gemini)
+  - 19 UI languages; USB portable; zero installation
+- **Requirements**: Windows 11 / Windows Server 2025 (x64), Administrator privileges (required for global mouse hooks)
+- **Pricing & Licensing**:
+  - Free Edition: 100% free & unlimited for personal use. Corporate/domain-joined PCs include a 20-capture free trial per session.
+  - Pro Edition: Identical features, unlimited corporate/commercial use (up to 3 devices/license; 4+ concurrent locks automatically). Monthly $4 USD, Yearly $39 USD (1-month free trial on subscriptions), Lifetime $69 USD (one-time).
+  - Buy: [Subscriptions](https://chililikobo.gumroad.com/l/ascvm) | [Lifetime](https://chililikobo.gumroad.com/l/jmial)
+- **External Listings**: Softpedia (100% CLEAN), Product Hunt, AlternativeTo, Vector, Impress MadonoMori (窓の杜)
+- **Security**: VirusTotal Clean (0/67)
+
+---
+
+## 2. PinSharp ICO (v26.12.20.0)
+- **URL (JP)**: https://chililikobo.github.io/pinsharpico.html
+- **URL (EN)**: https://chililikobo.github.io/en/pinsharpico.html
+- **Download**: https://github.com/chililikobo/PinSharpICO/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/pinsharpico.xml
+- **Category**: Graphics / Windows Icon Builder (`.ico`)
+- **Problem Solved**: Standard bilinear/bicubic image downscaling blurs white borders into gray, closes narrow slits, and introduces halos when shrinking 256px art down to 16×16px icons.
+- **Key Features**:
+  - Purpose-built 256px→16px edge-preserving downscaling (16–32px glyph/stroke fidelity, 32–64px stroke-width energy conservation, color-fringe suppression, zero halo clamping, clean white backgrounds)
+  - Drag-and-drop instant auto-save without Save dialogs
+  - All 11 standard Windows icon sizes (16, 20, 24, 32, 40, 48, 64, 72, 96, 128, 256px) with All / Standard / Compact presets
+  - Output formats: multi-size `.ico` or Same Format (per-size individual images, e.g., `icon_16px.png`)
+  - 16 UI languages (OS auto-detect, `[F2]` / `[Ctrl+L]`, `-l/--lang`); .NET 10 Native AOT portable
+- **Requirements**: Windows 10 / 11 (x64), zero installation, zero registry footprint
+- **Pricing & Licensing**:
+  - Free Edition: 100% free for personal and commercial use (PNG input, single file at a time, Square shape).
+  - Pro Edition (one-time lifetime license, no subscription): Adds JPEG/BMP/WebP input, multi-file & recursive folder batch conversion, Square/Rounded/Circle shape masks, custom output folders (`icons/` or chosen path) with auto-numbering, and local headless CLI (ephemeral cloud CI/CD runners not supported).
+  - Buy: [Gumroad Lifetime](https://chililikobo.gumroad.com/l/vefjk)
+- **External Listings**: Vector, Impress MadonoMori (窓の杜)
+- **Security**: VirusTotal Clean (0/64)
+
+---
+
+## 3. Ohnuki-san Hub (v26.12.18.0)
+- **URL (JP)**: https://chililikobo.github.io/ohnuki-san-hub.html
+- **URL (EN)**: https://chililikobo.github.io/en/ohnuki-san-hub.html
+- **Download**: https://github.com/chililikobo/OhnukisanHub/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/ohnuki-san-hub.xml
+- **Category**: IT Asset Management / System Information / Offline Inventory
+- **Problem Solved**: Replaces legacy Ohnuki-san Lite (now Free), Plus (now Pro), and Dashboard with a single console to deploy zero-upload portable PC scanners (`OhnukiSan.exe`), aggregate multi-PC HTML reports, and export unlimited Excel-ready CSV ledgers—even in air-gapped offline environments.
+- **Key Features**:
+  - One-click export of portable `OhnukiSan.exe` (ZIP / USB folder / `.dat` token)
+  - Zero external uploads from `OhnukiSan.exe` (completely offline target PC scanning)
+  - Fleet analytics dashboard (5 KPIs, 4 chart types, comparison/ledger views, 5-PC sample demo)
+  - Unlimited UTF-8 BOM Excel-compatible CSV export
+  - Detailed Pro audit items: shares, NTFS ACLs, VPN, proxy, routing, Event Logs, AD/Entra ID, services, PnP devices
+  - 17 UI/report languages (`--lang <Code>`)
+  - AES-256-GCM encrypted `license.dat` with up to 30-day offline grace period
+- **Requirements**: Windows 10 / 11 / Windows Server (x64), .NET 10 Native AOT portable
+- **Pricing & Licensing**:
+  - Hub App, Analytics, CSV Export, and Free Scanner Export: 100% free & unlimited. Includes 24h one-shot unregistered Pro Trial (`ohnuki-pro.dat` auto-deletes after 1 run, `Trial (Unregistered)` watermark).
+  - Pro License (1 license = 1 management PC; exported scanners run on multiple target PCs): Unlocks official license & project memo on reports, reusable multi-PC scanning (auto-delete OFF option), and selectable token TTL (1/3/7/14/30 days). Monthly $7 USD, Yearly $49 USD (~42% off), Lifetime Special Offer $99 USD (reg. $119 USD).
+  - Buy: [Subscriptions](https://chililikobo.gumroad.com/l/rskilq) | [Lifetime](https://chililikobo.gumroad.com/l/eriiyv)
+- **Compatibility Note**: Legacy Ohnuki-san Lite/Plus files and reports are incompatible with Hub.
+- **Security**: VirusTotal Clean (0/64)
+
+---
+
+## 4. Robocopy Scheduler (v26.12.8.0)
+- **URL (JP)**: https://chililikobo.github.io/robocopyscheduler.html
+- **URL (EN)**: https://chililikobo.github.io/en/robocopyscheduler.html
+- **Download**: https://github.com/chililikobo/RobocopyScheduler/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/robocopyscheduler.xml
+- **Category**: Backup / File Sync / Robocopy GUI Automation
+- **Problem Solved**: Eliminates complex Robocopy batch scripting and Windows Task Scheduler management with an intuitive GUI, built-in safety validations, live logs, sleep prevention, and chat/mobile notifications.
+- **Key Features**:
+  - One-click presets for Mirror (`/MIR`), Safe Copy (`/E`), Update-only (`/E /XO`), SMB Compression (`/COMPRESS`), Backup Mode (`/ZB`), `/DCOPY:DAT`
+  - Flexible schedules: hourly, daily, weekly, monthly, or custom Cron expressions with start date & expiration
+  - Sleep prevention while waiting for scheduled backups & system tray residence
+  - Real-time execution/error logs (exit code 8+ error detection), CSV export, Slack Webhook & ntfy.sh notifications
+  - Path safety validation against infinite-loop copies and parent-folder deletion in `/MIR` mode
+  - 16 UI languages; .NET 10 Native AOT portable
+- **Requirements**: Windows 10 / 11 / Windows Server 2016–2025 (x64)
+- **Pricing & Licensing**:
+  - Free Edition: Full features free on personal/unmanaged PCs. Corporate/domain-joined/Entra ID PCs include a 14-day full-feature trial (manual run remains free forever after trial).
+  - Pro Edition: Unlimited scheduled automation for corporate/commercial environments (up to 3 devices/license). Monthly $4 USD, Yearly $39 USD (1-month free trial on subscriptions), Lifetime $69 USD (one-time).
+  - Buy: [Subscriptions](https://chililikobo.gumroad.com/l/phbykc) | [Lifetime](https://chililikobo.gumroad.com/l/ptkjs)
+- **External Listings**: Vector, Impress MadonoMori (窓の杜)
+- **Security**: VirusTotal Clean (0/66)
+
+---
+
+## 5. Simple Stats (v26.11.28.0)
+- **URL (JP)**: https://chililikobo.github.io/simple-stats.html
+- **URL (EN)**: https://chililikobo.github.io/en/simple-stats.html
+- **Download**: https://github.com/chililikobo/SimpleStats/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/simple-stats.xml
+- **Category**: System Monitor / Desktop Telemetry HUD
+- **Key Features**: Win32/GDI+ & .NET 10 Native AOT (~3.0 MB single EXE, zero registry). Task-Manager-aligned CPU, GPU (DXGI/D3DKMT, NVIDIA/AMD/Intel utilization, VRAM/SHM, temp), RAM, physical Disk I/O, drive space bars, active NIC auto-tracking with link speed & IPv4/CIDR. 60s sparklines, Wallpaper Layer (`Win+D` persistent) & Ghost Overlay modes, Fullscreen Auto-Pause, 4 themes, 3 layouts, 1-click copy, EN/JA auto-detect.
+- **Pricing**: 100% free (personal & commercial).
+- **External Listings**: Softpedia (100% FREE), AlternativeTo, Vector, Impress MadonoMori (窓の杜)
+- **Security**: VirusTotal Clean (0/66)
+
+---
+
+## 6. ACL Migration Checker (v26.11.23.0)
+- **URL (JP)**: https://chililikobo.github.io/aclmigrationchecker.html
+- **URL (EN)**: https://chililikobo.github.io/en/aclmigrationchecker.html
+- **Download**: https://github.com/chililikobo/AclMigrationChecker/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/aclmigrationchecker.xml
+- **Category**: File Server Migration / NTFS ACL Auditing
+- **Key Features**: Fast NTFS/share ACL diff verification with 4-tier engine speed badge, `.json.gz` offline snapshots, Workgroup & AD account matching, Deny ACEs, >260-char paths, junctions, 3 views (Tree, Diff List, Error Log), live light/dark & JP/EN toggle, Excel-ready CSV export.
+- **Pricing**: 100% free (personal & commercial).
+- **External Listings**: Softpedia (100% CLEAN), Vector, Impress MadonoMori (窓の杜)
+- **Security**: VirusTotal Clean (0/66)
+
+---
+
+## 7. LogonTime (v26.6.13.0)
+- **URL (JP)**: https://chililikobo.github.io/logontime.html
+- **URL (EN)**: https://chililikobo.github.io/en/logontime.html
+- **Download**: https://github.com/chililikobo/LogonTime/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/logontime.xml
+- **Category**: Windows Event Log Analyzer / Attendance Evidence CLI
+- **Key Features**: Analyzes Windows System event logs for logon/logoff timestamps and session durations (default last 30 days, configurable days argument), colorized console output, `--csv` and `--json` export, EN/JA auto-detect, .NET 10 Native AOT single EXE.
+- **Pricing**: 100% free (personal & commercial).
+- **External Listings**: Softpedia (100% FREE), AlternativeTo, Vector, Impress MadonoMori (窓の杜)
+
+---
+
+## 8. DefinitelyWorking (v26.9.19.0)
+- **URL (JP)**: https://chililikobo.github.io/definitelyworking.html
+- **URL (EN)**: https://chililikobo.github.io/en/definitelyworking.html
+- **Download**: https://github.com/chililikobo/DefinitelyWorking/releases/latest
+- **PAD XML**: https://chililikobo.github.io/pad/definitelyworking.xml
+- **Category**: Entertainment / Joke Utility
+- **Key Features**: Fullscreen fake-busy dashboard across 5 themes (`F1`–`F5`: SysAdmin, AI Research, Stonks, DevOps, Quantum Sync), stealth bottom-right hover menu, joke logs, zero real network traffic, .NET 10 Native AOT portable.
+- **Pricing**: 100% free.
+- **External Listings**: Vector
+

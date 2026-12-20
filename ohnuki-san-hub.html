@@ -12,18 +12,18 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ohnuki-san Hub（大抜さん Hub） | ちりり工房（chilili kobo） - Windows IT資産管理コンソール</title>
-    <meta name="description" content="Ohnuki-sanシリーズのFree（旧Lite）・Pro（旧Plus）・Dashboardを1本に統合。ポータブル調査ツール作成から複数台HTMLレポートの集計・CSV出力まで完結するWindows IT資産管理コンソール。">
+    <title>Ohnuki-san Hub - オフライン対応 Windows IT資産管理・PC情報集計ツール | ちりり工房（chilili kobo）</title>
+    <meta name="description" content="Ohnuki-sanシリーズのFree（旧Lite）・Pro（旧Plus）・Dashboardを1本に統合。ポータブル調査ツール作成から複数台HTMLレポートの集計・無制限Excel用CSV出力まで完結するWindows IT資産管理コンソール。">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="ちりり工房（chilili kobo）">
-    <meta property="og:title" content="Ohnuki-san Hub（大抜さん Hub） | ちりり工房（chilili kobo）">
+    <meta property="og:title" content="Ohnuki-san Hub - オフライン対応 Windows IT資産管理・PC情報集計ツール | ちりり工房（chilili kobo）">
     <meta property="og:description" content="調査ツールの作成と複数台レポートの一括集計・CSV出力を統合。オフラインPC対応のWindows IT資産管理コンソール。">
     <meta property="og:url" content="https://chililikobo.github.io/ohnuki-san-hub.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-ohnuki-san-hub.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ohnuki-san Hub（大抜さん Hub） | ちりり工房（chilili kobo）">
+    <meta name="twitter:title" content="Ohnuki-san Hub - オフライン対応 Windows IT資産管理・PC情報集計ツール | ちりり工房（chilili kobo）">
     <meta name="twitter:description" content="調査ツールの作成と複数台レポートの一括集計・CSV出力を統合。オフラインPC対応のWindows IT資産管理コンソール。">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-ohnuki-san-hub.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -40,772 +40,685 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Ohnuki-san Hub",
+          "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)",
+          "applicationCategory": "BusinessApplication",
+          "softwareVersion": "26.12.18.0",
+          "inLanguage": "ja",
+          "description": "Ohnuki-sanシリーズのFree（旧Lite）・Pro（旧Plus）・Dashboardを1本に統合。オフライン対応のポータブルPC調査ツール作成から、複数台HTMLレポートの集計・無制限Excel用CSV出力まで完結するWindows IT資産管理コンソール。",
+          "featureList": [
+            "内蔵スキャナー OhnukiSan.exe をZIP・USBフォルダ・.dat単体へワンクリック書き出し",
+            "オフライン環境完結・外部送信ゼロの安全なPC資産データ収集",
+            "HTMLレポートのドラッグ＆ドロップで5つのKPI・4種のグラフ集計・比較⇔台帳切替",
+            "PC台数無制限のUTF-8（BOM付き）Excel対応CSV台帳エクスポート",
+            "全17言語マルチリンガル対応（Hub UI・スキャナー・生成済みHTMLレポート・--lang起動引数）",
+            "Proライセンス：正規ライセンス表記＆案件メモ、複数台連続スキャン、最大30日の期限設定、詳細監査項目"
+          ],
+          "url": "https://chililikobo.github.io/ohnuki-san-hub.html",
+          "downloadUrl": "https://github.com/chililikobo/OhnukisanHub/releases/latest",
+          "image": "https://chililikobo.github.io/img/ohnuki-san-hub-analytics.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "ちりり工房（chilili kobo）",
+            "url": "https://chililikobo.github.io/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Hub本体の集計・CSV出力・Free作成は無料・無制限（24hお試しPro作成可）。正規Proライセンス（月額$7 / 年額$49 / 永続Special Offer $99・通常$119）はGumroadにて提供。"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "旧 Ohnuki-san Lite / Plus のファイルは読み込めますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "いいえ、扱えません。形式刷新のため、Hubから書き出した最新のOhnukiSan.exeで生成したHTMLレポートをご使用ください。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hub 本体の集計や CSV 出力は本当に無料・無制限ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。個人・法人を問わず、集計・グラフ分析・CSV出力・標準調査（Free）の書き出しはすべて無料・台数無制限です。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "購入前に Pro 機能を試せますか？お試し版と正規版の違いは？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。未登録で24時間有効・1回実行後に自動削除されるお試しProで全項目を確認できます。正規Proでは正規ライセンス表記＆案件メモ、自動削除OFFの複数台連続スキャン、1〜30日の期限設定が解放されます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Pro ライセンスは複数 PC で使えますか？USB メモリ運用やアップデート時の注意点は？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "1ライセンスにつき管理用PC 1台です（書き出したスキャナーOhnukiSan.exeは複数PCで利用可能）。OhnukiHub.exeは管理用PCのローカルに配置し、アップデート時はlicense.datを新フォルダへコピーしてください。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "収集データが外部へ送信されませんか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "送信されません。OhnukiSan.exeは外部通信を行わず、Hubの外部通信もProライセンス認証・検証時のGumroad APIのみ（最大30日オフライン猶予）です。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Windows の「位置情報」アクセス履歴に OhnukiSan が記録されるのはなぜですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "GPS等の物理位置情報は取得・送信しません。Windows 11（24H2以降）の仕様でWi-Fi API（wlanapi.dll）呼び出しが位置情報アクセスとして記録されるためで、位置情報オフ環境でも安全に動作します。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": ".NET のインストールは必要ですか？SmartScreen 警告が出た場合は？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Native AOTビルドのため.NETランタイムやレジストリ変更は不要です。SmartScreen表示時は「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/64）を確認済みです。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
+    <!-- スクロール時のみ表示されるスリム追従CTAバー -->
+    <div class="sticky-cta-bar" aria-label="クイックアクション">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/ohnuki-san-hub-icon256.png" alt="Ohnuki-san Hub" class="sticky-cta-icon">
+                <span class="sticky-cta-title">Ohnuki-san Hub</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>無料ダウンロード
+                </a>
+                <a href="#pro-plans" class="btn-v2-secondary">
+                    <i class="bi bi-stars"></i>Proライセンス
+                </a>
+            </div>
+        </div>
+    </div>
 
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/ohnuki-san-hub-icon256.png" alt="Ohnuki-san Hub" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Ohnuki-san <span class="text-accent">Hub</span></h1>
+    <!-- 1. ヒーロー ＋ 4タブ ショーケース ＋ 信頼バー -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/ohnuki-san-hub-icon256.png" alt="Ohnuki-san Hub" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Ohnuki-san <span class="text-accent">Hub</span></h1>
             </div>
 
-            <p class="lead text-white-50 mb-3">PC調査ツールの作成から複数台レポートの集計・CSV出力まで、1本に統合</p>
+            <p class="hero-v2-lead mb-3"><span class="ib">PC調査ツールの作成から、</span><span class="ib">複数台レポートの集計・CSV出力まで1本に統合。</span></p>
 
-            <!-- 信頼性・特徴ハイライト -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 11 / 10 / Server</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-lightning-charge text-accent me-1"></i>Native AOT（ランタイム不要）</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>完全ポータブル</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-shield-check text-success me-1"></i>Hub本体は無料・無制限</span>
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-lightning-charge"></i>Native AOT・完全ポータブル</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-translate"></i>全17言語</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-shield-check"></i>Hub本体は無料・無制限</span>
             </div>
 
-            <div class="d-inline-block">
+            <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                        <i class="bi bi-github me-1"></i> 無料でダウンロード
+                    <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>無料でダウンロード
                     </a>
-                    <a href="#pro-plans" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-3 rounded-pill text-nowrap">
-                        <i class="bi bi-stars me-1 text-accent"></i> Proライセンスを見る
-                    </a>
-                </div>
-                <p class="small text-white-50 mt-1 mb-2">※集計・CSV出力・Free作成はすべて無料・無制限（導入検証用の24hお試しPro作成にも対応）</p>
-                <div class="d-flex justify-content-center gap-3 flex-wrap small">
-                    <a href="#edition-comparison" class="text-accent text-decoration-none">
-                        <i class="bi bi-table me-1"></i>Free / Pro 比較 ↓
-                    </a>
-                    <span class="text-secondary">|</span>
-                    <a href="#how-to-use" class="text-accent text-decoration-none">
-                        <i class="bi bi-diagram-3 me-1"></i>構成図・3ステップの使い方 ↓
+                    <a href="#pro-plans" class="btn-v2-secondary">
+                        Proプラン・価格を見る <i class="bi bi-arrow-down-short"></i>
                     </a>
                 </div>
+                <p class="hero-reassurance mb-0">集計・CSV出力・Free作成は無制限無料 ／ 24時間お試しPro作成にも標準対応</p>
+            </div>
+
+            <!-- 4タブ スクリーンショット ショーケース -->
+            <div class="showcase-wrap" id="demo">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-analytics" data-bs-toggle="pill" data-bs-target="#pane-analytics" type="button" role="tab" aria-controls="pane-analytics" aria-selected="true">集計ダッシュボード</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-scanner" data-bs-toggle="pill" data-bs-target="#pane-scanner" type="button" role="tab" aria-controls="pane-scanner" aria-selected="false">調査ツール作成</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-report" data-bs-toggle="pill" data-bs-target="#pane-report" type="button" role="tab" aria-controls="pane-report" aria-selected="false">HTMLレポート</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-start" data-bs-toggle="pill" data-bs-target="#pane-start" type="button" role="tab" aria-controls="pane-start" aria-selected="false">サンプル体験</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-analytics" role="tabpanel" aria-labelledby="tab-analytics">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/ohnuki-san-hub-analytics.jpg" alt="集計・比較ダッシュボード画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-pie-chart me-2 text-secondary"></i>集計・比較ダッシュボード</h4>
+                            <p>5つのKPI・4種のグラフ・フィルタで全端末の状態を一目で把握。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-scanner" role="tabpanel" aria-labelledby="tab-scanner">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/ohnuki-san-hub-scanner.jpg" alt="調査ツール作成画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-box-seam me-2 text-secondary"></i>調査ツール作成・書き出し</h4>
+                            <p>Free / Pro や期限・自動削除を選び、ZIP・USBフォルダ・.datへ即書き出し。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-report" role="tabpanel" aria-labelledby="tab-report">
+                        <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/ohnuki-san-hub-report.jpg" alt="Ohnuki-san HTMLレポート画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-file-earmark-code me-2 text-secondary"></i>生成される HTML レポート</h4>
+                            <p>検索・印刷/PDF対応の単一HTMLレポート（正規Proはライセンス＆案件メモ付き）。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-start" role="tabpanel" aria-labelledby="tab-start">
+                        <div class="screenshot-container" onclick="openGallery(3)">
+                            <img src="/img/ohnuki-san-hub-start.jpg" alt="集計・比較 スタート画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-folder-plus me-2 text-secondary"></i>ドロップ読込 ＆ サンプル体験</h4>
+                            <p>手元にレポートがなくても「サンプル5台で体験する」ですぐ動作を確認できます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 信頼バー -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Verified Security</span>
+                <span class="trust-vt-pill"><i class="bi bi-wifi-off"></i>スキャナー外部送信ゼロ</span>
+                <a href="https://www.virustotal.com/gui/file/471fe436e676d4dfb333fe9d998bcc26800a83b8cadd100fbc382a286e699ea5?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/64)
+                </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
+    <main>
+        <!-- 2. コア特徴 Bentoグリッド -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title"><span class="ib">Free（旧Lite）・Pro（旧Plus）・</span><span class="ib">Dashboard を1本に</span></h2>
+                    <p class="v2-section-desc"><span class="ib">社内PCの棚卸しから顧客先キッティング、</span><span class="ib">オフライン環境の詳細監査までシームレスにこなせます。</span></p>
+                </div>
 
-            <!-- 左メインカラム -->
-            <div class="col-lg-8">
-
-                <!-- 1. 製品説明 -->
-                <section class="mb-5">
-                    <h2 class="section-title">製品説明</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">「Free（旧Lite）・Pro（旧Plus）・Dashboard を、この1本に。」</p>
-                    <p class="text-white-75 mb-4">
-                        Ohnuki-san Hub（大抜さん Hub）は、PC情報スキャナー <code>OhnukiSan.exe</code> の作成と、回収したHTMLレポートの一括集計・CSV出力をこなす統合管理アプリです。従来の <strong>Lite（→ Free）</strong>・<strong>Plus（→ Pro）</strong>・<strong>Dashboard</strong> を1つに集約しました。
-                    </p>
-
-                    <!-- 旧製品ファイル非互換の注意書き -->
-                    <div class="limit-alert small mb-4">
-                        <strong class="d-block mb-1" style="color: #ffc107;">
-                            <i class="bi bi-exclamation-triangle-fill me-2"></i>旧 Ohnuki-san Lite / Plus のファイルは扱えません
-                        </strong>
-                        <span class="text-white-75">
-                            過去の Lite / Plus で出力されたファイル・レポートには非対応です。Hub から書き出した最新の <code>OhnukiSan.exe</code>（Free / Pro）で作成したレポートをご使用ください。
-                        </span>
-                    </div>
-
-                    <!-- 特徴 6選グリッド -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-box-seam text-accent me-2"></i>調査ツールをワンクリック作成</h3>
-                            <p class="small text-white-75 mb-0">内蔵の <code>OhnukiSan.exe</code> を ZIP・USBフォルダ・<code>.dat</code> 単体としてすぐ書き出せます。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-pie-chart text-accent me-2"></i>複数台を一括集計・可視化</h3>
-                            <p class="small text-white-75 mb-0">レポートをドロップするだけで 5つのKPI・4種のグラフ表示・比較⇔台帳切替に対応。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-file-earmark-spreadsheet text-accent me-2"></i>無制限の Excel 用 CSV 出力</h3>
-                            <p class="small text-white-75 mb-0">UTF-8（BOM付き）の Excel 対応 CSV 台帳を、PC台数の制限なく出力できます。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-lock text-accent me-2"></i>オフライン完結・外部送信ゼロ</h3>
-                            <p class="small text-white-75 mb-0"><code>OhnukiSan.exe</code> は外部通信ゼロ。資産データの外部送信もなく安全に運用できます（<a href="#faq-h-location" class="text-accent text-decoration-none">Windows 位置情報履歴について</a>）。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-translate text-accent me-2"></i>17言語マルチリンガル対応</h3>
-                            <p class="small text-white-75 mb-0">Hub UI・スキャナー（<code>OhnukiSan.exe</code>）・生成済み HTML レポートのすべてが 17 言語に対応。OS 言語自動判定、サイドバー／レポート内での即時切替、<code>--lang &lt;Code&gt;</code> 起動引数にも対応しています。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-check text-accent me-2"></i>ワンショット保護 ＆ 柔軟な運用設計</h3>
-                            <p class="small text-white-75 mb-0">管理 PC の <code>license.dat</code> は端末固有 AES-256-GCM 暗号化＋最大 30 日オフライン猶予に対応。現場用トークンの有効期限設定や実行後の自動削除・本体自己削除も選べます。</p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-box-seam"></i></div>
+                            <h3>調査ツールを即書き出し</h3>
+                            <p>内蔵の <code>OhnukiSan.exe</code> をZIP・USBフォルダ・<code>.dat</code>単体としてワンクリック生成。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 2. 主なユースケース -->
-                <section class="mb-5">
-                    <h2 class="section-title">主なユースケース</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-buildings text-accent me-2"></i>社内 PC の棚卸し・CSV 管理台帳の作成</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-usb-drive text-accent me-2"></i>顧客先での PC キッティング・納品前チェック</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-shield-exclamation text-accent me-2"></i>OS・空き容量・BitLocker 状態の横断確認</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-hdd-network text-accent me-2"></i>オフライン環境での詳細監査（AD・ログ・サービス等）</div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-pie-chart"></i></div>
+                            <h3>複数台を一括集計・可視化</h3>
+                            <p>HTMLレポートをドロップするだけで5つのKPI・4種チャート・比較⇔台帳切替に対応。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 3. エディションと機能比較 -->
-                <section class="mb-5" id="edition-comparison">
-                    <h2 class="section-title">Free と Pro の違い</h2>
-                    <p class="text-white-75 mb-3">
-                        <strong>Hub 本体の集計・CSV 出力・Free 作成は無料・無制限</strong>です。未登録でも検証用のお試し Pro（24h・1回限り）を作成できますが、<strong>正規 Pro ライセンスを登録すると、複数台連続スキャン・客先納品対応の正規表記・最大30日の期限設定</strong>など実務向けの運用機能がすべて解放されます。
-                    </p>
-
-                    <div class="table-responsive mb-3">
-                        <table class="table table-dark table-bordered align-middle text-center small compare-table mb-0">
-                            <thead class="table-secondary text-dark">
-                                <tr>
-                                    <th class="text-start">機能</th>
-                                    <th>標準調査 (Free)</th>
-                                    <th>詳細監査 (Pro)</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td class="text-start">Hub 集計ダッシュボード ＆ 無制限 CSV 出力</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">基本情報<br><small class="text-white-50">ハード・OS・空き容量・ネットワーク・セキュリティ・ソフト・更新</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">17言語マルチリンガル対応<br><small class="text-white-50">Hub UI・スキャナー・生成済み HTML レポート（OS言語自動判定・即時切替・<code>--lang</code> 対応）</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">詳細監査項目<br><small class="text-white-50">共有・NTFS権限・VPN・プロキシ・ルーティング・イベントログ・AD/Entra ID・サービス・PnP</small></td>
-                                    <td><i class="bi bi-x-lg text-white-50"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">複数台での連続 Pro スキャン<br><small class="text-white-50">（USBメモリ・共有フォルダ運用）</small></td>
-                                    <td>―<br><small class="text-white-50">（無制限・登録不要）</small></td>
-                                    <td><span class="text-success fw-bold">自動削除 OFF で何台でも連続スキャン可</span><br><small class="text-white-50">※未登録お試しは1回実行で <code>.dat</code> 自動削除</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Pro トークンの有効期限</td>
-                                    <td>―<br><small class="text-white-50">（無期限）</small></td>
-                                    <td><span class="text-success fw-bold">1日・3日・7日・14日・30日から選択可能</span><br><small class="text-white-50">※未登録お試しは 24時間固定</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">出力レポートのライセンス表記<br><small class="text-white-50">（HTML / MD / CSV）</small></td>
-                                    <td>標準表記</td>
-                                    <td><span class="text-success fw-bold">正規ライセンス表記 ＆ 案件メモ表示</span><br><small class="text-white-50">※未登録お試しは <code>Trial (Unregistered)</code> 表記</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">管理 PC のライセンス単位</td>
-                                    <td>台数制限なし</td>
-                                    <td><span class="text-white fw-bold">1ライセンス＝管理用 PC 1台</span><br><small class="text-white-50">※書き出したスキャナー（<code>OhnukiSan.exe</code>）は複数 PC で利用可</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">価格</td>
-                                    <td><span class="text-white fw-bold">無料</span></td>
-                                    <td>月額 $7 / 年額 $49<br><small class="text-white-50">永続 Special Offer: $99（通常 $119）</small></td>
-                                </tr>
-                            </tbody>
-                        </table>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-file-earmark-spreadsheet"></i></div>
+                            <h3>無制限の Excel 用 CSV</h3>
+                            <p>UTF-8（BOM付き）のExcel対応CSV台帳を、PC台数の制限なく無料出力できます。</p>
+                        </div>
                     </div>
 
-                    <!-- お試しPro vs 正規Proライセンスの3大メリット -->
-                    <div class="card-custom border-accent bg-accent-soft p-4 mt-4 mb-3">
-                        <h3 class="h6 fw-bold text-white mb-3">
-                            <i class="bi bi-stars text-accent me-2"></i>お試し Pro（未登録）と正規 Pro ライセンスの違い — 導入の 3 つのメリット
-                        </h3>
-                        <div class="row g-3">
-                            <div class="col-12">
-                                <div class="p-3 bg-dark rounded border border-secondary">
-                                    <h4 class="h6 fw-bold text-accent mb-1">
-                                        <i class="bi bi-file-earmark-check me-2"></i>1. 客先納品・監査証跡にそのまま使える「正規ライセンス表記」
-                                    </h4>
-                                    <p class="small text-white-75 mb-0">
-                                        未登録のお試し版では、出力されるレポート（HTML / MD / CSV）に <code class="text-warning">Trial (Unregistered)</code> 表記が入ります。正規 Pro ライセンスなら<strong>登録済みライセンス表記と案件・作業メモ</strong>（例：<code>Licensed to: ... | Project: ...</code>）に切り替わるため、顧客への納品物や社内の監査証跡としてそのまま提出できます。
-                                    </p>
-                                </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-shield-lock"></i></div>
+                            <h3>完全オフライン・送信ゼロ</h3>
+                            <p><code>OhnukiSan.exe</code> は外部通信ゼロ。閉域網や顧客PCでも安心して収集できます。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-translate"></i></div>
+                            <h3>全17言語マルチリンガル</h3>
+                            <p>Hub・スキャナー・生成HTMLすべてが17言語対応。OS自動判定や <code>--lang</code> 指定も完備。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-shield-check"></i></div>
+                            <h3>詳細監査＆現場トークン <span class="badge-pro">Pro</span></h3>
+                            <p>共有/NTFS権限・AD・ログ・サービス等の深層監査と、最大30日の期限付き連続スキャンに対応。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. 仕組み・使い方（3ステップ ＋ 構成図） -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">仕組み・使い方（3ステップ）</h2>
+                </div>
+
+                <div class="row g-3 g-md-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">調査ツールを作る</h3>
+                            <p class="small text-white-50 mb-0">HubからUSBやZIPへ <code>OhnukiSan.exe</code> を書き出します。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">対象PCで実行</h3>
+                            <p class="small text-white-50 mb-0">各PCでダブルクリック。完全オフラインでHTMLレポートを生成します。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">集計・CSV出力</h3>
+                            <p class="small text-white-50 mb-0">HTMLをHubへドロップして状態確認・Excel台帳を保存。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 役割・全体構成図 -->
+                <div class="card-custom arch-diagram mb-0" style="background: #17181c; border-color: rgba(255,255,255,0.08); border-radius: 14px;">
+                    <h3 class="h6 fw-bold text-white mb-3 text-center">
+                        <i class="bi bi-diagram-3 text-secondary me-2"></i>Hub（親機）とスキャナー（現場）の役割・データの流れ
+                    </h3>
+                    <div class="arch-flow">
+                        <div class="arch-zone arch-zone-admin">
+                            <div class="arch-zone-title text-accent">
+                                <span class="text-nowrap"><i class="bi bi-pc-display me-1"></i>【親機】管理用 PC</span>
                             </div>
-                            <div class="col-12">
-                                <div class="p-3 bg-dark rounded border border-secondary">
-                                    <h4 class="h6 fw-bold text-accent mb-1">
-                                        <i class="bi bi-usb-drive me-2"></i>2. USBメモリ・共有フォルダで「複数台を連続スキャン」
-                                    </h4>
-                                    <p class="small text-white-75 mb-0">
-                                        お試し版は 1回スキャンするたびに <code>ohnuki-pro.dat</code> が自動削除されるため、複数台を調べる際は都度 Hub で作り直す必要があります。正規 Pro ライセンスでは自動削除を OFF にできるため、<strong>USB 1本や共有フォルダに入れたまま何台でも連続で Pro スキャン</strong>が可能です（置き忘れ防止の自動削除 ON も選択できます）。
-                                    </p>
-                                </div>
+                            <div class="arch-node">
+                                <div class="fw-bold text-white small">Ohnuki-san Hub</div>
+                                <div class="text-white-50" style="font-size: 0.72rem;"><code>OhnukiHub.exe</code></div>
                             </div>
-                            <div class="col-12">
-                                <div class="p-3 bg-dark rounded border border-secondary">
-                                    <h4 class="h6 fw-bold text-accent mb-1">
-                                        <i class="bi bi-calendar-check me-2"></i>3. 最大 30 日の有効期限で「前日準備」や「リモート社員への ZIP 配布」でも期限切れしない
-                                    </h4>
-                                    <p class="small text-white-75 mb-0">
-                                        お試し版は有効期限が<strong>24 時間固定</strong>のため、作業前日の仕込みやリモート社員へ ZIP を送って後日回収する運用では期限切れになりがちです。正規 Pro ライセンスは<strong>1日・3日・7日・14日・30日</strong>から柔軟に期限を設定でき、余裕をもって事前準備・配布・回収を行えます（期限経過後は自動で標準調査 Free に戻る安全設計）。
-                                    </p>
-                                </div>
+                            <div class="arch-inner-arrow"><i class="bi bi-arrow-down me-1 text-accent"></i>一括集計</div>
+                            <div class="arch-node">
+                                <div class="fw-bold text-white small">集計ダッシュボード</div>
+                                <div class="text-white-75" style="font-size: 0.72rem;">＆ Excel用 CSV出力</div>
+                            </div>
+                            <div class="arch-inner-arrow"><i class="bi bi-arrow-down-up me-1 text-secondary"></i>オンライン認証（Proのみ）</div>
+                            <div class="arch-node-sub">
+                                <div class="fw-bold text-white-75" style="font-size: 0.75rem;">Gumroad API</div>
+                                <div class="text-white-50" style="font-size: 0.7rem;">最大30日オフライン猶予</div>
+                            </div>
+                        </div>
+
+                        <div class="arch-connector">
+                            <span class="arch-step-pill">1</span>
+                            <span class="text-white-75 fw-bold arch-conn-label" style="font-size: 0.72rem;">調査ツール作成</span>
+                            <i class="bi bi-arrow-right text-accent fs-5 arch-arrow-desktop"></i>
+                            <i class="bi bi-arrow-down text-accent fs-5 arch-arrow-mobile"></i>
+                        </div>
+
+                        <div class="arch-zone arch-zone-media">
+                            <div class="arch-zone-title text-white-75">
+                                <span class="text-nowrap"><i class="bi bi-usb-drive me-1"></i>持ち出し・配布媒体</span>
+                            </div>
+                            <div class="arch-node my-auto">
+                                <div class="fw-bold text-white small mb-1">ZIP / USBメモリ<br>共有フォルダ</div>
+                                <div class="text-white-75" style="font-size: 0.72rem;"><code>OhnukiSan.exe</code><br><span class="text-white-50">＋ 任意で <code>ohnuki-pro.dat</code></span></div>
+                            </div>
+                        </div>
+
+                        <div class="arch-connector">
+                            <span class="arch-step-pill">2</span>
+                            <span class="text-white-75 fw-bold arch-conn-label" style="font-size: 0.72rem;">対象PCで実行</span>
+                            <i class="bi bi-arrow-right text-accent fs-5 arch-arrow-desktop"></i>
+                            <i class="bi bi-arrow-down text-accent fs-5 arch-arrow-mobile"></i>
+                        </div>
+
+                        <div class="arch-zone arch-zone-target">
+                            <div class="arch-zone-title text-success">
+                                <span class="text-nowrap"><i class="bi bi-laptop me-1"></i>【現場】調査対象 PC</span>
+                                <span class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-50 text-nowrap" style="font-size: 0.65rem;">完全オフライン</span>
+                            </div>
+                            <div class="arch-node">
+                                <div class="fw-bold text-white small">Ohnuki-san スキャナー</div>
+                                <div class="text-white-50" style="font-size: 0.72rem;"><code>OhnukiSan.exe</code><br>外部通信ゼロ</div>
+                            </div>
+                            <div class="arch-inner-arrow"><i class="bi bi-arrow-down me-1 text-success"></i>自動生成</div>
+                            <div class="arch-node">
+                                <div class="fw-bold text-white small">HTML レポート</div>
+                                <div class="text-white-75" style="font-size: 0.72rem;">単一ファイル</div>
                             </div>
                         </div>
                     </div>
 
-                    <p class="small text-white-50 mb-3">
-                        <i class="bi bi-shield-lock text-accent me-1"></i>
-                        管理 PC の <code>license.dat</code> は端末固有 AES-256-GCM 暗号化＋最大30日オフライン猶予に対応。現場用 <code>ohnuki-pro.dat</code> には時計巻き戻し検知や実行後自己削除機能を備えています。
-                    </p>
-
-                    <!-- Pro ライセンス・複数 PC での利用に関する注意事項 -->
-                    <div class="limit-alert limit-alert-border small mt-3 mb-0">
-                        <h3 class="h6 fw-bold text-danger mb-2">
-                            <i class="bi bi-exclamation-triangle-fill me-2"></i>Pro ライセンス・USB メモリ・複数 PC での利用に関する注意事項
-                        </h3>
-                        <p class="mb-2 text-white">
-                            Pro ライセンスは<strong>1ライセンスにつき管理用 PC 1台</strong>での利用を前提としています。複数台の管理用 PC で Pro 版を利用する場合は、台数分のライセンスをご購入ください。
-                        </p>
-                        <p class="mb-2 text-white-75 small">
-                            <i class="bi bi-check-circle-fill text-success me-1"></i><span class="fw-bold text-white">スキャナー（<code>OhnukiSan.exe</code>）は複数 PC で利用可能：</span>
-                            複数 PC で持ち歩いて使用するのは Hub 本体ではなく、Hub から書き出した <code>OhnukiSan.exe</code> と <code>ohnuki-pro.dat</code> です（USB メモリや共有フォルダから複数台を連続スキャン可能）。
-                        </p>
-                        <p class="mb-2 text-white-50 small">
-                            ※<code>license.dat</code> は認証した PC 固有の情報に紐づけて暗号化されるため、<code>OhnukiHub.exe</code> 本体は<span class="fw-bold text-white-75">管理用 PC のローカルフォルダ</span>へ配置してご利用ください。認証済みのフォルダを別 PC へコピーしたり、USB メモリ上の <code>OhnukiHub.exe</code> を別 PC で起動すると、端末不一致により <code>license.dat</code> が自動削除されて未認証（Free）状態に戻ります。その場合、元の PC に戻しても再認証が必要となり、PC 買い替え・移行用の認証回数枠を追加消費します。
-                        </p>
-                        <div class="p-2 bg-dark rounded border border-secondary mt-2">
-                            <p class="mb-0 text-white-75 small">
-                                <i class="bi bi-arrow-repeat text-success me-1"></i><span class="fw-bold text-white">アップデート・PC 移行時の引き継ぎ：</span>
-                                新バージョンへアップデートする際は、旧フォルダ内の <code>license.dat</code> を新しいフォルダへコピー（または上書き配置）することで、再認証や認証枠の消費なしに引き継げます。PC 買い替え・OS 再インストール時は移行用の余裕枠から再認証可能です（お困りの際は<a href="/contact.html" class="text-accent text-decoration-none">お問い合わせ</a>ください）。
-                            </p>
-                        </div>
+                    <div class="arch-return-bar small">
+                        <span class="arch-step-pill">3</span>
+                        <i class="bi bi-arrow-return-left text-accent"></i>
+                        <span class="text-white-75">HTML レポートを回収し、管理用 PC の <strong class="text-white">Ohnuki-san Hub</strong> にドロップして一括集計・CSV出力</span>
                     </div>
+                </div>
+            </div>
+        </section>
 
-                    <!-- モバイル用 クイックアクション -->
-                    <div class="card-custom d-lg-none mt-4 text-center border-accent bg-accent-soft p-3">
-                        <h3 class="h6 fw-bold text-white mb-2"><i class="bi bi-lightning-charge text-accent me-1"></i>ダウンロード・Proライセンス</h3>
-                        <p class="small text-white-50 mb-3">集計・CSV・Freeは完全無料。連続スキャン・納品対応の正規表記・最大30日期限を解放するなら Pro ライセンスがおすすめです。</p>
-                        <div class="d-grid gap-2">
-                            <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> 無料でダウンロード
-                            </a>
-                            <a href="#pro-plans" class="btn btn-outline-danger fw-bold btn-sm py-2">
-                                <i class="bi bi-stars me-1"></i> Proライセンスを見る（月額$7〜 / 永続 $99）
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. エディション & 料金（3カラム横並び） -->
+        <section class="v2-section" id="edition-comparison">
+            <div class="container v2-container" id="pro-plans">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Pricing</div>
+                    <h2 class="v2-section-title">Free / Pro 比較・ライセンス</h2>
+                    <p class="v2-section-desc"><span class="ib">集計・CSV出力・Free作成は無料・無制限。</span><span class="ib">正規Proライセンスで納品表記・複数台連続スキャン・最大30日期限が解放されます。</span></p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <!-- Free -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Hub Free</h3>
+                                <span class="badge bg-secondary bg-opacity-50 text-white-75 fw-semibold">無料版</span>
+                            </div>
+                            <div class="pricing-price mb-1">FREE</div>
+                            <p class="small text-white-50 mb-4">個人・法人問わず無制限で無料</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2 text-white-75"></i><span>集計ダッシュボード＆無制限CSV出力</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>標準調査（ハード・OS・NW・ソフト・更新）</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>全17言語UI・HTMLレポート出力</span></li>
+                                <li><i class="bi bi-info-circle text-warning"></i><span>お試しPro作成（24h・1回限り・透かし付）</span></li>
+                            </ul>
+
+                            <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-github"></i>無料でダウンロード
                             </a>
                         </div>
                     </div>
-                </section>
 
-                <!-- 4. スクリーンショット -->
-                <section class="mb-5">
-                    <h2 class="section-title">スクリーンショット</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>画像をクリックで拡大表示できます（矢印キーで移動可）。</p>
+                    <!-- Pro Subscription (Highlighted) -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card pricing-card-pro">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro サブスク</h3>
+                                <span class="badge-pro">約42%お得</span>
+                            </div>
+                            <div class="pricing-price mb-1">$49 <span class="pricing-unit">/ 年</span></div>
+                            <p class="small text-white-50 mb-4">年額一括（約 $4.08 / 月相当）</p>
 
-                    <div class="row g-4">
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/ohnuki-san-hub-analytics.jpg" alt="集計・比較ダッシュボード画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-pie-chart me-1"></i>集計・比較ダッシュボード</h4>
-                                <p class="text-white-75 small mb-0">5つのKPI・4種のチャート・フィルタで全端末の状態を一目で把握。</p>
-                            </div>
-                        </div>
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>正規ライセンス表記＆案件メモ</strong>（納品・監査対応）</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>USB・共有で複数台連続スキャン</strong>（自動削除OFF可）</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>有効期限 1・3・7・14・30日</strong>から選択</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>詳細監査（共有・NTFS・AD・VPN・ログ・PnP等）</span></li>
+                            </ul>
 
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/ohnuki-san-hub-scanner.jpg" alt="調査ツール作成画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-box-seam me-1"></i>調査ツール作成・書き出し</h4>
-                                <p class="text-white-75 small mb-0">Free / Pro やオプション（期限・自動削除）を選び、ZIP・USBフォルダ・.dat単体へワンクリック書き出し。</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(2)">
-                                <img src="/img/ohnuki-san-hub-report.jpg" alt="Ohnuki-san HTMLレポート画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-file-earmark-code me-1"></i>生成される HTML レポート</h4>
-                                <p class="text-white-75 small mb-0">検索・印刷/PDF対応のHTMLレポートを生成（正規Pro版は正規ライセンス＆案件メモ表記付き）。</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(3)">
-                                <img src="/img/ohnuki-san-hub-start.jpg" alt="集計・比較 スタート画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-folder-plus me-1"></i>ドラッグ＆ドロップ ＆ サンプル体験</h4>
-                                <p class="text-white-75 small mb-0">レポート読込のほか「HTMLサンプルを見る」「サンプル5台で体験する」ですぐ動作を試せます。</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(4)">
-                                <img src="/img/ohnuki-san-hub-license.jpg" alt="Proライセンス登録画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-key me-1"></i>Pro ライセンス登録</h4>
-                                <p class="text-white-75 small mb-0">お試し版とProの比較表・未登録で使える無料範囲の表示と、Gumroadキーの登録画面。</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(5)">
-                                <img src="/img/ohnuki-san-hub-guide.jpg" alt="はじめかたガイド画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-book me-1"></i>はじめかたガイド</h4>
-                                <p class="text-white-75 small mb-0">3ステップの使い方や調査ツールの違い、FAQをアプリ内に内蔵。</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 5. 仕組み・3ステップの使い方 -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">仕組み・使い方（3ステップ）</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold text-white">調査ツールを作る</h4>
-                                <p class="small mb-0 text-white-75">USBやZIPへ <code>OhnukiSan.exe</code> を書き出します。</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold text-white">対象 PC で実行</h4>
-                                <p class="small mb-0 text-white-75">各 PC でダブルクリック（オフラインで HTML 生成）。</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold text-white">集計・CSV 出力</h4>
-                                <p class="small mb-0 text-white-75">HTML を Hub にドロップして状態確認・CSV 保存。</p>
+                            <div class="d-flex flex-column gap-2">
+                                <a href="https://chililikobo.gumroad.com/l/rskilq?yearly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-primary w-100">
+                                    <i class="bi bi-box-arrow-up-right"></i>年額 $49 で申し込む
+                                </a>
+                                <a href="https://chililikobo.gumroad.com/l/rskilq?monthly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary btn-v2-sm w-100">
+                                    月額 $7 で申し込む（いつでも解約可）
+                                </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- 役割・全体構成図 -->
-                    <div class="card-custom arch-diagram mt-4">
-                        <h3 class="h6 fw-bold text-white mb-3 text-center">
-                            <i class="bi bi-diagram-3 text-accent me-2"></i>Hub（親機）とスキャナー（現場）の役割・データの流れ
-                        </h3>
-                        <div class="arch-flow">
-                            <!-- Zone 1: Admin PC -->
-                            <div class="arch-zone arch-zone-admin">
-                                <div class="arch-zone-title text-accent">
-                                    <span class="text-nowrap"><i class="bi bi-pc-display me-1"></i>【親機】管理用 PC</span>
-                                </div>
-                                <div class="arch-node">
-                                    <div class="fw-bold text-white small">Ohnuki-san Hub</div>
-                                    <div class="text-white-50" style="font-size: 0.72rem;"><code>OhnukiHub.exe</code></div>
-                                </div>
-                                <div class="arch-inner-arrow">
-                                    <i class="bi bi-arrow-down me-1 text-accent"></i>一括集計
-                                </div>
-                                <div class="arch-node">
-                                    <div class="fw-bold text-white small">集計ダッシュボード</div>
-                                    <div class="text-white-75" style="font-size: 0.72rem;">＆ Excel用 CSV出力</div>
-                                </div>
-                                <div class="arch-inner-arrow">
-                                    <i class="bi bi-arrow-down-up me-1 text-secondary"></i>オンライン認証<br><span class="text-white-50">（Pro利用時のみ）</span>
-                                </div>
-                                <div class="arch-node-sub">
-                                    <div class="fw-bold text-white-75" style="font-size: 0.75rem;">Gumroad API</div>
-                                    <div class="text-white-50" style="font-size: 0.7rem;">最大30日オフライン猶予</div>
-                                </div>
+                    <!-- Pro Lifetime -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro 永続ライセンス</h3>
+                                <span class="badge-pro">SPECIAL OFFER</span>
                             </div>
+                            <div class="pricing-price mb-1"><s class="text-white-50 fs-5 me-1">$119</s>$99 <span class="pricing-unit">/ 買い切り</span></div>
+                            <p class="small text-white-50 mb-4">月額不要・Special Offer（通常 $119）</p>
 
-                            <!-- Connector 1 -->
-                            <div class="arch-connector">
-                                <span class="arch-step-pill">1</span>
-                                <span class="text-white-75 fw-bold arch-conn-label" style="font-size: 0.72rem;">調査ツール作成</span>
-                                <i class="bi bi-arrow-right text-accent fs-5 arch-arrow-desktop"></i>
-                                <i class="bi bi-arrow-down text-accent fs-5 arch-arrow-mobile"></i>
-                            </div>
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>Pro サブスクの<strong>全機能を永久利用</strong></span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>正規表記・連続スキャン・最大30日期限</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>詳細監査項目すべてに対応</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>1ライセンス＝管理PC 1台（スキャナーは複数PC可）</span></li>
+                            </ul>
 
-                            <!-- Zone 2: Portable Media -->
-                            <div class="arch-zone arch-zone-media">
-                                <div class="arch-zone-title text-white-75">
-                                    <span class="text-nowrap"><i class="bi bi-usb-drive me-1"></i>持ち出し・配布媒体</span>
-                                </div>
-                                <div class="arch-node my-auto">
-                                    <div class="fw-bold text-white small mb-1">ZIP / USBメモリ<br>共有フォルダ</div>
-                                    <div class="text-white-75" style="font-size: 0.72rem;">
-                                        <code>OhnukiSan.exe</code><br>
-                                        <span class="text-white-50">＋ 任意で <code>ohnuki-pro.dat</code></span>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Connector 2 -->
-                            <div class="arch-connector">
-                                <span class="arch-step-pill">2</span>
-                                <span class="text-white-75 fw-bold arch-conn-label" style="font-size: 0.72rem;">対象PCで実行</span>
-                                <i class="bi bi-arrow-right text-accent fs-5 arch-arrow-desktop"></i>
-                                <i class="bi bi-arrow-down text-accent fs-5 arch-arrow-mobile"></i>
-                            </div>
-
-                            <!-- Zone 3: Target PCs -->
-                            <div class="arch-zone arch-zone-target">
-                                <div class="arch-zone-title text-success">
-                                    <span class="text-nowrap"><i class="bi bi-laptop me-1"></i>【現場】調査対象 PC</span>
-                                    <span class="badge bg-success bg-opacity-25 text-success border border-success border-opacity-50 text-nowrap" style="font-size: 0.65rem;">完全オフライン</span>
-                                </div>
-                                <div class="arch-node">
-                                    <div class="fw-bold text-white small"><span class="text-nowrap">Ohnuki-san</span> <span class="text-nowrap">スキャナー</span></div>
-                                    <div class="text-white-50" style="font-size: 0.72rem;"><code>OhnukiSan.exe</code><br>外部通信ゼロ</div>
-                                </div>
-                                <div class="arch-inner-arrow">
-                                    <i class="bi bi-arrow-down me-1 text-success"></i>自動生成
-                                </div>
-                                <div class="arch-node">
-                                    <div class="fw-bold text-white small">HTML レポート</div>
-                                    <div class="text-white-75" style="font-size: 0.72rem;">単一ファイル</div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Return Flow 3 -->
-                        <div class="arch-return-bar small">
-                            <span class="arch-step-pill">3</span>
-                            <i class="bi bi-arrow-return-left text-accent"></i>
-                            <span class="text-white-75">
-                                HTML レポートを回収し、管理用 PC の <strong class="text-white">Ohnuki-san Hub</strong> にドラッグ＆ドロップして一括集計・CSV出力
-                            </span>
+                            <a href="https://chililikobo.gumroad.com/l/eriiyv" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-cart-fill"></i>Gumroadで購入 ($99)
+                            </a>
                         </div>
                     </div>
+                </div>
 
-                    <p class="small text-white-50 text-center mt-3 mb-0">
-                        <i class="bi bi-stars me-1 text-accent"></i> 「サンプル5台で体験する」から、手元にレポートがなくてもすぐ試せます。
-                    </p>
-                </section>
+                <!-- 落ち着いた条件・安心表記 -->
+                <div class="pricing-reassurance">
+                    <span><i class="bi bi-pc-display"></i>1ライセンス＝管理PC 1台（<code>OhnukiHub.exe</code> はローカル配置）</span>
+                    <span><i class="bi bi-wifi-off"></i>最大30日オフライン猶予</span>
+                    <span><i class="bi bi-arrow-repeat"></i>更新時は <code>license.dat</code> を新フォルダへコピー</span>
+                    <span><i class="bi bi-info-circle"></i>旧 Lite / Plus ファイル非互換</span>
+                    <span><i class="bi bi-shield-lock"></i>Gumroad SSL決済</span>
+                    <span><a href="/contact.html" class="text-white-50 text-decoration-none hover-red"><i class="bi bi-envelope me-1"></i>お問い合わせ</a></span>
+                </div>
+            </div>
+        </section>
 
-                <!-- 6. よくある質問 (FAQ) -->
-                <section class="mb-5">
-                    <h2 class="section-title">よくあるご質問 (FAQ)</h2>
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
 
-                        <div class="accordion-item bg-dark border-secondary">
+        <!-- 5. コンパクト下部エリア（動作環境 + FAQ + 更新履歴） -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">動作環境</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item"><div class="spec-label">OS</div><div class="spec-value">Windows 11 / 10 / Server</div></div>
+                        <div class="spec-item"><div class="spec-label">Arch</div><div class="spec-value">64bit (x64)</div></div>
+                        <div class="spec-item"><div class="spec-label">Runtime</div><div class="spec-value">不要 (Native AOT)</div></div>
+                        <div class="spec-item"><div class="spec-label">出力</div><div class="spec-value">HTML / UTF-8 CSV</div></div>
+                        <div class="spec-item"><div class="spec-label">対応言語</div><div class="spec-value">全17言語</div></div>
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">よくある質問 (FAQ)</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h1">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. 旧 Ohnuki-san Lite / Plus のファイルは読み込めますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
+                                    旧 Ohnuki-san Lite / Plus のファイルは読み込めますか？
                                 </button>
                             </h3>
                             <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> いいえ、扱えません。旧 Lite（現 Free）・旧 Plus（現 Pro）・Dashboard を Hub に統合した際に形式を刷新したため、必ず Hub から書き出した最新の <code>OhnukiSan.exe</code> で生成した HTML レポートをご使用ください。
+                                <div class="accordion-body">
+                                    いいえ、扱えません。旧 Lite（現 Free）・旧 Plus（現 Pro）・Dashboard を Hub に統合した際に形式を刷新したため、必ず Hub から書き出した最新の <code>OhnukiSan.exe</code> で生成した HTML レポートをご使用ください。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h2">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Hub 本体の集計や CSV 出力は本当に無料・無制限ですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
+                                    Hub 本体の集計や CSV 出力は本当に無料・無制限ですか？
                                 </button>
                             </h3>
                             <div id="faq-c2" class="accordion-collapse collapse" aria-labelledby="faq-h2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> はい。個人・法人を問わず、集計・グラフ分析・CSV 出力・標準調査（Free）の書き出しはすべて無料・台数無制限です。
+                                <div class="accordion-body">
+                                    はい。個人・法人を問わず、集計・グラフ分析・CSV 出力・標準調査（Free）の書き出しはすべて無料・台数無制限です。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h3">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. 購入前に Pro 機能を試せますか？お試し版と正規版の違いは？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
+                                    購入前に Pro 機能を試せますか？お試し版と正規版の違いは？
                                 </button>
                             </h3>
                             <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> はい。未登録のまま<strong>24時間有効・1回実行後に <code>ohnuki-pro.dat</code> が自動削除されるお試し版（Pro Trial）</strong>で全 Pro 項目をお試しいただけます。正規 Pro ライセンスを登録すると、主に以下の 3点が解放されます：<br>
-                                    ① レポート（HTML / MD / CSV）の <code>Trial (Unregistered)</code> 表記が<strong>正規ライセンス表記＋案件メモ</strong>になり、客先納品や監査証跡にそのまま使用可能<br>
-                                    ② 自動削除を OFF にして<strong>USB メモリや共有フォルダで複数台を連続スキャン</strong>可能<br>
-                                    ③ 有効期限を<strong>1日・3日・7日・14日・30日（最大30日）</strong>から設定でき、前日準備やリモート社員への ZIP 配布でも期限切れを防止
+                                <div class="accordion-body">
+                                    はい。未登録のまま<strong class="text-white">24時間有効・1回実行後に自動削除されるお試し版</strong>で全 Pro 項目を試せます。正規 Pro ライセンスでは ①レポートの <code>Trial (Unregistered)</code> 表記が<strong class="text-white">正規ライセンス表記＋案件メモ</strong>になる、②自動削除OFFで<strong class="text-white">複数台を連続スキャン</strong>できる、③有効期限を<strong class="text-white">1・3・7・14・30日</strong>から選べる、の3点が解放されます。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h-license">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-license" aria-expanded="false" aria-controls="faq-c-license">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Pro ライセンスは複数 PC で使えますか？USB メモリ運用やアップデート時の注意点は？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-license" aria-expanded="false" aria-controls="faq-c-license">
+                                    Pro ライセンスは複数 PC で使えますか？USB メモリ運用やアップデート時の注意点は？
                                 </button>
                             </h3>
                             <div id="faq-c-license" class="accordion-collapse collapse" aria-labelledby="faq-h-license" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Pro ライセンスは<strong>1ライセンスにつき管理用 PC 1台</strong>での利用を前提としています（複数台の管理用 PC で Pro 版を利用する場合は台数分のライセンスが必要です）。<br>
-                                    一方、Hub から書き出したスキャナー（<code>OhnukiSan.exe</code> と <code>ohnuki-pro.dat</code>）は、USB メモリや共有フォルダに入れて<strong>複数台の対象 PC をスキャン</strong>できます。<br>
-                                    ※<code>license.dat</code> は端末固有に暗号化されるため、<code>OhnukiHub.exe</code> 本体は管理用 PC のローカルフォルダへ配置してください。認証済みフォルダを別 PC へコピーしたり USB メモリ上の <code>OhnukiHub.exe</code> を別 PC で起動すると、端末不一致により <code>license.dat</code> が自動削除されて未認証（Free）状態に戻り、元の PC に戻しても再認証（PC 移行用認証枠の消費）が必要になります。なお、新バージョンへのアップデート時は旧フォルダの <code>license.dat</code> を新フォルダへコピー（または上書き配置）すれば、再認証・枠消費なしで引き継げます。
+                                <div class="accordion-body">
+                                    Pro ライセンスは<strong class="text-white">1ライセンスにつき管理用 PC 1台</strong>が前提です（書き出したスキャナー <code>OhnukiSan.exe</code> と <code>ohnuki-pro.dat</code> は複数台の対象 PC で利用可能）。<code>license.dat</code> は端末固有に暗号化されるため、<code>OhnukiHub.exe</code> は管理用 PC のローカルフォルダに配置し、別 PC へのコピーや USB 起動を避けてください。新バージョン更新時は旧フォルダの <code>license.dat</code> を新フォルダへコピーすれば再認証不要で引き継げます。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h4">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. 収集データが外部へ送信されませんか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
+                                    収集データが外部へ送信されませんか？
                                 </button>
                             </h3>
                             <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> 送信されません。<code>OhnukiSan.exe</code> は外部通信を行わず、Hub の外部通信も Pro ライセンス認証・検証時の Gumroad API のみです（最大30日間のオフライン猶予に対応）。
+                                <div class="accordion-body">
+                                    送信されません。<code>OhnukiSan.exe</code> は外部通信を行わず、Hub の外部通信も Pro ライセンス認証・検証時の Gumroad API のみです（最大30日間のオフライン猶予に対応）。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h-location">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-location" aria-expanded="false" aria-controls="faq-c-location">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Windows の「位置情報」アクセス履歴に OhnukiSan が記録されるのはなぜですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-location" aria-expanded="false" aria-controls="faq-c-location">
+                                    Windows の「位置情報」アクセス履歴に OhnukiSan が記録されるのはなぜですか？
                                 </button>
                             </h3>
                             <div id="faq-c-location" class="accordion-collapse collapse" aria-labelledby="faq-h-location" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> <code>OhnukiSan.exe</code> が GPS 座標や住所などの<strong>物理的な位置情報を取得・外部送信することは一切ありません</strong>のでご安心ください。<br>
-                                    Windows 11（バージョン 24H2 以降）のプライバシー仕様により、現在接続中の Wi-Fi の状態・電波強度・周波数帯・チャネル等を確認するための Windows 標準 Wi-Fi API（<code>wlanapi.dll</code>）の呼び出しが OS 側で位置情報アクセスとして扱われるため、Windows の「設定 ＞ プライバシーとセキュリティ ＞ 位置情報」に <code>OhnukiSan</code> のアクセス履歴が記録される場合があります。<br>
-                                    なお、Windows の位置情報設定が<strong>オフの環境でもエラーにならず安全に動作</strong>します（保存済み Wi-Fi プロファイルは引き続き取得され、現在接続中の無線詳細のみ省略されます）。
+                                <div class="accordion-body">
+                                    GPS座標や住所などの物理的な位置情報は一切取得・送信しません。Windows 11（24H2以降）の仕様により、接続中のWi-Fi状態確認に使う標準API（<code>wlanapi.dll</code>）呼び出しが位置情報アクセス履歴として記録される場合があります。位置情報設定がオフの環境でもエラーにならず安全に動作します。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h5">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. .NET のインストールは必要ですか？SmartScreen 警告が出た場合は？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
+                                    .NET のインストールは必要ですか？SmartScreen 警告が出た場合は？
                                 </button>
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です（フォルダ削除でアンインストール完了）。SmartScreen が表示された場合は<strong>「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/471fe436e676d4dfb333fe9d998bcc26800a83b8cadd100fbc382a286e699ea5?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/64)</a>）。UI 言語は OS に合わせて全 17 言語から自動判定され、サイドバー・HTML レポート内・起動引数（<code>--lang &lt;Code&gt;</code>、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）で切り替えられます。
+                                <div class="accordion-body">
+                                    Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です。SmartScreen 表示時は<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/471fe436e676d4dfb333fe9d998bcc26800a83b8cadd100fbc382a286e699ea5?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/64)</a>）。
                                 </div>
                             </div>
                         </div>
 
-                    </div>
-                </section>
-
-                <!-- 7. ボトムCTAカード -->
-                <div class="card-custom text-center py-4 bg-accent-soft border-accent mb-5">
-                    <h3 class="h5 fw-bold text-white mb-2">PC 資産の調査・集計を、この1本で</h3>
-                    <p class="small text-white-75 mb-3">Hub 本体は無料・無制限。まずはダウンロードまたはサンプル5台体験をお試しください。</p>
-                    <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                            <i class="bi bi-github me-1"></i> 無料でダウンロード
-                        </a>
-                        <a href="#pro-plans" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-2 text-nowrap">
-                            <i class="bi bi-stars me-1 text-accent"></i> Proライセンスプランを見る
-                        </a>
                     </div>
                 </div>
 
-                <!-- 8. 更新履歴 -->
-                <section class="mb-5">
-                    <h2 class="section-title">更新履歴</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.12.18.0</span> <span class="text-white-50 small">2026.12.18</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">OneDrive Web での HTML レポート表示不具合を修正</strong>（内蔵スキャナー v26.12.18.0 同梱）
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>生成された HTML レポートを OneDrive Web 上で開いた際に画面が真っ白になる原因となっていた <code>&lt;script&gt;</code> ブロック内の生の <code>&lt;!--</code> 出力を解消</li>
-                                        <li>Markdown エクスポート処理および埋め込み JSON スクリプトのエスケープを強化（Markdown エクスポート時の復元機能は従来通り維持）</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">ネットワーク概要・CSV 出力の不具合修正</strong>（内蔵スキャナー v26.12.16.0 同梱）
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>IPv4 / IPv6 混在環境において、Hub の集計表示・CSV 出力・HTML レポート概要で IPv6 プレフィックス長（<code>64</code> 等）がサブネットマスクとして出力される不具合を修正</li>
-                                        <li>主 IP アドレスのアドレスファミリに合わせて、サブネットマスク・デフォルトゲートウェイ・DNS サーバーが一貫して抽出・出力されるよう改善</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.12.15.0</span> <span class="text-white-50 small">2026.12.15</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">17言語マルチリンガル対応・多言語環境改善</strong>（内蔵スキャナー v26.12.15.0 同梱）
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>Hub UI・<code>OhnukiSan.exe</code>・生成済み HTML レポートを 17 言語（<code>en</code>, <code>ja</code>, <code>zh-Hans</code>, <code>zh-Hant</code>, <code>ko</code>, <code>de</code>, <code>fr</code>, <code>es</code>, <code>pt-BR</code>, <code>it</code>, <code>nl</code>, <code>pl</code>, <code>tr</code>, <code>ru</code>, <code>vi</code>, <code>th</code>, <code>id</code>）に対応（OS 言語自動判定・サイドバー言語ピッカー・HTML レポート内言語切替・<code>--lang &lt;Code&gt;</code> 起動引数追加、旧 <code>--lang-ja</code> / <code>--lang-en</code> も互換維持）</li>
-                                        <li>ライセンス案内・FAQ・利用規約を更新（1ライセンス1管理PC の原則およびアップデート時の <code>license.dat</code> 引き継ぎ案内を明記、Windows 11 24H2 以降の Wi-Fi API 呼び出しに伴う位置情報アクセス履歴についての FAQ を追加）</li>
-                                        <li>各国語 Windows での仮想ネットワークアダプタ／Wi-Fi 状態／VPN 判定改善、および <code>SYSTEM</code> 権限実行時のユーザープロファイル・シェルフォルダ・環境変数解決を改善</li>
-                                        <li>HTML レポートの Markdown / CSV 出力および CLI 言語指定反映の改善、非グレゴリオ暦を含む国際日時パース対応、言語切替時の UI メッセージ残留やエラー表示のローカライズ修正を実施</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.11.22.0</span> <span class="text-white-50 small">2026.11.22</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">Ohnuki-san Hub 初版リリース</strong>（内蔵スキャナー v26.11.22.0 同梱）
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>集計・比較ダッシュボード（KPI・4種チャート・比較/台帳切替・サンプル5台体験・無制限 CSV 出力）</li>
-                                        <li>調査ツール作成（ZIP / フォルダ・USB / <code>.dat</code> 単体・Free / 24h Pro お試し / 自動削除設定）</li>
-                                        <li>Gumroad Pro ライセンス管理（月額 / 年額 / 永続、AES-256-GCM 保護、30日オフライン猶予）</li>
-                                        <li>はじめかたガイド・日英 UI 切替（<code>--lang-ja</code> / <code>--lang-en</code>）・多ロケール対応</li>
-                                    </ul>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-
-            </div>
-
-            <!-- 右サイドバー（PC時追従） -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- ダウンロードカード (Hub Free) -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent"><i class="bi bi-gift me-2"></i>ダウンロード（無料）</h3>
-                        <div class="mb-3 p-3 border border-accent rounded text-center">
-                            <p class="small text-white-50 mb-1">Ohnuki-san Hub + Free スキャナー</p>
-                            <p class="h3 fw-bold mb-2">FREE</p>
-                            <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button w-100">
-                                <i class="bi bi-github me-1"></i> GitHub で取得
-                            </a>
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">更新履歴</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.18.0</span>
+                            <span class="text-white-50 small">2026.12.18</span>
                         </div>
-
-                        <div class="small text-white-75">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> 集計・CSV 出力は無料・無制限</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> 標準調査 (Free) 書き出し無制限</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> 事前検証用の24hお試しPro作成に対応</p>
-                        </div>
-                    </div>
-
-                    <!-- Proライセンスカード -->
-                    <div class="card-custom mb-4" id="pro-plans">
-                        <h3 class="h5 fw-bold mb-2 text-accent"><i class="bi bi-stars me-2"></i>Pro ライセンス</h3>
-                        <p class="small text-white-75 mb-2">お試し版の制限を解除し、実務・客先納品・複数台運用に対応：</p>
-                        <ul class="list-unstyled small text-white-75 mb-3">
-                            <li class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i><strong>正規ライセンス表記</strong>で客先納品・監査証跡にそのまま使用可</li>
-                            <li class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i>USB・共有フォルダで<strong>複数台を連続スキャン</strong>（自動削除OFF）</li>
-                            <li class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i><strong>最大 30 日</strong>期限で前日準備・リモートZIP配布でも安心</li>
-                        </ul>
-
-                        <!-- 月額プラン -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <p class="small text-white-50 mb-1">月額プラン</p>
-                            <p class="h3 fw-bold mb-2">$ 7 <small class="text-white-50 plan-unit">USD / 月</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/rskilq?monthly=true" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> 月額プランで申し込む
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">いつでも解約可</p>
-                        </div>
-
-                        <!-- 年額プラン -->
-                        <div class="mb-3 p-3 border border-accent rounded text-center bg-accent-soft">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">年額プラン</p>
-                                <span class="badge bg-accent plan-badge">約42%お得！</span>
-                            </div>
-                            <p class="h3 fw-bold mb-2">$ 49 <small class="text-white-50 plan-unit">USD / 年</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/rskilq?yearly=true" target="_blank" rel="noopener noreferrer" class="btn btn-danger w-100 fw-bold">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> 年額プランで申し込む
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">約 $4.08 / 月相当</p>
-                        </div>
-
-                        <!-- 永続ライセンス（Lifetime） -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">永続ライセンス</p>
-                                <span class="badge bg-danger plan-badge font-monospace">SPECIAL OFFER</span>
-                            </div>
-                            <p class="h3 fw-bold mb-1">
-                                <s class="text-white-50 fs-6 me-1">$119</s>
-                                $ 99 <small class="text-white-50 plan-unit">USD / 買い切り</small>
-                            </p>
-                            <p class="small text-accent fw-bold mb-2">Special Offer: $99 USD (Reg. $119)</p>
-                            <a href="https://chililikobo.gumroad.com/l/eriiyv" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-cart-fill me-1"></i> Gumroadで購入する
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">月額不要・買い切り永続</p>
-                        </div>
-
-                        <!-- ライセンス・端末制限の注意事項 -->
-                        <div class="limit-alert limit-alert-danger small mb-3">
-                            <strong class="text-danger"><i class="bi bi-exclamation-circle-fill me-1"></i> 1ライセンス＝管理 PC 1台</strong>
-                            <p class="small text-white mb-0 mt-1 limit-note">
-                                Pro ライセンスは<span class="fw-bold">管理用 PC 1台につき 1ライセンス</span>です（<code>OhnukiHub.exe</code> はローカルフォルダに配置してください）。書き出したスキャナー（<code>OhnukiSan.exe</code>＋<code>ohnuki-pro.dat</code>）は<span class="fw-bold">複数 PC で利用可能</span>です。
-                            </p>
-                        </div>
-
-                        <div class="border-top border-secondary pt-2 text-center">
-                            <p class="note-text text-white-50 mb-0">
-                                <i class="bi bi-shield-lock me-1"></i>最大30日オフライン猶予 / Gumroad SSL決済
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- 動作環境スペックカード -->
-                    <div class="card-custom mt-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">動作環境</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 11 / 10 / Server</td></tr>
-                                <tr><th>Arch</th><td>64bit (x64)</td></tr>
-                                <tr><th>Runtime</th><td>不要 (Native AOT)</td></tr>
-                                <tr><th>出力</th><td>HTML / UTF-8 (BOM付) CSV</td></tr>
-                                <tr><th>言語</th><td>全17言語（日・英・中・韓ほか）</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> インストール・レジストリ変更不要。
+                        <p class="small text-white-75 mb-2">
+                            OneDrive Web 上で HTML レポートが真っ白になる不具合を修正（内蔵スキャナー v26.12.18.0 同梱）し、埋め込み JSON のエスケープ処理を強化。
                         </p>
+
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（3件）
+                                    </button>
+                                </div>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.16.0</span> <span class="text-white-50 small">2026.12.16</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">IPv4/IPv6混在環境でIPv6プレフィックス長がサブネットマスクとして出力される不具合を修正（内蔵スキャナー v26.12.16.0 同梱）。</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.15.0</span> <span class="text-white-50 small">2026.12.15</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Hub UI・スキャナー・生成HTMLを全17言語に対応（OS自動判定・<code>--lang</code> 引数追加）。多言語WindowsのNW判定、SYSTEM権限解決、位置情報FAQ・ライセンス案内を更新。</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.22.0</span> <span class="text-white-50 small">2026.11.22</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Ohnuki-san Hub 初版リリース。集計ダッシュボード・無制限CSV出力・調査ツール作成・Gumroad Proライセンス管理を統合。</div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-
-                    <!-- ※サイドバー末尾の法的リンク（利用規約等）は common.js により自動生成されます -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

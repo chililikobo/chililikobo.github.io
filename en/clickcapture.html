@@ -40,566 +40,682 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "ClickCapture",
+          "operatingSystem": "Windows 11, Windows Server 2025 (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.11.7.0",
+          "inLanguage": "en",
+          "description": "A zero-install, portable alternative to Windows Problem Steps Recorder (PSR). Automatically captures screenshots on left-click to streamline setup logs and documentation.",
+          "featureList": [
+            "Left-click synced active-window or full-screen sequential screenshot capture",
+            "Ctrl+drag rectangular area capture with red frame or dot indicator",
+            "Smart duplicate image skipping when the screen is unchanged",
+            "Instant F9/F8 hotkey toggle and auto clipboard transfer",
+            "Streamlined 2-minute AI documentation workflow",
+            "19 UI languages, USB portable, zero installation, zero registry footprint"
+          ],
+          "url": "https://chililikobo.github.io/en/clickcapture.html",
+          "downloadUrl": "https://github.com/chililikobo/ClickCapture/releases/latest",
+          "image": "https://chililikobo.github.io/img/clickcapture-main-en.png",
+          "author": {
+            "@type": "Organization",
+            "name": "chilili kobo",
+            "url": "https://chililikobo.github.io/en/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free Edition is unlimited for personal use. Corporate domain-joined PCs include a 20-capture trial per session. Pro Edition ($4/mo, $39/yr, or $69 Lifetime) is available on Gumroad."
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Clicks are not saving screenshots. What should I check?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Check whether duplicate skipping (Skip if screen unchanged) is enabled. When the screen looks identical to the previous capture, saving is intentionally skipped to avoid clutter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does ClickCapture require administrator privileges on launch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ClickCapture uses global mouse hooks to detect clicks across other apps. Windows security requires administrator privileges to capture input events targeting elevated or external windows."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Windows SmartScreen shows 'Windows protected your PC' on launch. Is it safe?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Because it is an indie utility without an EV code signing certificate, Windows may show a prompt on first launch. Click More info then Run anyway. VirusTotal reports 0/67 detections."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I trial ClickCapture on a corporate (domain-joined) PC?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Domain-joined PCs get a free 20-capture trial per session (restarting resets the counter). A Pro Edition license is required for unlimited corporate use."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My antivirus flagged ClickCapture. Is it a false positive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Global mouse hooks can occasionally trigger heuristic false positives. In a trusted environment, add ClickCapture to your antivirus exclusion list."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Captured screenshot regions are slightly offset.",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "This can happen when Windows display scaling is set above 100% (e.g., 125% or 150%). Restart ClickCapture after changing display scaling settings."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Left-clicking Paste in a context menu cancels file pasting.",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "When Copy image to clipboard is enabled, left-clicking overwrites the clipboard with the screenshot. Disable that setting, use Ctrl+V instead, or pause capture with F9 before pasting."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/clickcapture-icon256.png" alt="ClickCapture" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Click<span class="text-accent">Capture</span></h1>
+    <!-- Slim Sticky CTA Bar -->
+    <div class="sticky-cta-bar" aria-label="Quick Actions">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/clickcapture-icon256.png" alt="ClickCapture" class="sticky-cta-icon">
+                <span class="sticky-cta-title">ClickCapture</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">A zero-install, portable alternative to Windows PSR (Problem Steps Recorder)</p>
-
-            <!-- Feature & Trust Pills -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 11 Ready</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>USB Portable・Zero Registry Footprint</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>Featured on Vector / Softpedia / Impress</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-download me-1"></i> Download for Free
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>Free Download
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">*Free Edition is 100% free (unlimited for personal use / 20 captures per session trial for corporate PCs)</p>
-                <a href="#demo" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-play-circle-fill me-1"></i>Watch live demo ↓
+                <a href="#pro-plans" class="btn-v2-secondary">
+                    <i class="bi bi-stars"></i>View Pro
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Hero + Interactive 4-Tab Showcase + Trust Bar -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/clickcapture-icon256.png" alt="ClickCapture" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Click<span class="text-accent">Capture</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3">A zero-install, portable alternative to Windows PSR (Problem Steps Recorder).</p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 11 / Server 2025</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-usb-drive"></i>USB Portable · Zero Registry</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-translate"></i>19 Languages</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>Free for Personal Use</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download for Free
+                    </a>
+                    <a href="#pro-plans" class="btn-v2-secondary">
+                        Pro Plans &amp; Pricing <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">Unlimited for personal use · 20 captures/session free trial on corporate PCs</p>
+            </div>
+
+            <!-- Interactive 4-Tab Showcase (#demo) -->
+            <div class="showcase-wrap" id="demo">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-demo" data-bs-toggle="pill" data-bs-target="#pane-demo" type="button" role="tab" aria-controls="pane-demo" aria-selected="true">Live Demo</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-main" data-bs-toggle="pill" data-bs-target="#pane-main" type="button" role="tab" aria-controls="pane-main" aria-selected="false">Main Window</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-rect" data-bs-toggle="pill" data-bs-target="#pane-rect" type="button" role="tab" aria-controls="pane-rect" aria-selected="false">Area Capture</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-settings" data-bs-toggle="pill" data-bs-target="#pane-settings" type="button" role="tab" aria-controls="pane-settings" aria-selected="false">Settings</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-demo" role="tabpanel" aria-labelledby="tab-demo">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/ClickCapture_ani.gif" alt="ClickCapture Live Action Demo" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-play-circle me-2 text-secondary"></i>Live Action Demo</h4>
+                            <p>Screenshots are auto-saved sequentially into the output folder on every left-click.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-main" role="tabpanel" aria-labelledby="tab-main">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/clickcapture-main-en.png" alt="ClickCapture Main Window" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-window me-2 text-secondary"></i>Main Window</h4>
+                            <p>Toggle capturing and choose your target capture area from a clean interface.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-rect" role="tabpanel" aria-labelledby="tab-rect">
+                        <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/clickcapture-rect.png" alt="Rectangular Area Capture" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-bounding-box me-2 text-secondary"></i>Rectangular Area Capture</h4>
+                            <p>Hold Ctrl and drag to crop and save only the outlined red region.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-settings" role="tabpanel" aria-labelledby="tab-settings">
+                        <div class="screenshot-container" onclick="openGallery(3)">
+                            <img src="/img/clickcapture-set-en.png" alt="Advanced Settings" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-gear me-2 text-secondary"></i>Advanced Settings</h4>
+                            <p>Configure save formats, duplicate skipping, hotkeys, and 19 UI languages.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured &amp; Verified</span>
+                <a href="https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Capture/ClickCapture.shtml" target="_blank" rel="noopener noreferrer" class="trust-badge-link trust-badge-light">
+                    <img src="https://www.softpedia.com/_img/softpedia_100_clean.webp" alt="100% CLEAN Softpedia">
+                </a>
+                <a href="https://www.producthunt.com/products/clickcapture?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-clickcapture" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175444&amp;theme=light&amp;t=1781914869207" alt="Product Hunt">
+                </a>
+                <a href="https://alternativeto.net/software/clickcapture/about/" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/art/se524470.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2114216.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="Impress MadonoMori">
+                </a>
+                <a href="https://www.virustotal.com/gui/file/5d48ee097a0187272fbc9559465bda9a2dc6f24519f93f32474714a53ea3b854" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. Core Features Bento Grid -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title">Everything captured just by clicking</h2>
+                    <p class="v2-section-desc">Built as a modern replacement for Windows Problem Steps Recorder (PSR). Effortlessly log installer parameters and create manuals.</p>
+                </div>
 
-                <!-- 1. Product Overview -->
-                <section class="mb-5">
-                    <h2 class="section-title">Product Overview</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">"Everything you need, captured just by clicking."</p>
-                    <p class="text-white-75 mb-4">ClickCapture is a lightweight utility that automatically captures screenshots in sync with your mouse left-clicks and drag operations. Designed as a modern, zero-install alternative to the deprecated Windows Problem Steps Recorder (PSR), it logs software setup flows and installer parameters effortlessly. Fully portable, it runs as a single executable directly from a USB drive on any machine—leaving zero trace and requiring no installation.</p>
-
-                    <!-- 4 Feature Highlights Grid -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-mouse text-accent me-2"></i>Click-Synced Capture</h3>
-                            <p class="small text-white-75 mb-0">Automatically captures the active window or entire screen and saves sequentially numbered images on every click.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-bounding-box text-accent me-2"></i>Rectangular Area Capture</h3>
-                            <p class="small text-white-75 mb-0">Drag while holding down the <strong>Ctrl</strong> key to crop and capture any custom rectangular area on the fly.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-magic text-accent me-2"></i>Smart Duplicate Filtering</h3>
-                            <p class="small text-white-75 mb-0">Intelligently skips saving if the screen remains identical, keeping your folders tidy and clutter-free.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-keyboard text-accent me-2"></i>Instant Hotkey Toggle</h3>
-                            <p class="small text-white-75 mb-0">Press your assigned hotkey (default is <strong>F9</strong>; <strong>F8</strong> also available) to instantly toggle capture ON or OFF.</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 2. Live Demo -->
-                <section class="mb-5" id="demo">
-                    <h2 class="section-title">Live Action Demo</h2>
-                    <div class="card-custom p-2 text-center shadow">
-                        <img src="/img/ClickCapture_ani.gif" alt="ClickCapture Live Action Demo" class="img-fluid rounded" style="max-height: 480px; width: auto; object-fit: contain;">
-                    </div>
-                    <p class="small text-white-50 text-center mt-2 mb-0">
-                        <i class="bi bi-play-circle me-1 text-accent"></i>Live capture: Images are auto-saved directly to the folder with visual click feedback.
-                    </p>
-                </section>
-
-                <!-- 3. AI Documentation Workflow -->
-                <section class="mb-5">
-                    <div class="card-custom border-accent bg-accent-soft p-4">
-                        <h3 class="h5 fw-bold text-white mb-2"><i class="bi bi-robot text-accent me-2"></i>The 2-Minute AI Documentation Workflow</h3>
-                        <p class="small text-white-75 mb-3">
-                            Stop wasting hours taking manual screenshots and typing repetitive step guides. Combine ClickCapture with your favorite multimodal AI assistant to automate your entire documentation pipeline:
-                        </p>
-                        <ol class="small text-white-75 mb-0 ps-3">
-                            <li class="mb-1">Launch ClickCapture and click through your installer or software configuration steps.</li>
-                            <li class="mb-1">Feed the auto-captured sequence of screenshots directly into your AI assistant.</li>
-                            <li>Prompt the AI: <em>"Generate a step-by-step setup manual with parameter tables based on these screenshots."</em> ➔ <strong>Completed in under 2 minutes!</strong></li>
-                        </ol>
-                    </div>
-                </section>
-
-                <!-- 4. Main Use Cases -->
-                <section class="mb-5">
-                    <h2 class="section-title">Main Use Cases</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-robot text-accent me-2"></i>AI-assisted setup guide generation</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-clipboard-data text-accent me-2"></i>Logging installer parameters & evidence</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-book text-accent me-2"></i>Authoring user manuals & tutorials</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-display text-accent me-2"></i>Collecting presentation & training assets</div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 5. Free vs. Pro Feature Comparison -->
-                <section class="mb-5">
-                    <h2 class="section-title">Free vs. Pro Feature Comparison</h2>
-                    <p class="text-white-75">ClickCapture is available in two editions: "Free Edition" and "Pro Edition". Both editions offer identical core capture capabilities.</p>
-                    <div class="table-responsive">
-                        <table class="table table-dark table-bordered align-middle text-center small compare-table mb-0">
-                            <thead class="table-secondary text-dark">
-                                <tr>
-                                    <th>Category / Feature</th>
-                                    <th>Free Edition</th>
-                                    <th>Pro Edition</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td class="text-start">Left-click synced capture</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Rectangular area capture <small class="text-white-50">(Ctrl+Drag)</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Smart duplicate filtering</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Auto clipboard transfer</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Hotkey toggle (F9 / F8)</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-
-                                <tr class="table-active text-white fw-bold">
-                                    <td colspan="3" class="text-start">Licensing & Commercial Use</td>
-                                </tr>
-
-                                <tr>
-                                    <td class="text-start">Business & Corporate Use<br><small class="text-white-50">(Including domain-joined PCs)</small></td>
-                                    <td><span class="text-warning fw-bold">Trial (20 captures/session)</span><br><small class="text-white-50">(Unlimited for personal use)</small></td>
-                                    <td><span class="text-success fw-bold">Unrestricted<br>(Commercial use OK)</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">License Activation</td>
-                                    <td>Not required</td>
-                                    <td>Required (3 PCs per seat)<br><small class="text-white-50">(Multi-seat & Lifetime License support)</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Price</td>
-                                    <td>Free</td>
-                                    <td>From $4 USD / mo.<br><small class="text-white-50">($39 USD / yr / Lifetime $69 USD)</small></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <!-- Licensing & Device Limit Note -->
-                    <div class="limit-alert limit-alert-border small mt-3 mb-0">
-                        <h3 class="h6 fw-bold text-danger mb-2">
-                            <i class="bi bi-exclamation-triangle-fill me-2"></i>Licensing Information
-                        </h3>
-                        <p class="mb-2 text-white">Each Pro Edition license can be activated on <strong>up to 3 devices</strong> simultaneously. Multi-seat (quantity) activations are also supported.</p>
-                        <p class="mb-2 text-white-50 small">*On domain-joined PCs (corporate networks), a free trial limit of 20 captures per session is applied (restarting the app resets the trial). A Pro Edition license is required for continuous unlimited usage.</p>
-                        <p class="mb-2 text-white-50 small">*Running on 4 or more devices simultaneously per single license triggers automatic security locking. For team or enterprise deployment, please purchase additional licenses as needed.</p>
-                        <div class="p-2 bg-dark rounded border border-secondary mt-2">
-                            <p class="mb-0 text-white-75 small">
-                                <i class="bi bi-shield-check text-success me-1"></i><strong>Seamless PC Migration:</strong>
-                                When replacing or upgrading PCs, no manual deactivation is required—simply run on your new PC. If you encounter any authentication or device limit issues, feel free to <a href="/en/contact.html" class="text-accent text-decoration-none">contact support</a> anytime.
-                            </p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-mouse"></i></div>
+                            <h3>Click-Synced Capture</h3>
+                            <p>Saves sequentially numbered screenshots of the active window or full screen on every left-click.</p>
                         </div>
                     </div>
 
-                    <!-- Mobile-Only Quick Action -->
-                    <div class="card-custom d-lg-none mt-4 text-center border-accent bg-accent-soft p-3">
-                        <h3 class="h6 fw-bold text-white mb-2"><i class="bi bi-lightning-charge text-accent me-1"></i>Download & Purchase</h3>
-                        <p class="small text-white-50 mb-3">100% free for personal use. Commercial users can get started with a 1-month free trial or Lifetime license.</p>
-                        <div class="d-grid gap-2">
-                            <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-download me-1"></i> Download Free Edition
-                            </a>
-                            <a href="#pro-plans" class="btn btn-outline-danger fw-bold btn-sm py-2">
-                                <i class="bi bi-briefcase me-1"></i> View Pro Plans (from $4/mo. / Lifetime $69)
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-bounding-box"></i></div>
+                            <h3>Rectangular Area Capture</h3>
+                            <p>Hold <code>Ctrl</code> and drag to capture any custom area with selectable red frame or dot indicators.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-magic"></i></div>
+                            <h3>Smart Duplicate Skipping</h3>
+                            <p>Automatically skips saving when the screen has not changed, keeping your folders clean.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-keyboard"></i></div>
+                            <h3>Hotkey &amp; Clipboard</h3>
+                            <p>Toggle capture ON/OFF instantly with <code>F9</code> (or <code>F8</code>) and auto-copy screenshots to clipboard.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-robot"></i></div>
+                            <h3>2-Minute AI Docs</h3>
+                            <p>Feed your captured images into ChatGPT, Claude, or Gemini to auto-generate setup guides and tables.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-usb-drive"></i></div>
+                            <h3>19 Languages &amp; Portable</h3>
+                            <p>Runs directly from a USB drive with zero installation and supports 19 UI languages out of the box.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. How to Use (3 Steps) -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">How It Works</h2>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Launch &amp; Tray</h3>
+                            <p class="small text-white-50 mb-0">Extract the ZIP and launch. Optionally auto-start minimized in the system tray.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Click to Capture</h3>
+                            <p class="small text-white-50 mb-0">Simply left-click as you work. Hold <code>Ctrl</code> + drag anytime for a custom rectangular area.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Auto-Save &amp; AI</h3>
+                            <p class="small text-white-50 mb-0">Images save by date in <code>Capture/</code>—drop them into your AI assistant to build guides in minutes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. Editions & Pricing (3-Column Grid) -->
+        <section class="v2-section" id="edition-comparison">
+            <div class="container v2-container" id="pro-plans">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Pricing</div>
+                    <h2 class="v2-section-title">Simple, Transparent Pricing</h2>
+                    <p class="v2-section-desc">Identical features in both editions. Free forever for personal use; Pro Edition unlocks unlimited commercial and domain-joined PC usage.</p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <!-- Free Edition -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Free Edition</h3>
+                                <span class="badge bg-secondary bg-opacity-50 text-white-75 fw-semibold">Freeware</span>
+                            </div>
+                            <div class="pricing-price mb-1">FREE</div>
+                            <p class="small text-white-50 mb-4">All features free for personal use</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Click-synced &amp; rectangular capture</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Duplicate skipping &amp; clipboard transfer</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Hotkeys (<code>F9</code> / <code>F8</code>) &amp; 19 languages</span></li>
+                                <li><i class="bi bi-info-circle text-warning"></i><span>20 captures/session trial on corporate PCs</span></li>
+                            </ul>
+
+                            <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-github"></i>Download for Free
                             </a>
                         </div>
                     </div>
-                </section>
 
-                <!-- 6. Screenshots -->
-                <section class="mb-5">
-                    <h2 class="section-title">Screenshots</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>Click any image to enlarge (keyboard arrow keys supported for navigation).</p>
+                    <!-- Pro Subscription (Highlighted) -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card pricing-card-pro">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro Subscription</h3>
+                                <span class="badge-pro">1-Month Free Trial</span>
+                            </div>
+                            <div class="pricing-price mb-1">$39 <span class="pricing-unit">/ yr.</span></div>
+                            <p class="small text-white-50 mb-4">Save 2 months (~$3.25 / mo.)</p>
 
-                    <div class="row g-4">
-                        <!-- 1. Main Window -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/clickcapture-main-en.png" alt="Main Window" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-window me-1"></i>Main Window</h4>
-                                <p class="text-white-75 small mb-0">Start captures and configure target capture area settings.</p>
-                            </div>
-                        </div>
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Unlimited on corporate &amp; domain PCs</strong></span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>Valid on up to <strong>3 devices</strong> per license</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>1-month free trial · cancel anytime</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>Commercial use &amp; all updates included</span></li>
+                            </ul>
 
-                        <!-- 2. Rectangular Area Capture -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/clickcapture-rect.png" alt="Rectangular Area Capture" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-bounding-box me-1"></i>Rectangular Area Capture</h4>
-                                <p class="text-white-75 small mb-0">Hold Ctrl and drag to crop and capture only the selected red outline area.</p>
-                            </div>
-                        </div>
-
-                        <!-- 3. Advanced Settings -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(2)">
-                                <img src="/img/clickcapture-set-en.png" alt="Advanced Settings" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-gear me-1"></i>Advanced Settings</h4>
-                                <p class="text-white-75 small mb-0">Expand advanced settings to configure formats, hotkeys, and duplicate skip thresholds.</p>
-                            </div>
-                        </div>
-
-                        <!-- 4. Language Selection Menu 1 -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(3)">
-                                <img src="/img/clickcapture-lang1-en.png" alt="Language Selection Menu 1" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-translate me-1"></i>Language Selection Menu (1/2)</h4>
-                                <p class="text-white-75 small mb-0">Multilingual display support allows quick switching of the UI language directly from settings.</p>
-                            </div>
-                        </div>
-
-                        <!-- 5. Language Selection Menu 2 -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(4)">
-                                <img src="/img/clickcapture-lang2-en.png" alt="Language Selection Menu 2" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-translate me-1"></i>Language Selection Menu (2/2)</h4>
-                                <p class="text-white-75 small mb-0">Supports 19 languages out of the box to seamlessly match your international OS environment.</p>
-                            </div>
-                        </div>
-
-                        <!-- 6. Enterprise Environment Detection -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(5)">
-                                <img src="/img/clickcapture-ent-en.png" alt="Enterprise Environment Detection" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-building me-1"></i>Enterprise Environment Detection</h4>
-                                <p class="text-white-75 small mb-0">Domain-joined PCs include a 20-capture free trial per session. Continuous unlimited use requires Pro Edition.</p>
+                            <div class="d-flex flex-column gap-2">
+                                <a href="https://chililikobo.gumroad.com/l/ascvm?yearly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-primary w-100">
+                                    <i class="bi bi-box-arrow-up-right"></i>Subscribe Yearly ($39)
+                                </a>
+                                <a href="https://chililikobo.gumroad.com/l/ascvm?monthly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary btn-v2-sm w-100">
+                                    Try Monthly ($4/mo) Free
+                                </a>
                             </div>
                         </div>
                     </div>
-                </section>
 
-                <!-- 7. How to Use -->
-                <section class="mb-5">
-                    <h2 class="section-title">How to Use</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold text-white">Startup & Background</h4>
-                                <p class="small mb-0 text-white-75">Runs quietly in the system tray upon Windows startup (configurable via settings).</p>
+                    <!-- Pro Lifetime -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro Lifetime</h3>
+                                <span class="badge-pro">LIFETIME</span>
                             </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold text-white">Executing Captures</h4>
-                                <p class="small mb-0 text-white-75">Images save automatically on left-click when active. Use Ctrl + Drag for custom rectangular crops.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold text-white">Saving & Viewing</h4>
-                                <p class="small mb-0 text-white-75">Files are sequentially saved by date inside the "Capture" folder next to the executable.</p>
-                            </div>
+                            <div class="pricing-price mb-1">$69 <span class="pricing-unit">/ one-time</span></div>
+                            <p class="small text-white-50 mb-4">No subscriptions · Own it forever</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span><strong>Unlimited on corporate &amp; domain PCs</strong></span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>Valid on up to <strong>3 devices</strong> per license</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>Multi-seat (quantity) purchases supported</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>Commercial use &amp; lifetime updates</span></li>
+                            </ul>
+
+                            <a href="https://chililikobo.gumroad.com/l/jmial" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-cart-fill"></i>Buy Lifetime ($69)
+                            </a>
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <!-- 8. Frequently Asked Questions (FAQ) -->
-                <section class="mb-5">
-                    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+                <!-- Calm License & Reassurance Notes -->
+                <div class="pricing-reassurance">
+                    <span><i class="bi bi-pc-display"></i>Up to 3 devices/license (4+ locks automatically)</span>
+                    <span><i class="bi bi-arrow-repeat"></i>Seamless PC migration (no deactivation needed)</span>
+                    <span><i class="bi bi-shield-lock"></i>SSL-encrypted Gumroad checkout</span>
+                    <span><a href="/en/contact.html" class="text-white-50 text-decoration-none hover-red"><i class="bi bi-envelope me-1"></i>Contact Support</a></span>
+                </div>
+            </div>
+        </section>
 
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
 
-                        <!-- 1. Duplicate skipping -->
-                        <div class="accordion-item bg-dark border-secondary">
+        <!-- 5. Compact Bottom Area (Specs + FAQ + Changelog) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <!-- Specifications -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">System Requirements</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item">
+                            <div class="spec-label">OS</div>
+                            <div class="spec-value">Windows 11<br><span class="small fw-normal text-white-50">Windows Server 2025</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Arch</div>
+                            <div class="spec-value">64-bit (x64)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Runtime</div>
+                            <div class="spec-value">None required</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Languages</div>
+                            <div class="spec-value">19 Languages</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Form Factor</div>
+                            <div class="spec-value">USB Portable<br><span class="small fw-normal text-white-50">Zero Registry Footprint</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Frequently Asked Questions</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h1">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. No images are saved when I click. Is the app working properly?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
+                                    Clicks are not saving screenshots. What should I check?
                                 </button>
                             </h3>
                             <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Check if the "Skip duplicate images" setting is enabled.<br>
-                                    When turned on, the app skips saving if the screen area is identical to the previous capture to prevent redundant files. Try turning this setting OFF temporarily to verify normal capture behavior.
+                                <div class="accordion-body">
+                                    Check whether duplicate skipping ("Skip if screen unchanged") is enabled. When the captured region looks identical to the previous shot, saving is intentionally skipped to avoid clutter. Try turning it off to test.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 2. Admin rights -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h2">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Why does the application require Administrator privileges at launch?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
+                                    Why does ClickCapture require administrator privileges on launch?
                                 </button>
                             </h3>
                             <div id="faq-c2" class="accordion-collapse collapse" aria-labelledby="faq-h2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Administrator rights are required to monitor mouse click operations across all other applications (Global Hook).<br>
-                                    Under Windows security architecture, standard applications cannot monitor input events occurring inside elevated windows without running elevated.
+                                <div class="accordion-body">
+                                    ClickCapture uses global mouse hooks to monitor and capture clicks across other applications. Under Windows security rules, administrator privileges are required to detect input events reliably across all apps.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 3. SmartScreen warning -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h3">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. I get a blue "Windows protected your PC" (SmartScreen) warning when launching. Is it safe?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
+                                    Windows SmartScreen shows "Windows protected your PC" on launch. Is it safe?
                                 </button>
                             </h3>
                             <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes, it is 100% safe. ClickCapture is a lightweight indie utility and does not include an expensive corporate EV code-signing certificate, causing Windows SmartScreen to display a standard caution dialog.<br>
-                                    To run the application, simply click <strong>"More info"</strong> and select <strong>"Run anyway"</strong>.<br>
-                                    Additionally, the binary is thoroughly verified clean on VirusTotal with 0/67 detections (<a href="https://www.virustotal.com/gui/file/5d48ee097a0187272fbc9559465bda9a2dc6f24519f93f32474714a53ea3b854" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/67)</a>).
+                                <div class="accordion-body">
+                                    Yes. Because ClickCapture is an indie utility without an EV code signing certificate, Windows may show a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to start (<a href="https://www.virustotal.com/gui/file/5d48ee097a0187272fbc9559465bda9a2dc6f24519f93f32474714a53ea3b854" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/67)</a>).
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Enterprise Trial in Corporate Domain -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h-domain">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-domain" aria-expanded="false" aria-controls="faq-c-domain">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Can I test ClickCapture in an enterprise / domain-joined environment?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-domain" aria-expanded="false" aria-controls="faq-c-domain">
+                                    Can I trial ClickCapture on a corporate (domain-joined) PC?
                                 </button>
                             </h3>
                             <div id="faq-c-domain" class="accordion-collapse collapse" aria-labelledby="faq-h-domain" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes! Starting with v26.11.3.0, ClickCapture provides a free trial of 20 captures per session on domain-joined PCs. Restarting the application resets the session limit, allowing you to thoroughly evaluate functionality in your corporate environment. For continuous unlimited usage, please purchase a Pro Edition license (Monthly, Yearly, or Lifetime).
+                                <div class="accordion-body">
+                                    Yes. Domain-joined PCs include a free 20-capture trial per session (restarting the app resets the trial). For continuous unlimited use in corporate or commercial environments, please purchase a Pro Edition license.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 4. Antivirus false positive -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h4">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. My antivirus software flagged the utility as suspicious.
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
+                                    My antivirus flagged ClickCapture. Is it a false positive?
                                 </button>
                             </h3>
                             <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Because the application uses low-level Windows API hooks to detect clicks, certain antivirus heuristic engines can mistakenly identify it as a false positive.<br>
-                                    If you run the app in a trusted environment, please add `ClickCapture.exe` to your security software's whitelist / exclusion list.
+                                <div class="accordion-body">
+                                    Because ClickCapture uses global mouse hooks, antivirus software may occasionally trigger a heuristic false positive. In a trusted environment, add ClickCapture to your antivirus exclusion list.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 5. Scaling misalignment -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h5">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. The boundaries of captured screenshots seem offset or misaligned.
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
+                                    Captured screenshot regions are slightly offset.
                                 </button>
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> This can happen if your Windows display scaling (DPI scaling) is set to a non-100% ratio (e.g., 125% or 150%).<br>
-                                    If you changed your display scale while the app was running, please restart ClickCapture to adapt to the new scaling ratio.
+                                <div class="accordion-body">
+                                    This can occur when Windows display scaling is set above 100% (such as 125% or 150%). After changing display scaling settings, exit and relaunch ClickCapture.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 6. Clipboard paste conflicts -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h6">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. I cannot paste copied files when I left-click "Paste" from the context menu.
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
+                                    Left-clicking "Paste" in a context menu cancels file pasting.
                                 </button>
                             </h3>
                             <div id="faq-c6" class="accordion-collapse collapse" aria-labelledby="faq-h6" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <p class="mb-2"><strong>A.</strong> When "Copy captured image to clipboard" is active, clicking "Paste" immediately overwrites the clipboard with the new screenshot, canceling the file paste action.</p>
-                                    <p class="mb-2">To copy and paste files without interference, use one of the following methods:</p>
+                                <div class="accordion-body">
+                                    <p class="mb-2">When "Copy image to clipboard" is enabled, left-clicking immediately overwrites the clipboard with the captured screenshot, canceling the pending file paste.</p>
                                     <ul class="mb-0 ps-3">
-                                        <li><strong>Adjust Settings (Recommended):</strong> In the main window under "Advanced Settings", uncheck "Copy image to clipboard".</li>
-                                        <li><strong>Use Keyboard Shortcut:</strong> Paste files using the <kbd>Ctrl</kbd> + <kbd>V</kbd> shortcut instead of left-clicking context menu items.</li>
-                                        <li><strong>Temporary Pause:</strong> Press your hotkey (default is <kbd>F9</kbd>) to temporarily pause capture before pasting.</li>
+                                        <li><strong class="text-white">Adjust Settings (Recommended):</strong> Uncheck "Copy image to clipboard" under Advanced Settings.</li>
+                                        <li><strong class="text-white">Use Keyboard Shortcut:</strong> Paste files using <code>Ctrl + V</code> instead of left-clicking context menu items.</li>
+                                        <li><strong class="text-white">Temporary Pause:</strong> Press your hotkey (default <code>F9</code>) to pause capture before pasting.</li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
 
                     </div>
-                </section>
-
-                <!-- Bottom CTA Card -->
-                <div class="card-custom text-center py-4 bg-accent-soft border-accent mb-5">
-                    <h3 class="h5 fw-bold text-white mb-2">Ready to try the Free Edition?</h3>
-                    <p class="small text-white-50 mb-3">100% free for personal use. Corporate PCs include a 20-capture free trial. Simply extract the ZIP and run.</p>
-                    <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                            <i class="bi bi-download me-1"></i> Download for Free
-                        </a>
-                        <a href="#pro-plans" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-2">
-                            <i class="bi bi-briefcase me-2"></i> View Pro Edition Plans
-                        </a>
-                    </div>
                 </div>
 
-                <!-- 9. Changelog -->
-                <section class="mb-5">
-                    <h2 class="section-title">Changelog</h2>
-                    <div class="card-custom">
-                        <!-- Latest 5 items -->
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Improved license authentication and background verification (extended offline grace period, license seat protection, and security enhancements).<br>
-                                    Enhanced capture stability and overall performance across various display environments.
-                                </div>
-                            </li>
+                <!-- Changelog (Latest 1 + Collapsible History) -->
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">Changelog</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.7.0</span>
+                            <span class="text-white-50 small">2026.11.07</span>
+                        </div>
+                        <p class="small text-white-75 mb-2">
+                            Improved license authentication and background verification (extended offline grace period, license seat protection, security enhancements), plus enhanced capture stability across display environments.
+                        </p>
 
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.11.3.0</span> <span class="text-white-50 small">2026.11.03</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Added support for Lifetime licenses and multi-seat (quantity) activation.<br>
-                                    Added a 20-capture free trial for domain-joined (enterprise) environments.<br>
-                                    Added license purchase plan menu (Monthly/Yearly/Lifetime) and active plan display.<br>
-                                    Fixed synchronization issues between task tray menu and capture ON/OFF state.
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.11.1.0</span> <span class="text-white-50 small">2026.11.01</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Improved license activation handling (prevented unintended use count consumption on email mismatch, added masking for sensitive license inputs).<br>
-                                    Improved window position and state management when minimizing to and restoring from the system tray.<br>
-                                    Enhanced stability and bug fixes across capture operations, rectangular selection, and overlay indicators.
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.10.2.0</span> <span class="text-white-50 small">2026.10.2</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Added indicator shape switching (red circle / red rectangle) for Rectangular Capture with Ctrl.
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.9.27.0</span> <span class="text-white-50 small">2026.09.27</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Added "Rectangular Area Capture" feature, allowing area-specific crops by dragging with the mouse while holding the Ctrl key.
-                                </div>
-                            </li>
-                        </ul>
-
-                        <!-- Older changelog entries (collapsed) -->
-                        <div class="accordion accordion-flush mt-3" id="olderChangelogAccordion">
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history text-accent me-2"></i>Older Release Notes
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (10)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
                                             <li class="changelog-item">
-                                                <span class="badge bg-secondary me-2">v26.9.25.0</span> <span class="text-white-50 small">2026.09.25</span>
+                                                <span class="badge bg-secondary me-2">v26.11.3.0</span> <span class="text-white-50 small">2026.11.03</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">
-                                                    Updated duplicate image detection algorithm.<br>
-                                                    Improved Task Scheduler handling for auto-start stability.
+                                                    Added Lifetime license and multi-seat activation, 20-capture free trial for domain-joined PCs, plan purchase menu, and tray menu ON/OFF sync fixes.
                                                 </div>
                                             </li>
-
-                                            <li class="changelog-item mt-3">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.1.0</span> <span class="text-white-50 small">2026.11.01</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Improved license activation handling (email mismatch protection, masked input), tray window restoration, and overall capture stability.
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.10.2.0</span> <span class="text-white-50 small">2026.10.2</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Added indicator shape switching (red circle / red rectangle) for Rectangular Capture with Ctrl.
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.27.0</span> <span class="text-white-50 small">2026.09.27</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Added Rectangular Area Capture (Ctrl + drag).
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.25.0</span> <span class="text-white-50 small">2026.09.25</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Updated duplicate image detection algorithm and improved Task Scheduler auto-start stability.
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.6.18.0</span> <span class="text-white-50 small">2026.06.18</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">
                                                     Implemented multilingual UI support across 19 languages.
                                                 </div>
                                             </li>
-
-                                            <li class="changelog-item mt-3">
+                                            <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.6.13.1</span> <span class="text-white-50 small">2026.06.13</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">
-                                                    Added double-click on preview image to open in default viewer.<br>
-                                                    Added "Open Last Image" option to the system tray context menu.
+                                                    Added double-click on preview to open default viewer and "Open Last Image" in the system tray menu.
                                                 </div>
                                             </li>
-
-                                            <li class="changelog-item mt-3">
+                                            <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.6.7.2</span> <span class="text-white-50 small">2026.06.07</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">
-                                                    Added option to choose capture toggle hotkey between "F8" and "F9" (Default: "F9").<br>
-                                                    Added single-instance execution protection.
+                                                    Added F8 / F9 hotkey selection (default F9) and single-instance execution protection.
                                                 </div>
                                             </li>
-
-                                            <li class="changelog-item mt-3">
+                                            <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.6.2.0</span> <span class="text-white-50 small">2026.06.02</span>
-                                                <div class="mt-1 ps-1 text-white-75 small">Improved image saving and folder operation reliability, minor UI tweaks.</div>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Improved image saving reliability and minor UI tweaks.
+                                                </div>
                                             </li>
-
-                                            <li class="changelog-item mt-3">
+                                            <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.5.30.3</span> <span class="text-white-50 small">2026.05.30</span>
-                                                <div class="mt-1 ps-1 text-white-75 small">ClickCapture initial release.</div>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    ClickCapture initial release.
+                                                </div>
                                             </li>
                                         </ul>
                                     </div>
@@ -607,147 +723,11 @@
                             </div>
                         </div>
                     </div>
-                </section>
-
-            </div>
-
-            <!-- Right Sticky Sidebar -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- Download Card (Free Edition) -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <p class="small text-white-75 mb-3">Free for personal use. Enjoy all features at zero cost with the Free Edition.</p>
-                        <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light w-100 fw-bold mb-4">
-                            <i class="bi bi-github me-2"></i>Download from GitHub
-                        </a>
-
-                        <div class="border-top border-secondary pt-3 mt-2 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">Trusted & Featured On</p>
-
-                            <div class="badge-row">
-                                <div class="badge-item badge-bg-white">
-                                    <a href="https://www.softpedia.com/get/Multimedia/Graphic/Graphic-Capture/ClickCapture.shtml" target="_blank" rel="noopener">
-                                        <img src="https://www.softpedia.com/_img/softpedia_100_clean.webp" alt="100% CLEAN Softpedia">
-                                    </a>
-                                </div>
-
-                                <div class="badge-item">
-                                    <a href="https://www.producthunt.com/products/clickcapture?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-clickcapture" target="_blank" rel="noopener noreferrer">
-                                        <img alt="Product Hunt" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175444&amp;theme=light&amp;t=1781914869207">
-                                    </a>
-                                </div>
-
-                                <div class="badge-item">
-                                    <a href="https://alternativeto.net/software/clickcapture/about/" target="_blank" rel="noopener">
-                                        <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
-                                    </a>
-                                </div>
-
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/art/se524470.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2114216.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="Impress MadonoMori">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Pro Edition Card -->
-                    <div class="card-custom" id="pro-plans">
-                        <h3 class="h5 fw-bold mb-2 text-accent">Pro Edition License Plans</h3>
-                        <p class="small text-white-75 mb-3">A Pro Edition license is required for continuous unlimited usage in corporate domain-joined PCs or commercial workflows.</p>
-
-                        <div class="alert alert-trial py-2 px-3 mb-3 rounded text-center">
-                            <i class="bi bi-gift-fill me-2"></i><strong>1-Month Free Trial for Subscriptions!</strong>
-                        </div>
-
-                        <!-- Monthly Plan -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <p class="small text-white-50 mb-1">Monthly Plan</p>
-                            <p class="h3 fw-bold mb-2">$ 4 <small class="text-white-50 plan-unit">/ mo.</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/ascvm?monthly=true" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> Start 1-Month Free Trial
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">Monthly recurring (cancel anytime)</p>
-                        </div>
-
-                        <!-- Yearly Plan -->
-                        <div class="mb-3 p-3 border border-accent rounded text-center bg-accent-soft">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">Yearly Plan</p>
-                                <span class="badge bg-accent plan-badge">Save 2 Months!</span>
-                            </div>
-                            <p class="h3 fw-bold mb-2">$ 39 <small class="text-white-50 plan-unit">/ yr.</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/ascvm?yearly=true" target="_blank" rel="noopener noreferrer" class="btn btn-danger w-100 fw-bold">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> Subscribe Yearly
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">Annual billing (~$3.25 / mo.)</p>
-                        </div>
-
-                        <!-- Lifetime License -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">Lifetime License</p>
-                                <span class="badge bg-danger plan-badge font-monospace">LIFETIME</span>
-                            </div>
-                            <p class="h3 fw-bold mb-2">$ 69 <small class="text-white-50 plan-unit">/ one-time</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/jmial" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> Buy on Gumroad
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">One-time payment (no subscriptions, multi-seat supported)</p>
-                        </div>
-
-                        <!-- Device Limit Notice -->
-                        <div class="limit-alert limit-alert-danger small mb-3">
-                            <strong class="text-danger"><i class="bi bi-exclamation-circle-fill me-1"></i> Device Limit & Multi-Seat Notice</strong>
-                            <p class="small text-white mb-0 mt-1 limit-note">
-                                Valid on up to <strong>3 devices</strong> per license. Multi-seat (quantity) activations are supported. No manual deactivation required when migrating to a new PC.
-                            </p>
-                        </div>
-
-                        <div class="small text-white-75 mb-3">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> First month of subscription is 100% free</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Cancel anytime during the trial period</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> Commercial use & latest updates included</p>
-                        </div>
-
-                        <!-- Secure Checkout Note -->
-                        <div class="border-top border-secondary pt-2 text-center">
-                            <p class="note-text text-white-50 mb-0">
-                                <i class="bi bi-shield-lock me-1"></i>Payments securely processed via Gumroad (SSL 256-bit encryption)
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- System Requirements Card -->
-                    <div class="card-custom mt-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">System Requirements</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 11<br>Windows Server 2025</td></tr>
-                                <tr><th>Arch</th><td>64-bit (x64)</td></tr>
-                                <tr><th>Runtime</th><td>None required</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> Truly portable. Zero installation or registry changes required. Runs directly from USB drives.
-                        </p>
-                    </div>
-
-                    <!-- Legal links (Terms of Service, etc.) at the bottom of the sidebar are automatically generated by common.js -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

@@ -12,18 +12,18 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Robocopy Scheduler | chilili kobo - Smart PC Utilities</title>
-    <meta name="description" content="An intuitive GUI frontend and scheduler for the powerful Windows Robocopy tool. Automate file synchronization and background backups without command-line complexity.">
+    <title>Robocopy Scheduler - GUI Automation &amp; Scheduler for Windows Robocopy | chilili kobo</title>
+    <meta name="description" content="An intuitive GUI frontend and scheduler for Windows Robocopy. Automate file synchronization and background backups with Slack/ntfy notifications and sleep prevention—no batch scripting required.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="chilili kobo">
-    <meta property="og:title" content="Robocopy Scheduler | chilili kobo - Smart PC Utilities">
+    <meta property="og:title" content="Robocopy Scheduler - GUI Automation &amp; Scheduler for Windows Robocopy | chilili kobo">
     <meta property="og:description" content="Intuitive GUI frontend and scheduler for Windows Robocopy. Automate background backups effortlessly.">
     <meta property="og:url" content="https://chililikobo.github.io/en/robocopyscheduler.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-robocopyscheduler-en.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Robocopy Scheduler | chilili kobo - Smart PC Utilities">
+    <meta name="twitter:title" content="Robocopy Scheduler - GUI Automation &amp; Scheduler for Windows Robocopy | chilili kobo">
     <meta name="twitter:description" content="Intuitive GUI frontend and scheduler for Windows Robocopy. Automate background backups effortlessly.">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-robocopyscheduler-en.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -40,598 +40,618 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Robocopy Scheduler",
+          "operatingSystem": "Windows 10, Windows 11, Windows Server 2016–2025 (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.12.8.0",
+          "inLanguage": "en",
+          "description": "Intuitive GUI frontend and scheduler for Windows Robocopy. Automate mirror syncs and scheduled backups with Slack/ntfy notifications, sleep prevention, live logs, and path safety checks.",
+          "featureList": [
+            "One-click GUI presets for /MIR, /E, /E /XO, /COMPRESS, /ZB, and /DCOPY:DAT",
+            "Flexible scheduling: hourly, daily, weekly, monthly, and custom Cron expressions",
+            "Automatic sleep prevention while waiting for backups and system tray residence",
+            "Real-time execution/error logs, CSV export, and Slack Webhook / ntfy.sh notifications",
+            "Path safety validation preventing infinite loops and parent folder deletion in /MIR mode",
+            "16 UI languages, .NET 10 Native AOT, zero-install portable executable"
+          ],
+          "url": "https://chililikobo.github.io/en/robocopyscheduler.html",
+          "downloadUrl": "https://github.com/chililikobo/RobocopyScheduler/releases/latest",
+          "image": "https://chililikobo.github.io/img/robocopyscheduler-main-en.png",
+          "author": {
+            "@type": "Organization",
+            "name": "chilili kobo",
+            "url": "https://chililikobo.github.io/en/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free Edition includes full features on personal/unmanaged PCs (14-day full trial on corporate domain PCs). Pro Edition ($4/mo, $39/yr, or $69 Lifetime) is available on Gumroad."
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Windows SmartScreen shows 'Windows protected your PC' on launch. Is it safe?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Because it does not hold an EV code signing certificate, Windows may show a prompt on first launch. Click More info then Run anyway. VirusTotal reports 0/66 detections."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is this different from Windows Task Scheduler + batch scripts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Eliminates batch script debugging and maintenance while adding an intuitive GUI, sleep prevention, live logs, CSV export, and Slack/ntfy notifications."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I trial scheduled automation on a corporate (domain-joined) PC?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Domain-joined and Entra ID PCs include a 14-day full-feature trial. After the trial, manual runs remain free forever; ongoing scheduled runs require a Pro license."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is .NET Runtime installation required?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Compiled with .NET 10 Native AOT as a standalone portable executable with zero registry changes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will my PC go to sleep and skip a scheduled backup?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Enable 'Prevent automatic sleep while waiting for schedules' in General Settings to keep the system awake until your backup finishes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How are Robocopy exit codes classified as errors?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Following Robocopy's bitmask spec, exit codes 0–7 are treated as success/warnings, while 8 and above trigger error logging and notifications."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I receive external notifications on completion or errors?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Configure a Slack Webhook URL or ntfy.sh topic in General Settings to receive automatic alerts."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Robocopy <span class="text-accent">Scheduler</span></h1>
+    <!-- Slim Sticky CTA Bar -->
+    <div class="sticky-cta-bar" aria-label="Quick Actions">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="sticky-cta-icon">
+                <span class="sticky-cta-title">Robocopy Scheduler</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">Automate Robocopy without command-line complexity via an intuitive GUI scheduler</p>
-
-            <!-- Feature & Trust Pills -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 / Server Ready</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-lightning-charge text-accent me-1"></i>.NET 10 Native AOT (Ultra-Fast)</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>USB Portable・Zero Registry Footprint</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>Featured on Vector / Impress</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-download me-1"></i> Download for Free
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>Free Download
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">*Free Edition is 100% free for personal use (14-day free trial for enterprise environments)</p>
-                <a href="#demo" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-play-circle-fill me-1"></i>Watch live demo ↓
+                <a href="#pro-plans" class="btn-v2-secondary">
+                    <i class="bi bi-stars"></i>View Pro
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Hero + 4-Tab Showcase + Trust Bar -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Robocopy <span class="text-accent">Scheduler</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3">Automate Windows Robocopy without batch scripting via an intuitive GUI scheduler.</p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-lightning-charge"></i>Native AOT · Portable</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-translate"></i>16 Languages</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>Free for Personal Use</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download for Free
+                    </a>
+                    <a href="#pro-plans" class="btn-v2-secondary">
+                        Pro Plans &amp; Pricing <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">Full features free on personal PCs · 14-day full trial on corporate domain PCs</p>
+            </div>
+
+            <!-- 4-Tab Showcase (#demo) -->
+            <div class="showcase-wrap" id="demo">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-demo" data-bs-toggle="pill" data-bs-target="#pane-demo" type="button" role="tab" aria-controls="pane-demo" aria-selected="true">Live Demo</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-main" data-bs-toggle="pill" data-bs-target="#pane-main" type="button" role="tab" aria-controls="pane-main" aria-selected="false">Job Setup</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-log" data-bs-toggle="pill" data-bs-target="#pane-log" type="button" role="tab" aria-controls="pane-log" aria-selected="false">Logs</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-settings" data-bs-toggle="pill" data-bs-target="#pane-settings" type="button" role="tab" aria-controls="pane-settings" aria-selected="false">Alerts &amp; Settings</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-demo" role="tabpanel" aria-labelledby="tab-demo">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/RobocopyScheduler_ani.gif" alt="Robocopy Scheduler Live Demo" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-play-circle me-2 text-secondary"></i>Live Action Demo</h4>
+                            <p>Pick your folders in the GUI, run Robocopy in one click, and inspect logs immediately.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-main" role="tabpanel" aria-labelledby="tab-main">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/robocopyscheduler-main-en.png" alt="Job Configuration Screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-window me-2 text-secondary"></i>Job Configuration</h4>
+                            <p>Set source/destination paths, modes (/MIR or /E), and schedules without touching CLI flags.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-log" role="tabpanel" aria-labelledby="tab-log">
+                        <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/robocopyscheduler-log-en.png" alt="Execution & Error Logs" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-journal-text me-2 text-secondary"></i>Execution &amp; Error Logs</h4>
+                            <p>Monitor live run history and error details with one-click CSV export.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-settings" role="tabpanel" aria-labelledby="tab-settings">
+                        <div class="screenshot-container" onclick="openGallery(3)">
+                            <img src="/img/robocopyscheduler-set-en.png" alt="General Settings" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-gear me-2 text-secondary"></i>General Settings &amp; Alerts</h4>
+                            <p>Configure startup, sleep prevention, 16 UI languages, and Slack / ntfy.sh notifications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured &amp; Verified</span>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2142402.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="Impress MadonoMori">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/util/se524416.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. Core Features Bento Grid -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title">Safe automated backups without batch scripts</h2>
+                    <p class="v2-section-desc">Automate NAS and file server synchronization reliably in a clean GUI—no complex Robocopy syntax to memorize.</p>
+                </div>
 
-                <!-- 1. Product Overview -->
-                <section class="mb-5">
-                    <h2 class="section-title">Product Overview</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">"The full power of Robocopy, made simple with an intuitive GUI and scheduling."</p>
-                    <p class="text-white-75 mb-4">Robocopy Scheduler is an intuitive GUI frontend and scheduler management tool for Windows Robocopy. Without memorizing complicated command-line parameters, you can easily configure mirror syncs (/MIR), multithreading (/MT), and SMB compression (/COMPRESS) right within an elegant interface to run automated background backups seamlessly.</p>
-
-                    <!-- 6 Feature Highlights Grid -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-sliders text-accent me-2"></i>Intuitive GUI & Advanced Options</h3>
-                            <p class="small text-white-75 mb-0">Configure mirror sync (/MIR), safe copy (/E), update-only (/E /XO), SMB compression (/COMPRESS), and backup mode (/ZB) with single-click ease.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-calendar-check text-accent me-2"></i>Flexible Scheduling</h3>
-                            <p class="small text-white-75 mb-0">Schedule backups hourly, daily, weekly, monthly, or with standard Cron expressions to run reliably in the background.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-moon-stars text-accent me-2"></i>Sleep Prevention & System Tray</h3>
-                            <p class="small text-white-75 mb-0">Built-in option to prevent unexpected PC sleep while waiting for backups. Supports silent auto-start in the system tray on Windows boot.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-bell text-accent me-2"></i>External Webhooks & CSV Logs</h3>
-                            <p class="small text-white-75 mb-0">Automatically send backup notifications to Slack Webhooks or ntfy.sh. Includes real-time log viewer and CSV export functionality.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-translate text-accent me-2"></i>Multilingual UI (16 Languages)</h3>
-                            <p class="small text-white-75 mb-0">Supports 16 languages including English, Japanese, Chinese (Simplified &amp; Traditional), Korean, and major European/Asian languages with automatic OS language detection and instant switching.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-check text-accent me-2"></i>Path Safety &amp; High Reliability</h3>
-                            <p class="small text-white-75 mb-0">Built-in folder path validation prevents infinite-loop copying and accidental parent folder deletion in Mirror (/MIR) mode, backed by automatic corrupted-file recovery and sleep/resume resilience.</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 2. Live Action Demo -->
-                <section class="mb-5" id="demo">
-                    <h2 class="section-title">Live Action Demo</h2>
-                    <div class="card-custom p-2 text-center shadow">
-                        <img src="/img/RobocopyScheduler_ani.gif" alt="Robocopy Scheduler Live Demo" class="img-fluid rounded" style="max-height: 480px; width: auto; object-fit: contain;">
-                    </div>
-                    <p class="small text-white-50 text-center mt-2 mb-0">
-                        <i class="bi bi-play-circle me-1 text-accent"></i>Live action: Set source & destination paths in GUI, and trigger backups with real-time log monitoring.
-                    </p>
-                </section>
-
-                <!-- 3. Main Use Cases -->
-                <section class="mb-5">
-                    <h2 class="section-title">Main Use Cases</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-hdd-network text-accent me-2"></i>Periodic syncs for large datasets, NAS, & file servers</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-lightning-charge text-accent me-2"></i>Fast multi-threaded & SMB-compressed site-to-site transfers</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-shield-lock text-accent me-2"></i>System-level backups bypassing permission access errors (/ZB)</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-clock-history text-accent me-2"></i>Unobtrusive background automated sync schedules</div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 4. Free vs. Pro Feature Comparison -->
-                <section class="mb-5">
-                    <h2 class="section-title">Free vs. Pro Feature Comparison</h2>
-                    <p class="text-white-75">Robocopy Scheduler is available in two editions: "Free Edition" and "Pro Edition". All features are completely free for personal or unmanaged devices. In corporate environments, a 14-day free trial is available upon initial launch to evaluate all Pro features (including scheduled execution).</p>
-                    <div class="table-responsive">
-                        <table class="table table-dark table-bordered align-middle text-center small compare-table mb-0">
-                            <thead class="table-secondary text-dark">
-                                <tr>
-                                    <th>Category / Feature</th>
-                                    <th>Free Edition</th>
-                                    <th>Pro Edition</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td class="text-start">Intuitive GUI setup & command builder (/MIR, /ZB, etc.)</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Manual immediate backup execution</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Log management, exit code analysis, & CSV export</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">External notifications (Slack Webhook / ntfy.sh)</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Sleep prevention & system tray background service</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Multilingual UI (16 Languages)<br><small class="text-white-50">(Auto OS language detection &amp; instant switching in Global Settings)</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Automated scheduled execution in corporate networks<br><small class="text-white-50">(Domain-joined PCs / Entra ID environments)</small></td>
-                                    <td><span class="text-warning fw-bold">14-Day Free Trial</span><br><small class="text-white-50">(Manual only after trial)</small></td>
-                                    <td><span class="text-success fw-bold">Unrestricted<br>(Auto-schedule OK)</span></td>
-                                </tr>
-
-                                <tr class="table-active text-white fw-bold">
-                                    <td colspan="3" class="text-start">Terms of Use & Licensing</td>
-                                </tr>
-
-                                <tr>
-                                    <td class="text-start">Personal & Non-Managed Devices</td>
-                                    <td><span class="text-success fw-bold">All features unlocked</span></td>
-                                    <td><span class="text-success fw-bold">All features unlocked</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Corporate & Business Deployment<br><small class="text-white-50">(Including domain networks)</small></td>
-                                    <td><span class="text-warning fw-bold">14-Day Free Trial</span><br><small class="text-white-50">(Manual only after trial)</small></td>
-                                    <td><span class="text-success fw-bold">Unrestricted (Commercial OK)</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">License Activation</td>
-                                    <td>Not required</td>
-                                    <td>Required (3 PCs per seat)<br><small class="text-white-50">(Multi-seat & Lifetime License support)</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Price</td>
-                                    <td>Free</td>
-                                    <td>From $4 USD / mo.<br><small class="text-white-50">($39 USD / yr / Lifetime $69 USD)</small></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <!-- Licensing & Device Limit Notice -->
-                    <div class="limit-alert limit-alert-border small mt-3 mb-0">
-                        <h3 class="h6 fw-bold text-danger mb-2">
-                            <i class="bi bi-exclamation-triangle-fill me-2"></i>Licensing Information
-                        </h3>
-                        <p class="mb-2 text-white">Each Pro Edition license can be activated on <strong>up to 3 devices</strong> simultaneously. Multi-seat (quantity) activations are also supported.</p>
-                        <p class="mb-2 text-white-50 small">*In corporate environments (domain-joined PCs), a 14-day free trial is available upon initial launch to evaluate all Pro features (including automated scheduled execution). After the trial period ends, backups are restricted to manual execution; a Pro Edition license is required for continuous automated scheduling.</p>
-                        <p class="mb-2 text-white-50 small">*Using a single license on 4 or more machines simultaneously will trigger automated license locking. For team or enterprise deployment, please purchase additional licenses as needed.</p>
-                        <div class="p-2 bg-dark rounded border border-secondary mt-2">
-                            <p class="mb-0 text-white-75 small">
-                                <i class="bi bi-shield-check text-success me-1"></i><strong>Seamless PC Migration:</strong>
-                                When moving to a new computer, no manual deactivation is required—simply run on your new PC. If you ever need help with licensing or device limits, please <a href="/en/contact.html" class="text-accent text-decoration-none">contact support</a> anytime.
-                            </p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-sliders"></i></div>
+                            <h3>GUI Presets &amp; Flags</h3>
+                            <p>Toggle <code>/MIR</code>, <code>/E</code>, <code>/XO</code>, SMB compression, <code>/ZB</code>, and <code>/DCOPY:DAT</code> in one click.</p>
                         </div>
                     </div>
 
-                    <!-- Mobile-Only Quick Action -->
-                    <div class="card-custom d-lg-none mt-4 text-center border-accent bg-accent-soft p-3">
-                        <h3 class="h6 fw-bold text-white mb-2"><i class="bi bi-lightning-charge text-accent me-1"></i>Download & Purchase</h3>
-                        <p class="small text-white-50 mb-3">100% free for personal use. Commercial users can get started with a 1-month free trial or Lifetime license.</p>
-                        <div class="d-grid gap-2">
-                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-download me-1"></i> Download Free Edition
-                            </a>
-                            <a href="#pro-plans" class="btn btn-outline-danger fw-bold btn-sm py-2">
-                                <i class="bi bi-briefcase me-1"></i> View Pro Plans (from $4/mo. / Lifetime $69)
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-calendar-check"></i></div>
+                            <h3>Flexible Scheduling</h3>
+                            <p>Run backups hourly, daily, weekly, monthly, or via custom Cron expressions in the background.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-moon-stars"></i></div>
+                            <h3>Sleep Prevention &amp; Tray</h3>
+                            <p>Blocks automatic PC sleep while waiting for scheduled jobs and supports startup tray residence.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-bell"></i></div>
+                            <h3>Slack / ntfy &amp; CSV Logs</h3>
+                            <p>Sends completion and error alerts via Slack Webhook or ntfy.sh with live logs and CSV export.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-shield-check"></i></div>
+                            <h3>Path Safety Validation</h3>
+                            <p>Blocks infinite-loop copies and parent-folder deletion in <code>/MIR</code> mode, with auto config backup.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-translate"></i></div>
+                            <h3>16 Languages Built-In</h3>
+                            <p>Auto-detects your OS language on first launch with instant switching across 16 locales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. How to Use -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">How It Works (3 Steps)</h2>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Create a Job</h3>
+                            <p class="small text-white-50 mb-0">Click "Add New" and choose your source and destination folders.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Pick Mode &amp; Schedule</h3>
+                            <p class="small text-white-50 mb-0">Select mirror sync or safe copy, plus daily or Cron scheduling.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Save &amp; Automate</h3>
+                            <p class="small text-white-50 mb-0">Enable the schedule and save—backups run quietly in the background.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. Editions & Pricing (3-Column Grid) -->
+        <section class="v2-section" id="edition-comparison">
+            <div class="container v2-container" id="pro-plans">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Pricing</div>
+                    <h2 class="v2-section-title">Simple, Transparent Pricing</h2>
+                    <p class="v2-section-desc">Free with full features on personal PCs. Corporate/domain-joined PCs include a 14-day full trial; ongoing scheduling requires Pro.</p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <!-- Free -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Free Edition</h3>
+                                <span class="badge bg-secondary bg-opacity-50 text-white-75 fw-semibold">Freeware</span>
+                            </div>
+                            <div class="pricing-price mb-1">FREE</div>
+                            <p class="small text-white-50 mb-4">Full features free on personal PCs</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2 text-white-75"></i><span>GUI setup &amp; manual run (free forever)</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>CSV log export &amp; Slack / ntfy.sh alerts</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Sleep prevention &amp; 16 UI languages</span></li>
+                                <li><i class="bi bi-info-circle text-warning"></i><span>14-day full trial on corporate PCs</span></li>
+                            </ul>
+
+                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-github"></i>Download for Free
                             </a>
                         </div>
                     </div>
-                </section>
 
-                <!-- 5. Screenshots -->
-                <section class="mb-5">
-                    <h2 class="section-title">Screenshots</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>Click any image to enlarge (keyboard arrow keys supported for navigation).</p>
+                    <!-- Pro Subscription -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card pricing-card-pro">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro Subscription</h3>
+                                <span class="badge-pro">1-Month Free Trial</span>
+                            </div>
+                            <div class="pricing-price mb-1">$39 <span class="pricing-unit">/ yr.</span></div>
+                            <p class="small text-white-50 mb-4">Save 2 months (~$3.25 / mo.)</p>
 
-                    <div class="row g-4">
-                        <!-- 1. Job Settings -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/robocopyscheduler-main-en.png" alt="Job Configuration & Execution Screen" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-window me-1"></i>Job Configuration & Execution Screen</h4>
-                                <p class="text-white-75 small mb-0">Configure source/target paths, sync modes (/MIR, /E), and automatic schedule frequencies.</p>
-                            </div>
-                        </div>
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Scheduled automation on domain/work PCs</strong></span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>Valid on up to <strong>3 devices</strong> per license</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>1-month free trial · cancel anytime</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>Commercial use &amp; all updates included</span></li>
+                            </ul>
 
-                        <!-- 2. Log Screen -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/robocopyscheduler-log-en.png" alt="Execution & Error Logs Screen" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-journal-text me-1"></i>Execution & Error Logs Screen</h4>
-                                <p class="text-white-75 small mb-0">Inspect real-time execution histories and error breakdowns. Supports CSV export.</p>
-                            </div>
-                        </div>
-
-                        <!-- 3. Global Settings -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(2)">
-                                <img src="/img/robocopyscheduler-set-en.png" alt="Global Settings Screen" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-gear me-1"></i>Global Settings (Notifications & Resident)</h4>
-                                <p class="text-white-75 small mb-0">Configure auto-start, sleep prevention, instant UI language switching (16 languages), and Slack Webhook / ntfy.sh notification destinations.</p>
+                            <div class="d-flex flex-column gap-2">
+                                <a href="https://chililikobo.gumroad.com/l/phbykc?yearly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-primary w-100">
+                                    <i class="bi bi-box-arrow-up-right"></i>Subscribe Yearly ($39)
+                                </a>
+                                <a href="https://chililikobo.gumroad.com/l/phbykc?monthly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary btn-v2-sm w-100">
+                                    Try Monthly ($4/mo) Free
+                                </a>
                             </div>
                         </div>
                     </div>
-                </section>
 
-                <!-- 6. How to Use -->
-                <section class="mb-5">
-                    <h2 class="section-title">How to Use</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold text-white">Create Job & Paths</h4>
-                                <p class="small mb-0 text-white-75">Click "New Job" and specify the source and destination backup folder paths.</p>
+                    <!-- Pro Lifetime -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro Lifetime</h3>
+                                <span class="badge-pro">LIFETIME</span>
                             </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold text-white">Configure Mode & Schedule</h4>
-                                <p class="small mb-0 text-white-75">Choose backup method (Mirror, Safe Copy) and execution interval (Daily, Hourly, Cron).</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold text-white">Save & Automate</h4>
-                                <p class="small mb-0 text-white-75">Check "Enable schedule for this job" and save. It will execute automatically in the background.</p>
-                            </div>
+                            <div class="pricing-price mb-1">$69 <span class="pricing-unit">/ one-time</span></div>
+                            <p class="small text-white-50 mb-4">No subscriptions · Own it forever</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span><strong>Scheduled automation on domain/work PCs</strong></span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>Valid on up to <strong>3 devices</strong> per license</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>Multi-seat (quantity) purchases supported</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>Commercial use &amp; lifetime updates</span></li>
+                            </ul>
+
+                            <a href="https://chililikobo.gumroad.com/l/ptkjs" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-cart-fill"></i>Buy Lifetime ($69)
+                            </a>
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <!-- 7. Frequently Asked Questions (FAQ) -->
-                <section class="mb-5">
-                    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+                <!-- Calm notes -->
+                <div class="pricing-reassurance">
+                    <span><i class="bi bi-pc-display"></i>Up to 3 devices/license (4+ locks automatically)</span>
+                    <span><i class="bi bi-arrow-repeat"></i>Seamless PC migration (no deactivation needed)</span>
+                    <span><i class="bi bi-shield-lock"></i>SSL-encrypted Gumroad checkout</span>
+                    <span><a href="/en/contact.html" class="text-white-50 text-decoration-none hover-red"><i class="bi bi-envelope me-1"></i>Contact Support</a></span>
+                </div>
+            </div>
+        </section>
 
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
 
-                        <!-- 1. SmartScreen warning -->
-                        <div class="accordion-item bg-dark border-secondary">
+        <!-- 5. Compact Bottom Area -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">System Requirements</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item"><div class="spec-label">OS</div><div class="spec-value">Windows 10 / 11<br><span class="small fw-normal text-white-50">Server 2016–2025</span></div></div>
+                        <div class="spec-item"><div class="spec-label">Arch</div><div class="spec-value">64-bit (x64)</div></div>
+                        <div class="spec-item"><div class="spec-label">Runtime</div><div class="spec-value">None (Native AOT)</div></div>
+                        <div class="spec-item"><div class="spec-label">Languages</div><div class="spec-value">16 Languages</div></div>
+                        <div class="spec-item"><div class="spec-label">Form Factor</div><div class="spec-value">Portable<br><span class="small fw-normal text-white-50">Zero Registry Footprint</span></div></div>
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Frequently Asked Questions</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h1">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Windows SmartScreen displays "Windows protected your PC". Is it safe?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
+                                    Windows SmartScreen shows "Windows protected your PC" on launch. Is it safe?
                                 </button>
                             </h3>
                             <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes, it is completely safe. As an indie PC utility without an expensive corporate EV certificate, Windows SmartScreen presents this initial advisory dialog for new executables.<br>
-                                    To launch, click <strong>"More info"</strong> and select <strong>"Run anyway"</strong>.<br>
-                                    Additionally, the binary is thoroughly verified clean on VirusTotal with 0/66 detections (<a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Scan Report (0/66)</a>).
+                                <div class="accordion-body">
+                                    Yes. Because it does not hold an EV code signing certificate, Windows may show a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/66)</a>).
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 2. Task Scheduler comparison -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h2">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. How does this differ from running Robocopy via Windows Task Scheduler or batch files?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
+                                    How is this different from Windows Task Scheduler + batch scripts?
                                 </button>
                             </h3>
                             <div id="faq-c2" class="accordion-collapse collapse" aria-labelledby="faq-h2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Managing complex Robocopy parameters (/MIR, /ZB, /MT, etc.) within scripts is prone to syntax errors and maintenance headaches. Robocopy Scheduler provides an intuitive GUI, sleep prevention during schedules, live log monitoring, CSV exports, and Slack/ntfy error notifications—all without writing or maintaining batch scripts.
+                                <div class="accordion-body">
+                                    Eliminates batch script debugging and maintenance while adding an intuitive GUI, sleep prevention, live log viewing, CSV export, and Slack/ntfy.sh alerts in one portable app.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 3. Enterprise environment trial -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h3">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Can I evaluate automated scheduled backups on corporate (domain-joined) PCs?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
+                                    Can I trial scheduled automation on a corporate (domain-joined) PC?
                                 </button>
                             </h3>
                             <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes! Starting with v26.11.7.0, a <strong>14-day free trial</strong> is automatically activated upon initial launch on domain-joined PCs or Microsoft Entra ID corporate machines. You can evaluate all Pro features—including automated background schedules—using Free Edition.<br>
-                                    To continue using scheduled auto-execution after the 14-day trial period, please purchase a Pro Edition license (Monthly, Yearly, or Lifetime). Immediate manual backup execution via the "Run Now" button remains completely free and unrestricted even after the trial ends.
+                                <div class="accordion-body">
+                                    Yes. Domain-joined and Entra ID PCs include a <strong class="text-white">14-day full-feature trial</strong> including scheduled automation. After the trial, manual runs remain free forever; ongoing scheduling requires a Pro license.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 4. Runtime dependencies -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h4">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Do I need to install .NET Runtime or any other framework?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
+                                    Is .NET Runtime installation required?
                                 </button>
                             </h3>
                             <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> No, zero runtime installation is required.<br>
-                                    Robocopy Scheduler is compiled with .NET 10 Native AOT as a single standalone executable. It runs completely portably without installing runtimes and writes zero keys to the Windows registry.
+                                <div class="accordion-body">
+                                    No. Compiled with .NET 10 Native AOT as a standalone portable executable with zero registry changes.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 5. Sleep prevention -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h5">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Will scheduled backups be skipped if my PC enters sleep mode?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
+                                    Will my PC go to sleep and skip a scheduled backup?
                                 </button>
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Enabling "Prevent automatic PC sleep while waiting for schedules" under the "Global Settings" tab blocks Windows from entering sleep mode while jobs are pending.
+                                <div class="accordion-body">
+                                    Enable "Prevent automatic sleep while waiting for schedules" under General Settings to keep the PC awake until your scheduled backup completes.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 6. Exit code criteria -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h6">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Robocopy logs exit codes—how does the app determine whether a backup succeeded or failed?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
+                                    How are Robocopy exit codes classified as errors?
                                 </button>
                             </h3>
                             <div id="faq-c6" class="accordion-collapse collapse" aria-labelledby="faq-h6" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Robocopy returns exit codes in bitmask format. Values <strong>0 to 7</strong> indicate successful syncs (including warnings for mismatched timestamps or extra files in target), whereas exit codes <strong>8 or higher</strong> indicate failed copies or critical errors, triggering error log highlights and external webhook alerts.
+                                <div class="accordion-body">
+                                    Following Robocopy's bitmask specification, exit codes 0–7 are treated as normal/warnings (copied files, no changes, extra files), while 8 and above trigger error logging and alerts.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 7. Webhooks -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h7">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c7" aria-expanded="false" aria-controls="faq-c7">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Can I receive notifications on mobile or chat platforms when a backup completes or fails?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c7" aria-expanded="false" aria-controls="faq-c7">
+                                    Can I receive external notifications on completion or errors?
                                 </button>
                             </h3>
                             <div id="faq-c7" class="accordion-collapse collapse" aria-labelledby="faq-h7" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes. In "Global Settings", configure your Slack Incoming Webhook URL or ntfy.sh topic name to receive instant push alerts whenever a backup job completes or encounters an error.
+                                <div class="accordion-body">
+                                    Yes. Set a Slack Webhook URL or ntfy.sh topic name in General Settings to receive automatic alerts in chat or on mobile.
                                 </div>
                             </div>
                         </div>
 
-                    </div>
-                </section>
-
-                <!-- Bottom CTA Card -->
-                <div class="card-custom text-center py-4 bg-accent-soft border-accent mb-5">
-                    <h3 class="h5 fw-bold text-white mb-2">Ready to simplify your Windows backups?</h3>
-                    <p class="small text-white-50 mb-3">100% free for personal use. Zero installation required—extract and run in seconds.</p>
-                    <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                            <i class="bi bi-download me-1"></i> Download for Free
-                        </a>
-                        <a href="#pro-plans" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-2">
-                            <i class="bi bi-briefcase me-2"></i> View Pro Edition Plans
-                        </a>
                     </div>
                 </div>
 
-                <!-- 8. Changelog -->
-                <section class="mb-5">
-                    <h2 class="section-title">Changelog</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.12.8.0</span> <span class="text-white-50 small">2026.12.08</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Added multilingual UI support for 16 languages (English, Japanese, Simplified &amp; Traditional Chinese, Korean, Spanish, German, French, Portuguese (Brazil), Italian, Russian, Turkish, Indonesian, Vietnamese, Thai, and Polish) with automatic OS language detection and instant switching<br>
-                                    Added folder path safety validations to prevent infinite-loop copying and accidental parent folder deletion in Mirror (/MIR) mode<br>
-                                    Enhanced [Full Copy] preset to preserve directory timestamps and attributes (/DCOPY:DAT)<br>
-                                    Improved Windows Task Scheduler auto-start task priority from background (7) to normal (5)<br>
-                                    Improved schedule handling after sleep/resume or system clock changes, and enhanced data file recovery and input validations<br>
-                                    UI/UX improvements, localization layout refinements, bug fixes, and general stability enhancements
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Added 14-day free trial feature for corporate environments (evaluate Pro features)<br>
-                                    Added "Discard Settings" button in General Settings<br>
-                                    Added warning/confirmation dialog on app exit to prevent accidental stoppage of background schedules<br>
-                                    Added "Exit" button to the main window<br>
-                                    Added license type display and direct purchase links<br>
-                                    Optimized command arguments when using the /LOG option (added /TEE, removed /NJH and /NJS)<br>
-                                    UI/UX improvements, bug fixes, and general stability enhancements
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.9.27.0</span> <span class="text-white-50 small">2026.09.27</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Fixed an issue where sleep prevention could become inactive after resuming from system sleep.
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.9.20.0</span> <span class="text-white-50 small">2026.09.20</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Added optional start time and expiration dates for schedule configurations.
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.9.14.0</span> <span class="text-white-50 small">2026.09.14</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Major version release. Complete architecture overhaul powered by .NET 10 and Avalonia UI.
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-
-            </div>
-
-            <!-- Right Sticky Sidebar -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- Download Card (Free Edition) -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <p class="small text-white-75 mb-3">Free for personal use. Enjoy all features with the Free Edition on personal machines.</p>
-                        <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light w-100 fw-bold mb-4">
-                            <i class="bi bi-github me-2"></i>Download from GitHub
-                        </a>
-
-                        <div class="border-top border-secondary pt-3 mt-2 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">Trusted & Featured On</p>
-
-                            <div class="badge-row">
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se524416.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2142402.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="Impress MadonoMori">
-                                    </a>
-                                </div>
-                            </div>
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">Changelog</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.8.0</span>
+                            <span class="text-white-50 small">2026.12.08</span>
                         </div>
-                    </div>
-
-                    <!-- Pro Edition Card -->
-                    <div class="card-custom" id="pro-plans">
-                        <h3 class="h5 fw-bold mb-2 text-accent">Pro Edition License Plans</h3>
-                        <p class="small text-white-75 mb-3">A Pro Edition license is required for scheduled automated background backups in corporate environments.</p>
-
-                        <div class="alert alert-trial py-2 px-3 mb-3 rounded text-center">
-                            <i class="bi bi-gift-fill me-2"></i><strong>1-Month Free Trial for Subscriptions!</strong>
-                        </div>
-
-                        <!-- Monthly Plan -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <p class="small text-white-50 mb-1">Monthly Plan</p>
-                            <p class="h3 fw-bold mb-2">$ 4 <small class="text-white-50 plan-unit">/ mo.</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/phbykc?monthly=true" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> Start 1-Month Free Trial
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">Monthly recurring (cancel anytime)</p>
-                        </div>
-
-                        <!-- Yearly Plan -->
-                        <div class="mb-3 p-3 border border-accent rounded text-center bg-accent-soft">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">Yearly Plan</p>
-                                <span class="badge bg-accent plan-badge">Save 2 Months!</span>
-                            </div>
-                            <p class="h3 fw-bold mb-2">$ 39 <small class="text-white-50 plan-unit">/ yr.</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/phbykc?yearly=true" target="_blank" rel="noopener noreferrer" class="btn btn-danger w-100 fw-bold">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> Subscribe Yearly
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">Annual billing (~$3.25 / mo.)</p>
-                        </div>
-
-                        <!-- Lifetime License -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">Lifetime License</p>
-                                <span class="badge bg-danger plan-badge font-monospace">LIFETIME</span>
-                            </div>
-                            <p class="h3 fw-bold mb-2">$ 69 <small class="text-white-50 plan-unit">/ one-time</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/ptkjs" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> Buy on Gumroad
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">One-time payment (no subscriptions, multi-seat supported)</p>
-                        </div>
-
-                        <!-- Device Limit Notice -->
-                        <div class="limit-alert limit-alert-danger small mb-3">
-                            <strong class="text-danger"><i class="bi bi-exclamation-circle-fill me-1"></i> Device Limit & Multi-Seat Notice</strong>
-                            <p class="small text-white mb-0 mt-1 limit-note">
-                                Valid on up to <strong>3 devices</strong> per license. Multi-seat (quantity) activations are supported. No manual deactivation required when migrating to a new PC.
-                            </p>
-                        </div>
-
-                        <div class="small text-white-75 mb-3">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> First month of subscription is 100% free</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Cancel anytime during the trial period</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> Commercial use & latest updates included</p>
-                        </div>
-
-                        <!-- Secure Checkout Note -->
-                        <div class="border-top border-secondary pt-2 text-center">
-                            <p class="note-text text-white-50 mb-0">
-                                <i class="bi bi-shield-lock me-1"></i>Payments securely processed via Gumroad (SSL 256-bit encryption)
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- System Requirements Card -->
-                    <div class="card-custom mt-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">System Requirements</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 / Windows 11<br>Windows Server 2016 to 2025</td></tr>
-                                <tr><th>Arch</th><td>64-bit (x64)</td></tr>
-                                <tr><th>Languages</th><td>16 Languages (EN, JA, ZH, KO, etc.)</td></tr>
-                                <tr><th>Runtime</th><td>None (.NET 10 Native AOT)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> Truly portable. Zero installation or registry changes required.
+                        <p class="small text-white-75 mb-2">
+                            Added 16-language UI support (OS auto-detect &amp; live switching), folder path safety checks against infinite loops and parent deletion in <code>/MIR</code> mode, <code>/DCOPY:DAT</code>, normal Task Scheduler priority, and sleep/resume &amp; config recovery improvements.
                         </p>
+
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (4)
+                                    </button>
+                                </div>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Added 14-day enterprise free trial, Discard Settings button, exit confirmation dialog, license info display, and <code>/LOG</code> optimizations.</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.27.0</span> <span class="text-white-50 small">2026.09.27</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Fixed an issue where sleep prevention was cleared after resuming from sleep.</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.20.0</span> <span class="text-white-50 small">2026.09.20</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Added start date/time and expiration date options for scheduled jobs.</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.14.0</span> <span class="text-white-50 small">2026.09.14</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Major release rebuilt on .NET 10 and Avalonia UI with redesigned interface.</div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-
-                    <!-- Legal links (Terms of Service, etc.) at the bottom of the sidebar are automatically generated by common.js -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

@@ -1,0 +1,40 @@
+# chilili kobo (ちりり工房 / chililikobo)
+
+> Small independent workshop crafting lightweight, zero-install, portable Windows utilities (mostly .NET 10 Native AOT, zero registry footprint).
+
+- Website (JP): https://chililikobo.github.io/
+- Website (EN): https://chililikobo.github.io/en/
+- GitHub: https://github.com/chililikobo
+- Full Details: https://chililikobo.github.io/llms-full.txt
+- Contact: chilili.kobo@gmail.com
+
+## Common Characteristics
+- **Platform**: Windows 10 / 11 / Windows Server (64-bit x64)
+- **Portability**: No installation required, zero registry footprint, USB-ready
+- **Performance**: Standalone native executables (.NET 10 Native AOT where applicable), no external runtime required
+- **Distribution**: Free Editions via GitHub Releases; optional Pro Editions via Gumroad
+- **Languages**: Multilingual UI (JA / EN / up to 16–19 languages depending on product)
+
+## Products
+
+### Free + Pro Editions
+
+- [ClickCapture](https://chililikobo.github.io/en/clickcapture.html) ([JP](https://chililikobo.github.io/clickcapture.html)): Zero-install, portable Windows PSR (Problem Steps Recorder) alternative. Automatically captures screenshots on left-click or Ctrl+drag rectangle with duplicate skipping and AI-friendly documentation workflows. Free for personal use (20 captures/session trial on corporate domain PCs); Pro $4/mo, $39/yr, or $69 Lifetime. [GitHub Releases](https://github.com/chililikobo/ClickCapture/releases/latest)
+- [PinSharp ICO](https://chililikobo.github.io/en/pinsharpico.html) ([JP](https://chililikobo.github.io/pinsharpico.html)): Ultra-sharp Windows icon builder engineered for 256px to 16px downscaling without muddy borders or halos. Exports all 11 standard Windows sizes as `.ico` or per-size images in the original format. Free Edition (PNG, personal & commercial use free); Pro Edition (one-time lifetime purchase) adds JPEG/BMP/WebP, batch & recursive folder conversion, Rounded/Circle shape masks, custom output folders, and local CLI. [GitHub Releases](https://github.com/chililikobo/PinSharpICO/releases/latest)
+- [Ohnuki-san Hub](https://chililikobo.github.io/en/ohnuki-san-hub.html) ([JP](https://chililikobo.github.io/ohnuki-san-hub.html)): Unified offline-capable Windows IT asset inventory & PC report console (replaces legacy Ohnuki-san Lite, Plus, and Dashboard). Export portable `OhnukiSan.exe` scanners, collect zero-upload HTML reports, view fleet charts, and export unlimited Excel-ready CSV ledgers. Hub & Free scanner export are free/unlimited (includes 24h one-shot Pro Trial); Pro $7/mo, $49/yr, or Lifetime Special Offer $99 (reg. $119). [GitHub Releases](https://github.com/chililikobo/OhnukisanHub/releases/latest)
+- [Robocopy Scheduler](https://chililikobo.github.io/en/robocopyscheduler.html) ([JP](https://chililikobo.github.io/robocopyscheduler.html)): Intuitive GUI frontend and scheduler for Windows Robocopy (`/MIR`, `/E`, `/ZB`, `/COMPRESS`, Cron/daily/hourly schedules), with sleep prevention, real-time logs, CSV export, and Slack Webhook / ntfy.sh notifications. Free for personal/unmanaged PCs (14-day full trial on corporate domain PCs); Pro $4/mo, $39/yr, or $69 Lifetime. [GitHub Releases](https://github.com/chililikobo/RobocopyScheduler/releases/latest)
+
+### Free Utilities
+
+- [Simple Stats](https://chililikobo.github.io/en/simple-stats.html) ([JP](https://chililikobo.github.io/simple-stats.html)): Ultra-lightweight (~3 MB) native Win32/GDI+ desktop telemetry HUD for CPU, GPU (utilization/VRAM/temp), RAM, Disk I/O, drive space, and active NIC with 60s sparklines, Wallpaper Layer & Ghost Overlay modes, and Fullscreen Auto-Pause. 100% free. [GitHub Releases](https://github.com/chililikobo/SimpleStats/releases/latest)
+- [ACL Migration Checker](https://chililikobo.github.io/en/aclmigrationchecker.html) ([JP](https://chililikobo.github.io/aclmigrationchecker.html)): Fast portable Windows NTFS/share ACL diff verifier for file server and NAS migrations. Saves `.json.gz` snapshots for offline comparison, handles Workgroup/AD accounts, long paths, and exports Excel-ready CSV audit logs. 100% free. [GitHub Releases](https://github.com/chililikobo/AclMigrationChecker/releases/latest)
+- [LogonTime](https://chililikobo.github.io/en/logontime.html) ([JP](https://chililikobo.github.io/logontime.html)): Blazing-fast Native AOT CLI tool that analyzes Windows System event logs to calculate logon/logoff times and session durations, with `--csv` and `--json` export for attendance evidence. 100% free. [GitHub Releases](https://github.com/chililikobo/LogonTime/releases/latest)
+- [DefinitelyWorking](https://chililikobo.github.io/en/definitelyworking.html) ([JP](https://chililikobo.github.io/definitelyworking.html)): Lightweight fullscreen stealth joke app showing realistic fake busy dashboards (SysAdmin, AI Research, Stonks, DevOps, Quantum Sync) with zero real network activity. 100% free. [GitHub Releases](https://github.com/chililikobo/DefinitelyWorking/releases/latest)
+
+## Legacy / Archived Pages
+- Legacy **Ohnuki-san Lite**, **Ohnuki-san Plus**, and **Ohnuki-san Dashboard** have been consolidated into **[Ohnuki-san Hub](https://chililikobo.github.io/en/ohnuki-san-hub.html)**. Legacy report files are not compatible with Hub.
+
+## Policies & Feeds
+- [Terms / Privacy / Commercial Disclosure (JP)](https://chililikobo.github.io/terms.html) | [(EN)](https://chililikobo.github.io/en/terms.html)
+- [Sitemap](https://chililikobo.github.io/sitemap.xml)
+

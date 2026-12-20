@@ -1,4 +1,36 @@
+# robots.txt for https://chililikobo.github.io/
+# AI Catalog: https://chililikobo.github.io/llms.txt
+# Full Reference: https://chililikobo.github.io/llms-full.txt
+
 User-agent: *
+Allow: /
+
+# Major search & AI search crawlers (explicitly allowed)
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://chililikobo.github.io/sitemap.xml

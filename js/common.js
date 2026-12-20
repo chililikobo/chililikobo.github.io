@@ -10,6 +10,7 @@ document.addEventListener("DOMContentLoaded", function () {
             .then(data => {
                 headerPlaceholder.innerHTML = data;
                 initLangSwitch(); // 言語スイッチの初期化
+                updateNavbarHeightVar(); // 追従CTAバー用のヘッダー高さを更新
             })
             .catch(error => console.error('Error loading header:', error));
     }
@@ -41,6 +42,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // --- 6. FAQ アンカーリンク時の自動展開＆スムーズスクロール ---
     initFaqAnchorScroll();
+
+    // --- 7. Product v2 追従スリムCTAバーの初期化 ---
+    initStickyCtaBar();
+
+    // --- 8. ホーム画面 製品カテゴリフィルター ---
+    initProductFilter();
 });
 
 // --- ヘッダーのリンクを英語対応にする ---
@@ -490,6 +497,82 @@ function initSidebarLegalLinks() {
     </div>`;
 
     sidebar.insertAdjacentHTML('beforeend', html);
+}
+
+// ==========================================
+// Product v2 追従スリムCTAバー & ナビ高さ同期
+// ==========================================
+function updateNavbarHeightVar() {
+    const headerPlaceholder = document.getElementById('header-placeholder');
+    if (headerPlaceholder) {
+        const h = headerPlaceholder.offsetHeight;
+        if (h > 0) {
+            document.documentElement.style.setProperty('--navbar-height', `${h}px`);
+        }
+    }
+    const stickyBar = document.querySelector('.sticky-cta-bar');
+    if (stickyBar) {
+        const sh = stickyBar.offsetHeight;
+        if (sh > 0) {
+            document.documentElement.style.setProperty('--sticky-bar-height', `${sh}px`);
+        }
+    }
+}
+
+function initStickyCtaBar() {
+    const stickyBar = document.querySelector('.sticky-cta-bar');
+    if (!stickyBar) return;
+
+    const target = document.querySelector('.hero-cta-group') || document.querySelector('.hero-v2') || document.querySelector('.hero-product');
+    if (!target) return;
+
+    updateNavbarHeightVar();
+    window.addEventListener('resize', updateNavbarHeightVar);
+
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting && entry.boundingClientRect.top < 0) {
+                    stickyBar.classList.add('is-visible');
+                } else if (entry.isIntersecting) {
+                    stickyBar.classList.remove('is-visible');
+                }
+            });
+        }, { threshold: 0 });
+        observer.observe(target);
+    } else {
+        window.addEventListener('scroll', function () {
+            const rect = target.getBoundingClientRect();
+            stickyBar.classList.toggle('is-visible', rect.bottom < 0);
+        }, { passive: true });
+    }
+}
+
+// ==========================================
+// ホーム画面 製品カテゴリフィルター
+// ==========================================
+function initProductFilter() {
+    const filterBtns = document.querySelectorAll('.home-filter-btn[data-filter]');
+    const productCols = document.querySelectorAll('.home-product-col[data-category]');
+    if (filterBtns.length === 0 || productCols.length === 0) return;
+
+    filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const filter = btn.getAttribute('data-filter');
+
+            filterBtns.forEach((b) => {
+                const isActive = b === btn;
+                b.classList.toggle('active', isActive);
+                b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            });
+
+            productCols.forEach((col) => {
+                const cat = col.getAttribute('data-category');
+                const show = filter === 'all' || cat === filter;
+                col.classList.toggle('d-none', !show);
+            });
+        });
+    });
 }
 
 // グローバルスコープへの明示的な登録（HTMLのインライン onclick からの確実な呼び出しを担保）

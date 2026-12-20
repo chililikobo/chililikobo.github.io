@@ -12,18 +12,18 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Robocopy Scheduler | ちりり工房（chilili kobo） - Smart PC Utilities</title>
-    <meta name="description" content="Windows標準の強力なファイルコピーコマンド「Robocopy」を直感的に操作・自動化するためのGUIフロントエンド＆スケジュール管理ツール。バックグラウンドでの自動バックアップを実現します。">
+    <title>Robocopy Scheduler - RobocopyをGUIでスケジュール自動化・通知するバックアップツール | ちりり工房（chilili kobo）</title>
+    <meta name="description" content="Windows標準の強力なファイルコピーコマンド「Robocopy」を直感的に操作・自動化するためのGUIフロントエンド＆スケジュール管理ツール。Slack/ntfy通知やスリープ防止も備え、バックグラウンドでの自動バックアップを実現します。">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="ちりり工房（chilili kobo）">
-    <meta property="og:title" content="Robocopy Scheduler | ちりり工房（chilili kobo） - Smart PC Utilities">
+    <meta property="og:title" content="Robocopy Scheduler - RobocopyをGUIでスケジュール自動化・通知するバックアップツール | ちりり工房（chilili kobo）">
     <meta property="og:description" content="Windows標準の強力なファイルコピーコマンド「Robocopy」を直感的に操作・自動化するためのGUIフロントエンド＆スケジュール管理ツール。">
     <meta property="og:url" content="https://chililikobo.github.io/robocopyscheduler.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-robocopyscheduler.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Robocopy Scheduler | ちりり工房（chilili kobo） - Smart PC Utilities">
+    <meta name="twitter:title" content="Robocopy Scheduler - RobocopyをGUIでスケジュール自動化・通知するバックアップツール | ちりり工房（chilili kobo）">
     <meta name="twitter:description" content="Windows標準の強力なファイルコピーコマンド「Robocopy」を直感的に操作・自動化するためのGUIフロントエンド＆スケジュール管理ツール。">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-robocopyscheduler.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -40,597 +40,618 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Robocopy Scheduler",
+          "operatingSystem": "Windows 10, Windows 11, Windows Server 2016–2025 (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.12.8.0",
+          "inLanguage": "ja",
+          "description": "Windows標準のRobocopyをコマンドラインの複雑さなしにGUI設定・スケジュール自動化できるバックアップ管理ツール。Slack/ntfy通知、スリープ防止、ログCSV出力、パス安全検証を搭載。",
+          "featureList": [
+            "完全同期（/MIR）・安全追加（/E）・最新化（/E /XO）・SMB圧縮（/COMPRESS）・/ZB 等のワンクリックGUI設定",
+            "毎時・毎日・毎週・毎月・Cron式に対応した柔軟な自動スケジュール実行",
+            "待機中のPCスリープ防止機能とタスクトレイ常駐・自動起動",
+            "Slack Webhook / ntfy.sh への完了・エラー自動通知とログCSVエクスポート",
+            "無限ループコピーや親フォルダ消失を防ぐパス安全検証",
+            "全16言語UI・.NET 10 Native AOT・インストール不要の完全ポータブル"
+          ],
+          "url": "https://chililikobo.github.io/robocopyscheduler.html",
+          "downloadUrl": "https://github.com/chililikobo/RobocopyScheduler/releases/latest",
+          "image": "https://chililikobo.github.io/img/robocopyscheduler-main.png",
+          "author": {
+            "@type": "Organization",
+            "name": "ちりり工房（chilili kobo）",
+            "url": "https://chililikobo.github.io/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "個人・非管理デバイスはFree Editionで全機能無料（企業環境は14日間無料試用可）。Pro Edition（月額$4 / 年額$39 / 永続$69）はGumroadにて提供。"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "起動時に「WindowsによってPCが保護されました」（SmartScreen）と表示されますが安全ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい、安全です。EVコードサイン証明書を保持していないため初回起動時に警告が出る場合があります。「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/66）を確認済みです。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "タスクスケジューラやバッチファイルでRobocopyを実行するのと何が違いますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "バッチスクリプトの保守・デバッグなしで、直感的なGUI設定、スリープ防止、リアルタイムログ閲覧、CSV出力、Slack/ntfyエラー通知を手軽に運用できます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "会社のPC（ドメイン参加環境）でもスケジュール自動実行を試せますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。初回起動から14日間は全機能（スケジュール自動実行含む）を無料試用できます。終了後も手動実行は無期限無料で、自動実行継続にはProライセンスが必要です。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": ".NET Runtime等の追加インストールは必要ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "いいえ、一切不要です。.NET 10 Native AOTで単体実行ファイルとしてコンパイルされており、レジストリも使用しません。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "バックアップ待機中にPCがスリープして実行がスキップされませんか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "全体設定の「スケジュール待機中も常にPCの自動スリープをブロックする」を有効にすることで、待機中の意図しないスリープを防止できます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ログに終了コード（Exit Code）が記録されますが、エラー判定の基準を教えてください。",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Robocopyのビットマスク形式に基づき、0〜7を正常終了、8以上（一部コピー失敗や致命的エラー）をエラーとして判定・通知します。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "バックアップ完了時やエラー発生時に外部へ通知することはできますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。全体設定でSlack Webhook URLやntfy.shトピック名を設定することで、実行結果やエラーを自動通知できます。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Robocopy <span class="text-accent">Scheduler</span></h1>
+    <!-- スクロール時のみ表示されるスリム追従CTAバー -->
+    <div class="sticky-cta-bar" aria-label="クイックアクション">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="sticky-cta-icon">
+                <span class="sticky-cta-title">Robocopy Scheduler</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">Robocopyをコマンドラインの複雑さなしに自動化するGUIスケジューラー</p>
-
-            <!-- 信頼性・特徴ハイライト -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 / Server 対応</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-lightning-charge text-accent me-1"></i>.NET 10 Native AOT (超高速)</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>完全ポータブル・レジストリ不使用</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>窓の杜 / Vector 掲載</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-download me-1"></i> 無料でダウンロードする
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>無料ダウンロード
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">※Free Editionとして個人・非管理デバイスで全機能無料（企業環境も14日間無料試用可）</p>
-                <a href="#demo" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-play-circle-fill me-1"></i>実際の動作デモを見る ↓
+                <a href="#pro-plans" class="btn-v2-secondary">
+                    <i class="bi bi-stars"></i>Pro版を見る
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. ヒーロー ＋ 4タブ ショーケース ＋ 信頼バー -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Robocopy <span class="text-accent">Scheduler</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3"><span class="ib">Robocopyをコマンド不要で自動化する、</span><span class="ib">GUIバックアップ・スケジューラー。</span></p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-lightning-charge"></i>Native AOT・完全ポータブル</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-translate"></i>全16言語</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>個人利用は全機能無料</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>無料でダウンロード
+                    </a>
+                    <a href="#pro-plans" class="btn-v2-secondary">
+                        Proプラン・価格を見る <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">個人・非管理デバイスは全機能無料 ／ 企業PCも14日間フル機能で無料試用OK</p>
+            </div>
+
+            <!-- 4タブ ショーケース（#demo） -->
+            <div class="showcase-wrap" id="demo">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-demo" data-bs-toggle="pill" data-bs-target="#pane-demo" type="button" role="tab" aria-controls="pane-demo" aria-selected="true">動作デモ</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-main" data-bs-toggle="pill" data-bs-target="#pane-main" type="button" role="tab" aria-controls="pane-main" aria-selected="false">ジョブ設定</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-log" data-bs-toggle="pill" data-bs-target="#pane-log" type="button" role="tab" aria-controls="pane-log" aria-selected="false">実行ログ</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-settings" data-bs-toggle="pill" data-bs-target="#pane-settings" type="button" role="tab" aria-controls="pane-settings" aria-selected="false">通知・全体設定</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-demo" role="tabpanel" aria-labelledby="tab-demo">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/RobocopyScheduler_ani.gif" alt="Robocopy Scheduler 動作デモ" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-play-circle me-2 text-secondary"></i>動作デモ</h4>
+                            <p>GUIでフォルダを指定し、ワンクリックでRobocopy実行・ログ確認まで完結。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-main" role="tabpanel" aria-labelledby="tab-main">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/robocopyscheduler-main.png" alt="ジョブ設定・実行画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-window me-2 text-secondary"></i>ジョブ設定・実行画面</h4>
+                            <p>パス指定、動作モード（/MIR や /E）、スケジュールを迷わず構成できます。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-log" role="tabpanel" aria-labelledby="tab-log">
+                        <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/robocopyscheduler-log.png" alt="実行・エラーログ画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-journal-text me-2 text-secondary"></i>実行・エラーログ画面</h4>
+                            <p>履歴やエラー詳細をリアルタイム表示。CSVエクスポートにも対応。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-settings" role="tabpanel" aria-labelledby="tab-settings">
+                        <div class="screenshot-container" onclick="openGallery(3)">
+                            <img src="/img/robocopyscheduler-set.png" alt="全体設定 (通知・常駐)画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-gear me-2 text-secondary"></i>全体設定（通知・常駐）</h4>
+                            <p>自動起動、スリープ防止、16言語切替、Slack / ntfy.sh 通知を設定可能。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 信頼バー -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured &amp; Verified</span>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2142402.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="窓の杜">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/util/se524416.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. コア特徴 Bentoグリッド -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title"><span class="ib">バッチファイル保守から解放される、</span><span class="ib">安全な自動バックアップ</span></h2>
+                    <p class="v2-section-desc"><span class="ib">複雑なオプションを覚えることなく、</span><span class="ib">NAS・ファイルサーバー同期をGUIで確実に自動化できます。</span></p>
+                </div>
 
-                <!-- 1. 製品説明 -->
-                <section class="mb-5">
-                    <h2 class="section-title">製品説明</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">「Robocopyの強力な機能を、すべての人に簡単なGUIと自動化で。」</p>
-                    <p class="text-white-75 mb-4">Robocopy Scheduler（ロボコピー・スケジューラー）は、Windows標準の強力なファイルコピーコマンド「Robocopy」を直感的かつ手軽に操作・自動化するためのスケジュール管理＆GUIフロントエンドツールです。複雑なコマンドラインオプションを覚えることなく、完全同期やマルチスレッド転送などの高度な設定をGUI上で完結でき、バックグラウンドでの安定した自動バックアップを実現します。</p>
-
-                    <!-- 特徴 6選グリッド -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-sliders text-accent me-2"></i>直感的GUI設定と高度オプション</h3>
-                            <p class="small text-white-75 mb-0">完全同期 (/MIR)、安全追加 (/E)、最新化 (/E /XO) や、SMB圧縮 (/COMPRESS)、アクセス拒否回避 (/ZB) などをワンクリックで設定可能。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-calendar-check text-accent me-2"></i>柔軟な自動スケジュール</h3>
-                            <p class="small text-white-75 mb-0">毎日・毎時・毎週・毎月の指定はもちろん、Cron式による高度なカスタム指定まで対応し、バックグラウンドで確実に自動実行します。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-moon-stars text-accent me-2"></i>スリープ防止＆タスクトレイ常駐</h3>
-                            <p class="small text-white-75 mb-0">バックアップ待機中のPC自動スリープをブロックする機能を搭載。Windows起動時のバックグラウンド自動起動にも対応しています。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-bell text-accent me-2"></i>外部通知＆ログCSV出力</h3>
-                            <p class="small text-white-75 mb-0">バックアップ結果を Slack Webhook や ntfy.sh へ自動通知。実行・エラーログのリアルタイム表示とCSVエクスポートに対応。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-translate text-accent me-2"></i>多言語UI対応（全16言語）</h3>
-                            <p class="small text-white-75 mb-0">英語・日本語・中国語（簡体字・繁体字）・韓国語ほか全16言語に対応。初回起動時のOS表示言語自動判別と全体設定からの即時切り替えに対応。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-check text-accent me-2"></i>パス安全検証＆高い安定性</h3>
-                            <p class="small text-white-75 mb-0">無限ループコピーや完全同期 (/MIR) 時の親フォルダ消失を防ぐフォルダパス検証に加え、設定ファイル破損時の自動退避やスリープ復帰時の判定強化を搭載。</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 2. 動作デモ -->
-                <section class="mb-5" id="demo">
-                    <h2 class="section-title">動作デモ</h2>
-                    <div class="card-custom p-2 text-center shadow">
-                        <img src="/img/RobocopyScheduler_ani.gif" alt="Robocopy Scheduler 動作デモ" class="img-fluid rounded" style="max-height: 480px; width: auto; object-fit: contain;">
-                    </div>
-                    <p class="small text-white-50 text-center mt-2 mb-0">
-                        <i class="bi bi-play-circle me-1 text-accent"></i>GUIでフォルダを指定し、ワンクリックでRobocopyバックアップを実行・ログ確認できます。
-                    </p>
-                </section>
-
-                <!-- 3. 主なユースケース -->
-                <section class="mb-5">
-                    <h2 class="section-title">主なユースケース</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-hdd-network text-accent me-2"></i>大容量データ・NAS・ファイルサーバーの定期同期</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-lightning-charge text-accent me-2"></i>SMB圧縮やマルチスレッドによる高速拠点間転送</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-shield-lock text-accent me-2"></i>アクセス権エラー回避を必要とするシステムバックアップ</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-clock-history text-accent me-2"></i>作業を妨げないバックグラウンドでのスケジュール自動化</div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 4. エディションと機能比較 -->
-                <section class="mb-5">
-                    <h2 class="section-title">エディションと機能比較</h2>
-                    <p class="text-white-75">Robocopy Schedulerには「Free Edition」と「Pro Edition」の2つのエディションがあります。個人利用や非管理デバイスではすべての機能を無料でお使いいただけます。※企業環境でも初回起動から14日間はPro版の全機能（スケジュール実行含む）を無料でお試しいただけます。</p>
-                    <div class="table-responsive">
-                        <table class="table table-dark table-bordered align-middle text-center small compare-table mb-0">
-                            <thead class="table-secondary text-dark">
-                                <tr>
-                                    <th>カテゴリ / 機能</th>
-                                    <th>Free Edition (無料版)</th>
-                                    <th>Pro Edition (製品版)</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td class="text-start">直感的GUI設定・コマンド生成 (/MIR, /ZB等)</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">手動即時実行（今すぐ手動実行）</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">ログ管理・エラー判定・CSVエクスポート</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">外部通知連携 (Slack Webhook / ntfy.sh)</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">スリープ防止・バックグラウンド常駐</td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">多言語UI表示（全16言語）<br><small class="text-white-50">(初回起動時のOS言語自動判別・全体設定から即時切替)</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">企業環境でのスケジュール自動実行<br><small class="text-white-50">(ドメイン参加PC / Entra ID環境等)</small></td>
-                                    <td><span class="text-warning fw-bold">14日間無料試用可</span><br><small class="text-white-50">（試用後は手動実行のみ）</small></td>
-                                    <td><span class="text-success fw-bold">制限なし<br>（自動実行可）</span></td>
-                                </tr>
-
-                                <tr class="table-active text-white fw-bold">
-                                    <td colspan="3" class="text-start">利用条件・ライセンス</td>
-                                </tr>
-
-                                <tr>
-                                    <td class="text-start">個人環境・非管理デバイスでの利用</td>
-                                    <td><span class="text-success fw-bold">全機能利用可</span></td>
-                                    <td><span class="text-success fw-bold">全機能利用可</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">業務利用・法人導入<br><small class="text-white-50">(ドメイン環境含む)</small></td>
-                                    <td><span class="text-warning fw-bold">14日間全機能試用可</span><br><small class="text-white-50">（試用後は手動実行のみ）</small></td>
-                                    <td><span class="text-success fw-bold">制限なし<br>（自動実行可・商用可）</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">ライセンス認証</td>
-                                    <td>不要</td>
-                                    <td>要認証（3台/ライセンス）<br><small class="text-white-50">（複数購入・永続ライセンス対応）</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">価格</td>
-                                    <td>無料</td>
-                                    <td>月額 $4〜<br><small class="text-white-50">（年額 $39 / 永続ライセンス $69）</small></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <!-- ライセンスに関する注意事項 -->
-                    <div class="limit-alert limit-alert-border small mt-3 mb-0">
-                        <h3 class="h6 fw-bold text-danger mb-2">
-                            <i class="bi bi-exclamation-triangle-fill me-2"></i>ライセンスに関する注意事項
-                        </h3>
-                        <p class="mb-2 text-white">Pro Editionのライセンスは、<strong>1ライセンスにつき最大3台まで</strong>の端末で使用可能です。複数ライセンス（まとめ買い・multi-seat）の認証にも対応しています。</p>
-                        <p class="mb-2 text-white-50 small">※企業環境（ドメイン参加PC等）では初回起動から14日間、Pro Editionの全機能（スケジュール自動実行を含む）を無料でお試しいただけます。試用期間終了後は手動実行のみに制限されますので、継続してスケジュール自動実行をご利用いただくにはPro Editionライセンスをご購入ください。</p>
-                        <p class="mb-2 text-white-50 small">※同時に4台以上の端末で同一ライセンスを利用した場合、システム検知により該当の<strong>ライセンスは自動的に無効（ロック）</strong>となりますのでご注意ください。複数環境やチームで運用の場合は、必要台数分のライセンスをご購入ください。</p>
-                        <div class="p-2 bg-dark rounded border border-secondary mt-2">
-                            <p class="mb-0 text-white-75 small">
-                                <i class="bi bi-shield-check text-success me-1"></i><strong>PC移行時の安心対応：</strong>
-                                PCの買い替えや端末移行時も特別な解除手続きは不要で、そのまま新しいPCでご利用いただけます。万が一認証や端末制限等でお困りの際もお気軽に<a href="/contact.html" class="text-accent text-decoration-none">お問い合わせ</a>ください。
-                            </p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-sliders"></i></div>
+                            <h3>直感的GUI＆高度オプション</h3>
+                            <p><code>/MIR</code>・<code>/E</code>・<code>/XO</code>・SMB圧縮・<code>/ZB</code>・<code>/DCOPY:DAT</code> をワンクリックで設定できます。</p>
                         </div>
                     </div>
 
-                    <!-- モバイル用 クイックアクション -->
-                    <div class="card-custom d-lg-none mt-4 text-center border-accent bg-accent-soft p-3">
-                        <h3 class="h6 fw-bold text-white mb-2"><i class="bi bi-lightning-charge text-accent me-1"></i>ダウンロード・ご購入</h3>
-                        <p class="small text-white-50 mb-3">個人利用なら完全無料。商用自動化は初月無料サブスクまたは永続ライセンスで導入いただけます。</p>
-                        <div class="d-grid gap-2">
-                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-download me-1"></i> 無料版をダウンロード
-                            </a>
-                            <a href="#pro-plans" class="btn btn-outline-danger fw-bold btn-sm py-2">
-                                <i class="bi bi-briefcase me-1"></i> Pro版プラン詳細を見る（月額$4〜 / 永続ライセンス $69）
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-calendar-check"></i></div>
+                            <h3>柔軟な自動スケジュール</h3>
+                            <p>毎時・毎日・毎週・毎月からCron式まで対応し、バックグラウンドで確実に実行します。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-moon-stars"></i></div>
+                            <h3>スリープ防止＆トレイ常駐</h3>
+                            <p>実行待機中のPC自動スリープをブロックし、Windows起動時の自動常駐にも対応します。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-bell"></i></div>
+                            <h3>Slack / ntfy 通知＆CSV</h3>
+                            <p>完了・エラー結果をSlackやntfy.shへ自動通知。ログのリアルタイム表示とCSV出力も完備。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-shield-check"></i></div>
+                            <h3>パス安全検証＆復旧性</h3>
+                            <p>無限ループコピーや <code>/MIR</code> 時の親フォルダ消失を事前ブロックし、設定破損も自動退避します。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-translate"></i></div>
+                            <h3>全16言語UI対応</h3>
+                            <p>初回起動時にOS言語を自動判別し、全体設定から16言語をいつでも即時切り替えできます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. 使い方（3ステップ） -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">使い方（3ステップ）</h2>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">ジョブ作成・パス指定</h3>
+                            <p class="small text-white-50 mb-0">「新規追加」からコピー元とコピー先のフォルダパスを指定します。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">方式・スケジュール設定</h3>
+                            <p class="small text-white-50 mb-0">完全同期や安全追加などの方式と、実行頻度（毎日・Cron等）を選択します。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">保存して自動実行</h3>
+                            <p class="small text-white-50 mb-0">スケジュールを有効にして保存すれば、バックグラウンドで自動バックアップされます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. エディション & 料金（3カラム横並び） -->
+        <section class="v2-section" id="edition-comparison">
+            <div class="container v2-container" id="pro-plans">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Pricing</div>
+                    <h2 class="v2-section-title">エディション・料金プラン</h2>
+                    <p class="v2-section-desc"><span class="ib">個人・非管理デバイスは全機能無料。</span><span class="ib">企業（ドメイン参加PC等）も14日間フル機能試用でき、継続自動実行にはProライセンスが必要です。</span></p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <!-- Free -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Free Edition</h3>
+                                <span class="badge bg-secondary bg-opacity-50 text-white-75 fw-semibold">無料版</span>
+                            </div>
+                            <div class="pricing-price mb-1">FREE</div>
+                            <p class="small text-white-50 mb-4">個人・非管理デバイスは全機能無料</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2 text-white-75"></i><span>GUI設定・手動即時実行（無期限無料）</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>ログCSV出力・Slack / ntfy.sh 通知</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>スリープ防止・全16言語UI</span></li>
+                                <li><i class="bi bi-info-circle text-warning"></i><span>企業PCの自動実行は14日間無料試用可</span></li>
+                            </ul>
+
+                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-github"></i>無料でダウンロード
                             </a>
                         </div>
                     </div>
-                </section>
 
-                <!-- 5. スクリーンショット -->
-                <section class="mb-5">
-                    <h2 class="section-title">スクリーンショット</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>画像をクリックすると拡大表示できます（矢印キーで前後の画像へ移動可能）。</p>
+                    <!-- Pro Subscription -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card pricing-card-pro">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro サブスク</h3>
+                                <span class="badge-pro">初回1ヶ月無料</span>
+                            </div>
+                            <div class="pricing-price mb-1">$39 <span class="pricing-unit">/ 年</span></div>
+                            <p class="small text-white-50 mb-4">実質2ヶ月分無料（約 $3.25 / 月相当）</p>
 
-                    <div class="row g-4">
-                        <!-- 1. ジョブ設定画面 -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/robocopyscheduler-main.png" alt="ジョブ設定・実行画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-window me-1"></i>ジョブ設定・実行画面</h4>
-                                <p class="text-white-75 small mb-0">コピー元・コピー先のパス指定、動作モード（/MIRや/E）、自動スケジュールの構成が行えます。</p>
-                            </div>
-                        </div>
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>企業・ドメイン環境での自動スケジュール実行</strong></span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>1ライセンスにつき<strong>最大3台</strong>まで利用可</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>初回1ヶ月無料トライアル・いつでも解約可</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>商用利用・最新版アップデート込</span></li>
+                            </ul>
 
-                        <!-- 2. ログ画面 -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/robocopyscheduler-log.png" alt="実行・エラーログ画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-journal-text me-1"></i>実行・エラーログ画面</h4>
-                                <p class="text-white-75 small mb-0">実行履歴やエラー詳細をリアルタイムで表示。ログのCSVエクスポートにも対応しています。</p>
-                            </div>
-                        </div>
-
-                        <!-- 3. 全体設定画面 -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(2)">
-                                <img src="/img/robocopyscheduler-set.png" alt="全体設定 (通知・常駐)画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>クリックで拡大
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-gear me-1"></i>全体設定 (通知・常駐)画面</h4>
-                                <p class="text-white-75 small mb-0">自動起動、スリープ防止、表示言語（16言語）の即時切り替え、Slack Webhookやntfy.shによる外部通知の設定を行えます。</p>
+                            <div class="d-flex flex-column gap-2">
+                                <a href="https://chililikobo.gumroad.com/l/phbykc?yearly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-primary w-100">
+                                    <i class="bi bi-box-arrow-up-right"></i>年額 $39 で申し込む
+                                </a>
+                                <a href="https://chililikobo.gumroad.com/l/phbykc?monthly=true" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary btn-v2-sm w-100">
+                                    月額 $4 で1ヶ月無料体験
+                                </a>
                             </div>
                         </div>
                     </div>
-                </section>
 
-                <!-- 6. 使用方法 -->
-                <section class="mb-5">
-                    <h2 class="section-title">使用方法</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold text-white">ジョブ作成とパス指定</h4>
-                                <p class="small mb-0 text-white-75">「新規追加」でジョブを作成し、コピー元とコピー先のフォルダパスを指定します。</p>
+                    <!-- Pro Lifetime -->
+                    <div class="col-lg-4">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro 永続ライセンス</h3>
+                                <span class="badge-pro">LIFETIME</span>
                             </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold text-white">方式・スケジュールの構成</h4>
-                                <p class="small mb-0 text-white-75">バックアップ方式（完全同期や安全追加など）と実行頻度（毎日・Cron等）を設定します。</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold text-white">保存・自動実行</h4>
-                                <p class="small mb-0 text-white-75">「スケジュールを有効にする」にチェックして保存。バックグラウンドで自動実行されます。</p>
-                            </div>
+                            <div class="pricing-price mb-1">$69 <span class="pricing-unit">/ 一括払い</span></div>
+                            <p class="small text-white-50 mb-4">月額費用なし・買い切りでずっと使える</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span><strong>企業・ドメイン環境での自動スケジュール実行</strong></span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>1ライセンスにつき<strong>最大3台</strong>まで利用可</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>複数購入（まとめ買い / multi-seat）対応</span></li>
+                                <li><i class="bi bi-check2-circle text-white-75"></i><span>商用利用・永久アップデート込</span></li>
+                            </ul>
+
+                            <a href="https://chililikobo.gumroad.com/l/ptkjs" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-cart-fill"></i>買い切り $69 を購入
+                            </a>
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <!-- 7. よくあるご質問 (FAQ) -->
-                <section class="mb-5">
-                    <h2 class="section-title">よくあるご質問 (FAQ)</h2>
+                <!-- 落ち着いた条件・安心表記 -->
+                <div class="pricing-reassurance">
+                    <span><i class="bi bi-pc-display"></i>1ライセンス3台まで（4台以上同時利用で自動ロック）</span>
+                    <span><i class="bi bi-arrow-repeat"></i>PC移行時は解除手続き不要</span>
+                    <span><i class="bi bi-shield-lock"></i>Gumroad SSL暗号化決済</span>
+                    <span><a href="/contact.html" class="text-white-50 text-decoration-none hover-red"><i class="bi bi-envelope me-1"></i>お問い合わせ</a></span>
+                </div>
+            </div>
+        </section>
 
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
 
-                        <!-- 1. SmartScreen -->
-                        <div class="accordion-item bg-dark border-secondary">
+        <!-- 5. コンパクト下部エリア -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">動作環境</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item"><div class="spec-label">OS</div><div class="spec-value">Windows 10 / 11<br><span class="small fw-normal text-white-50">Server 2016〜2025</span></div></div>
+                        <div class="spec-item"><div class="spec-label">Arch</div><div class="spec-value">64bit (x64)</div></div>
+                        <div class="spec-item"><div class="spec-label">Runtime</div><div class="spec-value">不要 (Native AOT)</div></div>
+                        <div class="spec-item"><div class="spec-label">対応言語</div><div class="spec-value">全16言語</div></div>
+                        <div class="spec-item"><div class="spec-label">形態</div><div class="spec-value">完全ポータブル<br><span class="small fw-normal text-white-50">レジストリ不使用</span></div></div>
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">よくある質問 (FAQ)</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h1">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. 起動時に「WindowsによってPCが保護されました」（SmartScreen）と表示されますが安全ですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
+                                    起動時に「WindowsによってPCが保護されました」（SmartScreen）と表示されますが安全ですか？
                                 </button>
                             </h3>
                             <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> はい、完全に安全です。本アプリはインディー開発による軽量なユーティリティであり、高額なEVコードサイン証明書を保持していないため、初回起動時にWindows SmartScreenの警告ポップアップが表示される場合があります。<br>
-                                    アプリを起動するには、画面上の<strong>「詳細情報」</strong>をクリックし、次に現れる<strong>「実行」</strong>ボタンを選択してください。<br>
-                                    なお、本ソフトウェアはVirusTotalによるセキュリティスキャンで検知数ゼロ（0/66）の安全性が確認されています（<a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotalスキャンレポートを見る (0/66)</a>）。
+                                <div class="accordion-body">
+                                    はい、安全です。高額なEVコードサイン証明書を保持していないため初回起動時に警告が出る場合があります。<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotalスキャンレポートを見る (0/66)</a>）。
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 2. タスクスケジューラとの違い -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h2">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. タスクスケジューラやバッチファイルでRobocopyを実行するのと何が違いますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
+                                    タスクスケジューラやバッチファイルでRobocopyを実行するのと何が違いますか？
                                 </button>
                             </h3>
                             <div id="faq-c2" class="accordion-collapse collapse" aria-labelledby="faq-h2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> 複雑なRobocopyパラメーター（/MIR、/ZB、/MTなど）を含むバッチスクリプトの作成や運用・デバッグは煩雑になりがちです。Robocopy Schedulerを使用することで、直感的なGUIでの設定、スリープ防止、リアルタイムログ閲覧、CSVエクスポート、Slack/ntfyによるエラー通知などを、バッチファイルを管理することなく手軽に導入・運用できます。
+                                <div class="accordion-body">
+                                    複雑なRobocopyパラメーターを含むバッチスクリプトの作成・デバッグ・保守から解放されます。直感的なGUI設定、スリープ防止、リアルタイムログ閲覧、CSV出力、Slack/ntfyエラー通知をひとつで手軽に運用できます。
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 3. 企業環境での試用・スケジュール制限 -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h3">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. 会社のPC（ドメイン参加環境）でもスケジュール自動実行を試せますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
+                                    会社のPC（ドメイン参加環境）でもスケジュール自動実行を試せますか？
                                 </button>
                             </h3>
                             <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> はい、お試しいただけます。v26.11.7.0より、ドメイン参加PCやEntra ID環境等の企業環境においても初回起動から<strong>14日間の無料トライアル期間</strong>が適用され、Free EditionのまますべてのPro機能（スケジュール自動実行を含む）をお試しいただけます。<br>
-                                    14日間の試用期間終了後に継続して自動スケジュール実行をご利用いただくには、Pro Editionライセンス（月額・年額・永続ライセンス）のご購入が必要です。なお、試用期間終了後も「今すぐ手動実行」ボタンによる手動バックアップ操作は無期限・制限なく無料でご利用いただけます。
+                                <div class="accordion-body">
+                                    はい。ドメイン参加PCやEntra ID環境でも初回起動から<strong class="text-white">14日間</strong>はProの全機能（スケジュール自動実行含む）を無料でお試しいただけます。終了後も「今すぐ手動実行」は無期限無料です。
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 4. ランタイム依存関係 -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h4">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. .NET Runtime等の追加インストールは必要ですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
+                                    .NET Runtime等の追加インストールは必要ですか？
                                 </button>
                             </h3>
                             <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> いいえ、一切不要です。<br>
-                                    本アプリは .NET 10 (Native AOT) により単体実行ファイルとしてコンパイルされているポータブルアプリです。外部ランタイムをインストールすることなく単体で動作し、レジストリも使用しません。
+                                <div class="accordion-body">
+                                    いいえ、一切不要です。.NET 10 (Native AOT) により単体実行ファイルとしてコンパイルされているため、レジストリも汚さずポータブルに動作します。
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 5. スリープ防止機能 -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h5">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. バックアップ待機中にPCがスリープして実行がスキップされませんか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
+                                    バックアップ待機中にPCがスリープして実行がスキップされませんか？
                                 </button>
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> 「全体設定 (通知・常駐)」タブにある「スケジュール待機中も常にPCの自動スリープをブロックする」を有効にすることで、バックアップ待機中の意図しないスリープを防止できます。
+                                <div class="accordion-body">
+                                    「全体設定（通知・常駐）」タブの「スケジュール待機中も常にPCの自動スリープをブロックする」を有効にすることで、待機中の意図しないスリープを防止できます。
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 6. 終了コードのエラー判定 -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h6">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. ログに終了コード（Exit Code）が記録されますが、エラー判定の基準を教えてください。
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
+                                    ログに終了コード（Exit Code）が記録されますが、エラー判定の基準を教えてください。
                                 </button>
                             </h3>
                             <div id="faq-c6" class="accordion-collapse collapse" aria-labelledby="faq-h6" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Robocopyの終了コードはビットマスク形式です。本アプリでは「0〜7」を正常終了（ファイルの正常コピーや変更なし、コピー先の余分なファイル存在などの警告を含む）として扱い、「8以上」（一部ファイルのコピー失敗や致命的エラー）が発生した場合にエラーとしてログ判定・通知を行います。
+                                <div class="accordion-body">
+                                    Robocopyの終了コードはビットマスク形式です。本アプリでは「0〜7」を正常終了（正常コピー・変更なし・余分ファイル警告等）、「8以上」（一部コピー失敗や致命的エラー）をエラーとして判定・通知します。
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 7. 外部通知 -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h7">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c7" aria-expanded="false" aria-controls="faq-c7">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. バックアップ完了時やエラー発生時に外部へ通知することはできますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c7" aria-expanded="false" aria-controls="faq-c7">
+                                    バックアップ完了時やエラー発生時に外部へ通知することはできますか？
                                 </button>
                             </h3>
                             <div id="faq-c7" class="accordion-collapse collapse" aria-labelledby="faq-h7" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> はい、可能です。「全体設定 (通知・常駐)」タブにて Slack Webhook URL や ntfy.sh のトピック名を設定することで、バックアップ実行結果やエラー通知をチャットツールやスマートフォンへ自動送信できます。
+                                <div class="accordion-body">
+                                    はい。「全体設定（通知・常駐）」タブにて Slack Webhook URL や ntfy.sh のトピック名を設定することで、実行結果やエラー通知をチャットツールやスマートフォンへ自動送信できます。
                                 </div>
                             </div>
                         </div>
 
-                    </div>
-                </section>
-
-                <!-- ページ下部CTAカード -->
-                <div class="card-custom text-center py-4 bg-accent-soft border-accent mb-5">
-                    <h3 class="h5 fw-bold text-white mb-2">まずは無料版で試してみませんか？</h3>
-                    <p class="small text-white-50 mb-3">個人利用なら完全無料。インストール不要でZIPを展開するだけで今すぐお使いいただけます。</p>
-                    <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                            <i class="bi bi-download me-1"></i> 無料でダウンロードする
-                        </a>
-                        <a href="#pro-plans" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-2">
-                            <i class="bi bi-briefcase me-2"></i> Pro版について詳しく見る
-                        </a>
                     </div>
                 </div>
 
-                <!-- 8. 更新履歴 -->
-                <section class="mb-5">
-                    <h2 class="section-title">更新履歴</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.12.8.0</span> <span class="text-white-50 small">2026.12.08</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    16言語の多言語UI表示に対応（英語・日本語・中国語［簡体字／繁体字］・韓国語・スペイン語・ドイツ語・フランス語・ポルトガル語［ブラジル］・イタリア語・ロシア語・トルコ語・インドネシア語・ベトナム語・タイ語・ポーランド語／初回起動時のOS言語自動判別・即時切り替え対応）<br>
-                                    無限ループコピーや完全同期 (/MIR) 時の親フォルダ消失を防ぐフォルダパス安全検証を追加<br>
-                                    【完全コピー】プリセットにフォルダ属性・タイムスタンプ維持オプション (/DCOPY:DAT) を追加<br>
-                                    タスクスケジューラへの自動起動登録時のプロセス優先度を通常 (Priority 5) へ改善<br>
-                                    スリープ復帰・時刻変更時のスケジュール判定改善、設定ファイル破損時の自動退避や入力値検証の強化<br>
-                                    UI・UXの改善、多言語表示時のレイアウト調整および各種バグ修正、動作の安定性向上
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    企業環境向けに14日間の無料トライアル機能（Pro版機能のお試し）を追加<br>
-                                    全体設定に「設定を破棄」ボタンを追加<br>
-                                    アプリ終了時の警告・確認ダイアログを追加（スケジュール停止の誤操作防止）<br>
-                                    メイン画面にアプリ「終了」ボタンを追加<br>
-                                    ライセンス情報（ライセンスタイプ・有効期限等）の表示および購入リンクを追加<br>
-                                    /LOGオプション指定時のパラメータを最適化（/TEE付与、/NJH /NJS除外）<br>
-                                    UI・UXの改善および各種バグ修正、動作の安定性向上
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.9.27.0</span> <span class="text-white-50 small">2026.09.27</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    スリープ復帰後にスリープ防止機能が解除されてしまう問題を修正
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.9.20.0</span> <span class="text-white-50 small">2026.09.20</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    スケジュール機能に「開始日時」および「有効期限」を指定できるオプションを追加しました。
-                                </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.9.14.0</span> <span class="text-white-50 small">2026.09.14</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    メジャーバージョンアップ。UI・機能をフルリニューアルし、.NET 10 および Avalonia UI へ刷新しました。
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-
-            </div>
-
-            <!-- 右サイドバー（PC時追従） -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- ダウンロードカード -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">ダウンロード</h3>
-                        <p class="small text-white-75 mb-3">個人利用・非管理デバイスの場合はFree Editionとしてすべての機能を無料でご利用いただけます。</p>
-                        <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light w-100 fw-bold mb-4">
-                            <i class="bi bi-github me-2"></i>GitHubからダウンロード
-                        </a>
-
-                        <div class="border-top border-secondary pt-3 mt-2 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">信頼の外部評価・掲載実績</p>
-
-                            <div class="badge-row">
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se524416.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2142402.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="窓の杜">
-                                    </a>
-                                </div>
-                            </div>
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">更新履歴</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.8.0</span>
+                            <span class="text-white-50 small">2026.12.08</span>
                         </div>
-                    </div>
-
-                    <!-- Pro Edition プランカード -->
-                    <div class="card-custom" id="pro-plans">
-                        <h3 class="h5 fw-bold mb-2 text-accent">Pro Edition ライセンスプラン</h3>
-                        <p class="small text-white-75 mb-3">企業内（ドメイン参加PC等）でのスケジュール自動実行にはPro Editionのライセンスが必要です。</p>
-
-                        <div class="alert alert-trial py-2 px-3 mb-3 rounded text-center">
-                            <i class="bi bi-gift-fill me-2"></i><strong>サブスクは初回1ヶ月無料！</strong>
-                        </div>
-
-                        <!-- 月額プラン -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <p class="small text-white-50 mb-1">月額プラン</p>
-                            <p class="h3 fw-bold mb-2">$ 4 <small class="text-white-50 plan-unit">/ 月</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/phbykc?monthly=true" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> 1ヶ月無料で試す
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">月額サブスクリプション（いつでも解約可）</p>
-                        </div>
-
-                        <!-- 年額プラン -->
-                        <div class="mb-3 p-3 border border-accent rounded text-center bg-accent-soft">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">年額プラン</p>
-                                <span class="badge bg-accent plan-badge">実質2ヶ月分無料！</span>
-                            </div>
-                            <p class="h3 fw-bold mb-2">$ 39 <small class="text-white-50 plan-unit">/ 年</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/phbykc?yearly=true" target="_blank" rel="noopener noreferrer" class="btn btn-danger w-100 fw-bold">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> 年額プランで申し込む
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">年間一括払い（$3.25相当/月）</p>
-                        </div>
-
-                        <!-- 永続ライセンス（Lifetime） -->
-                        <div class="mb-3 p-3 border border-secondary rounded text-center">
-                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                <p class="small text-white-50 mb-0">永続ライセンス</p>
-                                <span class="badge bg-danger plan-badge font-monospace">LIFETIME</span>
-                            </div>
-                            <p class="h3 fw-bold mb-2">$ 69 <small class="text-white-50 plan-unit">/ 一括払い</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/ptkjs" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger w-100 fw-bold btn-sm">
-                                <i class="bi bi-box-arrow-up-right me-1"></i> Gumroadで購入する
-                            </a>
-                            <p class="note-text text-white-50 mt-1 mb-0">月額費用なし・買い切り永続利用（まとめ買い対応）</p>
-                        </div>
-
-                        <!-- 端末制限・複数ライセンスの注意事項 -->
-                        <div class="limit-alert limit-alert-danger small mb-3">
-                            <strong class="text-danger"><i class="bi bi-exclamation-circle-fill me-1"></i> 端末制限・複数ライセンスの注意事項</strong>
-                            <p class="small text-white mb-0 mt-1 limit-note">
-                                1ライセンスにつき<strong>3台まで</strong>使用可能です。複数ライセンス（まとめ買い・multi-seat）の認証にも対応しています。PC移行時も特別な解除手続きは不要です（お困りの際はサポートまで）。
-                            </p>
-                        </div>
-
-                        <div class="small text-white-75 mb-3">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> サブスク初回1ヶ月は費用が発生しません</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> 期間中の解約もいつでも可能です</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> 商用利用・最新版アップデート込</p>
-                        </div>
-
-                        <!-- Gumroad決済の安心表記 -->
-                        <div class="border-top border-secondary pt-2 text-center">
-                            <p class="note-text text-white-50 mb-0">
-                                <i class="bi bi-shield-lock me-1"></i>決済はGumroad（SSL暗号化決済）で安全に処理されます
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- 動作環境 -->
-                    <div class="card-custom mt-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">動作環境</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 / Windows 11<br>Windows Server 2016〜2025</td></tr>
-                                <tr><th>Arch</th><td>64bit (x64)</td></tr>
-                                <tr><th>対応言語</th><td>全16言語（日・英・中・韓ほか）</td></tr>
-                                <tr><th>Runtime</th><td>不要 (.NET 10 Native AOT)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> インストール不要・レジストリ変更なし。単体ポータブル動作します。
+                        <p class="small text-white-75 mb-2">
+                            全16言語の多言語UI表示に対応（OS言語自動判別・即時切替）。無限ループ・親フォルダ消失を防ぐパス安全検証、<code>/DCOPY:DAT</code>、タスクスケジューラ優先度改善、スリープ復帰判定と設定破損自動退避を強化。
                         </p>
-                    </div>
 
-                    <!-- ※サイドバー末尾の法的リンク（利用規約等）は common.js により自動生成されます -->
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（4件）
+                                    </button>
+                                </div>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">企業環境向け14日間無料トライアル、「設定を破棄」ボタン、終了確認ダイアログ・終了ボタン、ライセンス情報表示、<code>/LOG</code> 最適化を追加。</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.27.0</span> <span class="text-white-50 small">2026.09.27</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">スリープ復帰後にスリープ防止機能が解除されてしまう問題を修正。</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.20.0</span> <span class="text-white-50 small">2026.09.20</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">スケジュール機能に「開始日時」および「有効期限」を指定できるオプションを追加。</div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.14.0</span> <span class="text-white-50 small">2026.09.14</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">メジャーバージョンアップ。UI・機能をフルリニューアルし、.NET 10 および Avalonia UI へ刷新。</div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

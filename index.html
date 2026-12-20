@@ -74,599 +74,688 @@
             "https://qiita.com/chililikobo",
             "https://zenn.dev/chililikobo"
           ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://chililikobo.github.io/#products-list",
+          "name": "ちりり工房 公開中のWindowsユーティリティ一覧",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "ClickCapture", "url": "https://chililikobo.github.io/clickcapture.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 11, Windows Server 2025 (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+            { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "PinSharp ICO", "url": "https://chililikobo.github.io/pinsharpico.html", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows 10, Windows 11 (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" } } },
+            { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Ohnuki-san Hub", "url": "https://chililikobo.github.io/ohnuki-san-hub.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+            { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "Robocopy Scheduler", "url": "https://chililikobo.github.io/robocopyscheduler.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+            { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "Simple Stats", "url": "https://chililikobo.github.io/simple-stats.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11 (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" } } },
+            { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareApplication", "name": "ACL Migration Checker", "url": "https://chililikobo.github.io/aclmigrationchecker.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" } } },
+            { "@type": "ListItem", "position": 7, "item": { "@type": "SoftwareApplication", "name": "LogonTime", "url": "https://chililikobo.github.io/logontime.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" } } },
+            { "@type": "ListItem", "position": 8, "item": { "@type": "SoftwareApplication", "name": "DefinitelyWorking", "url": "https://chililikobo.github.io/definitelyworking.html", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" } } }
+          ]
         }
       ]
     }
     </script>
 </head>
-<body>
+<body class="home-page">
 
     <div id="header-placeholder"></div>
 
+    <!-- 1. コンパクト・ヒーロー -->
     <header class="hero-section text-center">
-        <div class="container">
-            <div class="hero-lockup mb-4">
-                <img src="/img/ferret_logo.svg" alt="ちりり工房（chilili kobo / chililikobo）メインシンボル" width="140" height="140" class="hero-symbol">
-                <img src="/img/chilili1200noBackColor.png" alt="chilili kobo" width="420" height="140" class="hero-logo">
+        <div class="container home-container">
+            <div class="hero-lockup mb-3">
+                <img src="/img/ferret_logo.svg" alt="ちりり工房（chilili kobo / chililikobo）メインシンボル" width="96" height="96" class="hero-symbol">
+                <img src="/img/chilili1200noBackColor.png" alt="chilili kobo" width="280" height="93" class="hero-logo">
             </div>
 
-            <h1 class="display-3 fw-bold mb-2">ちりり工房</h1>
-            <p class="hero-brand-sub text-white-50 mb-4">chilili kobo / chililikobo</p>
-            <p class="lead mb-5 text-white-50">小さな工房から、スマートなデジタルユーティリティを。</p>
+            <h1 class="visually-hidden">ちりり工房（chilili kobo / chililikobo）</h1>
+            <p class="hero-brand-sub mb-3">ちりり工房 / chilili kobo</p>
+            <p class="hero-tagline mb-3"><span class="ib">インストール不要・超軽量な、</span><span class="ib">Windowsユーティリティの小さな工房。</span></p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-lightning-charge"></i>Native AOT 超高速起動</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-usb-drive"></i>完全ポータブル</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-award"></i>窓の杜 / Vector / Softpedia 掲載</span>
+            </div>
+
+            <div class="d-flex justify-content-center gap-3 flex-wrap mb-4">
+                <a href="#products" class="home-btn-primary">
+                    <i class="bi bi-grid-fill"></i>製品一覧を見る
+                </a>
+                <a href="#info" class="home-btn-secondary">
+                    <i class="bi bi-bell"></i>最新のお知らせ
+                </a>
+            </div>
+
+            <a href="/pinsharpico.html" class="hero-news-pill">
+                <span class="hero-news-badge">NEW</span>
+                <span>2026.12.20 · PinSharp ICO v26.12.20.0 公開</span>
+                <i class="bi bi-arrow-right-short"></i>
+            </a>
         </div>
     </header>
 
-    <section id="info" class="py-5">
-        <div class="container">
-            <h2 class="h4 fw-bold mb-4 border-start border-accent border-4 ps-3">Information</h2>
+    <main>
+        <!-- 2. 製品一覧（最優先・カテゴリフィルター付き） -->
+        <section id="products" class="home-section">
+            <div class="container home-container">
+                <div class="text-center mb-4">
+                    <div class="home-section-eyebrow">Products</div>
+                    <h2 class="home-section-title">公開中のツール</h2>
+                    <p class="home-section-desc"><span class="ib">すべてのツールを無料（Free Edition）から試せます。</span><span class="ib">現場でそのまま使えるUSBポータブル仕様。</span></p>
 
-            <div class="accordion accordion-flush border border-secondary rounded overflow-hidden" id="infoAccordion">
-
-                <!-- 最新の5件を表示（古いお知らせは下記のアコーディオン内に格納） -->
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-29">
-                            <span class="text-accent fw-bold me-3">2026.12.20</span> PinSharp ICO v26.12.20.0 アップデート
-                        </button>
-                    </h2>
-                    <div id="info-item-29" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            16〜32pxの文字・細線ロゴ再現性を強化（Free / Pro共通）し、独立した文字の幹・点・狭い隙間・T字接合部のシーム集約・直線連続スムージング・エッジ端点補正で視認性と抜け感を向上しました。また、32〜64pxにおける2セル細線幅エネルギー保存（不透明・透過切り抜き両対応）と直線エッジ引き締めを導入し、無彩色×有彩色の2色境界保護による色滲み抑制および内部ライブラリの最新化も行っています。
-                        </div>
+                    <div class="home-filter-tabs mt-4" role="group" aria-label="製品カテゴリフィルター">
+                        <button type="button" class="home-filter-btn active" data-filter="all" aria-pressed="true">すべて (8)</button>
+                        <button type="button" class="home-filter-btn" data-filter="automation" aria-pressed="false">業務・自動化 (3)</button>
+                        <button type="button" class="home-filter-btn" data-filter="sysadmin" aria-pressed="false">IT管理・監視 (3)</button>
+                        <button type="button" class="home-filter-btn" data-filter="creative" aria-pressed="false">クリエイティブ・遊び (2)</button>
                     </div>
                 </div>
 
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header border-top border-secondary">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-28">
-                            <span class="text-accent fw-bold me-3">2026.12.18</span> Ohnuki-san Hub v26.12.18.0 アップデート
-                        </button>
-                    </h2>
-                    <div id="info-item-28" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            内蔵スキャナー OhnukiSan.exe v26.12.18.0 を同梱しました。生成された HTML レポートを OneDrive Web 上で開いた際に真っ白になる原因となっていた &lt;script&gt; ブロック内の生の &lt;!-- 出力を解消し、埋め込み JSON スクリプトのエスケープを強化しました（Markdown エクスポート時の復元機能は従来通り維持）。
+                <div class="row g-3 g-md-4 mt-1">
+
+                    <!-- 1. ClickCapture -->
+                    <div class="col-md-6 home-product-col" data-category="automation">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/clickcapture-icon256.png" alt="ClickCapture" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/clickcapture.html">ClickCapture</a></h3>
+                                </div>
+                                <span class="home-badge-pro">Free · Pro</span>
+                            </div>
+                            <p class="home-product-desc"><span class="ib">左クリック連動で画面を自動記録。</span><span class="ib">Windows PSR（ステップ記録ツール）の代替に最適で、AI手順書作成とも好相性。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/clickcapture.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="ClickCapture を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header border-top border-secondary">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-27">
-                            <span class="text-accent fw-bold me-3">2026.12.16</span> Ohnuki-san Hub v26.12.16.0 アップデート
-                        </button>
-                    </h2>
-                    <div id="info-item-27" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            内蔵スキャナー OhnukiSan.exe v26.12.16.0 を同梱しました。IPv4 / IPv6 混在環境において、Hub の集計表示・CSV 出力・HTML レポート概要で IPv6 プレフィックス長（64 等）がサブネットマスクとして出力される不具合を修正し、主 IP アドレスのアドレスファミリに合わせてサブネットマスク・デフォルトゲートウェイ・DNS サーバーが一貫して抽出されるよう改善しました。
+                    <!-- 2. PinSharp ICO -->
+                    <div class="col-md-6 home-product-col" data-category="creative">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/pinsharpico256.png" alt="PinSharp ICO" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/pinsharpico.html">PinSharp ICO</a></h3>
+                                </div>
+                                <span class="home-badge-pro">Free · Pro</span>
+                            </div>
+                            <p class="home-product-desc"><span class="ib">16×16でもディテールを研ぎ澄ます、</span><span class="ib">高鮮鋭Windowsアイコンビルダー。ドロップするだけで全11サイズを自動保存。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/pinsharpico.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="PinSharp ICO を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header border-top border-secondary">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-26">
-                            <span class="text-accent fw-bold me-3">2026.12.15</span> Ohnuki-san Hub v26.12.15.0 アップデート
-                        </button>
-                    </h2>
-                    <div id="info-item-26" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            内蔵スキャナー OhnukiSan.exe v26.12.15.0 を同梱し、Hub UI・スキャナー・生成済み HTML レポートを全17言語に対応（OS言語自動判定・サイドバーおよびレポート内言語切替・--lang &lt;Code&gt; 起動引数追加、旧 --lang-ja / --lang-en も互換維持）しました。また、1ライセンス1管理PC の原則やアップデート時の license.dat 引き継ぎ案内、Windows 11（24H2以降）の位置情報アクセス履歴に関する FAQ・利用規約を更新し、各国語 Windows での仮想アダプタ／Wi-Fi／VPN 判定、SYSTEM 権限実行時の環境解決、非グレゴリオ暦を含む日時パース、HTML レポート出力や言語切替時の UI 不具合を修正しました。
+                    <!-- 3. Ohnuki-san Hub -->
+                    <div class="col-md-6 home-product-col" data-category="sysadmin">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/ohnuki-san-hub-icon256.png" alt="Ohnuki-san Hub" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/ohnuki-san-hub.html">Ohnuki-san Hub</a></h3>
+                                </div>
+                                <span class="home-badge-pro">Free · Pro</span>
+                            </div>
+                            <p class="home-product-desc"><span class="ib">PC調査ツールの作成から複数台レポートの集計・</span><span class="ib">Excel用CSV出力まで1本に統合したIT資産管理コンソール。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/ohnuki-san-hub.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="Ohnuki-san Hub を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="accordion-item bg-dark text-white">
-                    <h2 class="accordion-header border-top border-secondary">
-                        <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-25">
-                            <span class="text-accent fw-bold me-3">2026.12.08</span> Robocopy Scheduler v26.12.8.0 アップデート
-                        </button>
-                    </h2>
-                    <div id="info-item-25" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                        <div class="accordion-body text-white-50 border-top border-secondary small">
-                            16言語の多言語UI表示に対応（初回起動時のOS言語自動判別・全体設定からの即時切替対応）しました。無限ループコピーや完全同期 (/MIR) 時の親フォルダ消失を防ぐフォルダパス安全検証の追加、【完全コピー】プリセットへの /DCOPY:DAT 付与、タスクスケジューラ自動起動時の優先度改善（通常 Priority 5）、スリープ復帰・時刻変更時のスケジュール判定改善および設定破損時の自動退避強化を行っています。
+                    <!-- 4. Robocopy Scheduler -->
+                    <div class="col-md-6 home-product-col" data-category="automation">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/robocopyscheduler.html">Robocopy Scheduler</a></h3>
+                                </div>
+                                <span class="home-badge-pro">Free · Pro</span>
+                            </div>
+                            <p class="home-product-desc"><span class="ib">Robocopyを直感的なGUIで設定・スケジュール自動化。</span><span class="ib">Slack通知やスリープ防止も備えたバックアップ管理ツール。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/robocopyscheduler.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="Robocopy Scheduler を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- 過去のお知らせ (最新5件より古いものをアコーディオンに格納) -->
-                <div class="accordion-item bg-dark text-white border-top border-secondary">
-                    <h3 class="accordion-header" id="olderInfoHeading">
-                        <button id="olderInfoBtn" class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#olderInfoCollapse" aria-expanded="false" aria-controls="olderInfoCollapse">
-                            <span class="d-flex align-items-center"><i class="bi bi-clock-history text-accent me-2"></i>過去のお知らせを見る</span>
-                        </button>
-                    </h3>
-                    <div id="olderInfoCollapse" class="accordion-collapse collapse" aria-labelledby="olderInfoHeading">
-                        <div class="accordion accordion-flush" id="olderInfoAccordion">
-
-                            <div class="accordion-item bg-dark text-white">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-24">
-                                        <span class="text-accent fw-bold me-3">2026.12.02</span> PinSharp ICO v26.12.2.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-24" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        16×16〜32×32の極小〜小サイズ向け高鮮明化エンジンを大幅刷新（Free / Pro共通）し、極細枠線・狭いスリットの抜け感と曲線・グラデーションの滑らかさを両立しました。白背景・明色背景のグレー濁りや境界にじみを解消し、全11サイズ（16〜256px）の拡大縮小における演算精度と厳密な鏡像対称性も向上しています。
-                                    </div>
+                    <!-- 5. Simple Stats -->
+                    <div class="col-md-6 home-product-col" data-category="sysadmin">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/simplestats-icon256.png" alt="Simple Stats" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/simple-stats.html">Simple Stats</a></h3>
                                 </div>
+                                <span class="home-badge-free">Free</span>
                             </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-23">
-                                        <span class="text-accent fw-bold me-3">2026.11.29</span> PinSharp ICO v26.11.29.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-23" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        対応言語を全16言語（Free / Pro共通、初回起動時のOS言語自動判定対応）へ拡大しました。ヘッダーの言語切り替えを画面チラつきなしで即時反映される2列ダークポップオーバーメニューへ刷新（[F2] / [Ctrl+L] 対応）し、settings.json を変更せず GUI 起動や CLI 出力・ヘルプの言語を指定できる起動引数（-l, --lang &lt;コード&gt;）も追加しました。
-                                    </div>
-                                </div>
+                            <p class="home-product-desc"><span class="ib">約3MBの超軽量デスクトップHUD。</span><span class="ib">CPU・GPU（VRAM/温度）・メモリ・アクティブNICを壁紙レイヤーやゴースト表示で監視。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/simple-stats.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="Simple Stats を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
                             </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-22">
-                                        <span class="text-accent fw-bold me-3">2026.11.28</span> Simple Stats v26.11.28.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-22" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        Windows標準の DXGI / D3DKMT API による外部ライブラリ不要・ベンダー非依存（NVIDIA / AMD / Intel対応）のリアルタイム GPU パフォーマンス監視（GPU使用率・60秒スパークライン・専用VRAM/共有GPUメモリ・GPU温度・GPU名）に対応。全3レイアウト（Compact Mini の5連ミニゲージ含む）・4テーマ・ワンクリックコピー・一括レポート・トレイツールチップへ統合し、マルチGPU最適制御およびハイブリッドノートPC休止中 dGPU（D3cold）保護も実装しました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-21">
-                                        <span class="text-accent fw-bold me-3">2026.11.28</span> PinSharp ICO v26.11.28.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-21" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        選択した各サイズを元画像と同じ形式で個別出力できる「元の拡張子 (サイズ別)」モードを Free / Pro 共通で追加（複数サイズ時は {名前}_{拡張子}/ へ自動整理、Pro版CLIの -f, --format same にも対応）。縮小アルゴリズムのさらなる鮮明化改善と、出力形式の設定自動保存にも対応しました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-20">
-                                        <span class="text-accent fw-bold me-3">2026.11.27</span> Simple Stats v26.11.27.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-20" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        ウィンドウ切替・Win+D・DPI変更時などに最前面ゴーストHUDが背面へ隠れる不具合と、同じモニターでの全画面実行時に最前面ゴーストHUDが残る不具合（自動一時非表示・自動復帰／別モニター時は継続表示）を修正。Compact Mini の3台以上ドライブ折り返しおよび Pure Wallpaper の完全透過・縁取り描画に対応しました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-19">
-                                        <span class="text-accent fw-bold me-3">2026.11.26</span> Simple Stats v26.11.26.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-19" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        Win32 / GDI+ ＆ .NET 10 NativeAOT へ全面刷新（約3.0 MB・超省メモリ設計）。壁紙レイヤー固定／最前面ゴーストHUD・全画面自動停止、4テーマ・3レイアウト、60秒スパークライン、ドライブ容量バー、アクティブNIC自動追従、1クリックコピー、レジストリ不使用の自動起動、日英自動切替に対応しました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-18">
-                                        <span class="text-accent fw-bold me-3">2026.11.23</span> ACL Migration Checker v26.11.23.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-18" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        スキャン・比較エンジンを全面刷新して大幅に高速化し、4段階の速度バッジ表示、ライト/ダークテーマ切替、日英リアルタイム切替、エラー一覧画面、ツリー差分フィルタ・◀/▶ジャンプ・右クリックメニュー等を追加しました（※.json.gz形式は旧版と非互換）。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-17">
-                                        <span class="text-accent fw-bold me-3">2026.11.22</span> Ohnuki-san Hub v26.11.22.0 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-17" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        従来の Ohnuki-san Lite（→ Free）・Plus（→ Pro）・Dashboard を1つに統合した管理コンソール「Ohnuki-san Hub（大抜さん Hub）」を新規公開しました。ポータブル調査ツール作成、複数台HTMLレポート集計・比較、無制限Excel用CSV出力に対応しています。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-16">
-                                        <span class="text-accent fw-bold me-3">2026.11.07</span> Robocopy Scheduler v26.11.7.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-16" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        企業環境向けの14日間無料トライアル機能の追加、全体設定への「設定を破棄」ボタン追加、アプリ終了確認ダイアログおよび終了ボタンの追加、ライセンス情報表示と購入リンク追加、/LOGオプション指定時のコマンド引数最適化、各種UI改善・安定性向上を行いました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-15">
-                                        <span class="text-accent fw-bold me-3">2026.11.07</span> ClickCapture v26.11.7.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-15" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        ライセンス認証およびバックグラウンド検証処理の改善（オフライン猶予期間の延長、移行時のライセンス枠保護、セキュリティ強化）、各種環境でのキャプチャ処理・動作安定性を向上しました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-14">
-                                        <span class="text-accent fw-bold me-3">2026.11.03</span> ClickCapture v26.11.3.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-14" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        永続ライセンスおよび複数ライセンスの認証対応、企業環境（ドメイン参加PC）での20枚無料お試し対応、ライセンス購入プランメニューの追加、タスクトレイ同期不具合の修正を行いました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-13">
-                                        <span class="text-accent fw-bold me-3">2026.11.01</span> ClickCapture v26.11.1.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-13" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        ライセンス認証処理の改善、タスクトレイ格納・復元時の表示管理改善、キャプチャ処理・矩形選択・各種オーバーレイの安定性向上を行いました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-12">
-                                        <span class="text-accent fw-bold me-3">2026.11.01</span> PinSharp ICO v26.11.1.0 リリース（Pro版登場）
-                                    </button>
-                                </h3>
-                                <div id="info-item-12" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        複数画像形式（JPEG/BMP/WebP）、一括＆フォルダ再帰変換、角丸・円形マスク、保存先指定、CLI自動化に対応した「Pro Edition」を新たに実装しました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-11">
-                                        <span class="text-accent fw-bold me-3">2026.10.25</span> PinSharp ICO v26.10.25.0 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-11" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        初版公開
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-10">
-                                        <span class="text-accent fw-bold me-3">2026.09.19</span> DefinitelyWorking v26.9.19.0 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-10" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        初版公開
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-9">
-                                        <span class="text-accent fw-bold me-3">2026.09.14</span> Robocopy Scheduler v26.9.14.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-9" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        メジャーバージョンアップ
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-8">
-                                        <span class="text-accent fw-bold me-3">2026.07.31</span> ACL Migration Checker v26.7.31.2 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-8" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        ACL Migration Checker リリース
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-7">
-                                        <span class="text-accent fw-bold me-3">2026.06.13</span> LogonTime v26.6.13.0 アップデート
-                                    </button>
-                                </h3>
-                                <div id="info-item-7" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        .NET 10.0 / Native AOTへの移行により実行速度が向上したほか、CSVおよびJSON形式での出力オプション、日英の多言語対応を追加しました。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-6">
-                                        <span class="text-accent fw-bold me-3">2026.05.30</span> ClickCapture v26.5.30.3 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-6" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        ClickCapture リリース
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-5">
-                                        <span class="text-accent fw-bold me-3">2026.05.03</span> Simple Stats v26.5.3.0 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-5" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        Simple Stats リリース
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-4">
-                                        <span class="text-accent fw-bold me-3">2026.04.21</span> Ohnuki-san Lite v26.4.21.0 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-4" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        Ohnuki-san Lite リリース。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-3">
-                                        <span class="text-accent fw-bold me-3">2026.04.18</span> Ohnuki-san Dashboard v26.4.18.0 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-3" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        システム情報をグラフィカルに可視化する「Ohnuki-san Dashboard」をリリースしました。Plusで取得したレポートを読み込み、直感的な分析を可能にします。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-1">
-                                        <span class="text-accent fw-bold me-3">2026.04.09</span> 公式サイトをリニューアルしました
-                                    </button>
-                                </h3>
-                                <div id="info-item-1" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        chilili kobo の新しい拠点として、このサイトを公開しました。<br>
-                                        今後の開発進捗や、ソフトウェアの公開情報をここで発信していく予定です。
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item bg-dark text-white border-top border-secondary">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed bg-dark text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-2">
-                                        <span class="text-accent fw-bold me-3">2026.04.01</span> Ohnuki-san Plus v26.4.1.7 リリース
-                                    </button>
-                                </h3>
-                                <div id="info-item-2" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
-                                    <div class="accordion-body text-white-50 border-top border-secondary small">
-                                        旧「大抜さん」をベースに、UIの刷新と機能強化を図った「Ohnuki-san Plus」をリリースしました。
-                                    </div>
-                                </div>
-                            </div>
-
                         </div>
                     </div>
-                </div>
 
+                    <!-- 6. ACL Migration Checker -->
+                    <div class="col-md-6 home-product-col" data-category="sysadmin">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/aclmigrationchecker.html">ACL Migration Checker</a></h3>
+                                </div>
+                                <span class="home-badge-free">Free</span>
+                            </div>
+                            <p class="home-product-desc"><span class="ib">ファイルサーバー移行時のアクセス権（ACL）差異を高速検証。</span><span class="ib">スナップショット保存でオフライン比較・CSV出力に対応。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/aclmigrationchecker.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="ACL Migration Checker を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7. LogonTime -->
+                    <div class="col-md-6 home-product-col" data-category="automation">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/logontime-icon256.png" alt="LogonTime" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/logontime.html">LogonTime</a></h3>
+                                </div>
+                                <span class="home-badge-free">Free</span>
+                            </div>
+                            <p class="home-product-desc"><span class="ib">Windowsイベントログを瞬時に解析し、</span><span class="ib">ログオン・ログオフ時刻と滞在時間を自動計算。CSV / JSON 出力対応。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/logontime.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="LogonTime を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 8. DefinitelyWorking -->
+                    <div class="col-md-6 home-product-col" data-category="creative">
+                        <div class="home-product-card">
+                            <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                                <div class="d-flex align-items-center gap-3 min-w-0">
+                                    <img src="/img/definitelyworking-icon256.png" alt="DefinitelyWorking" class="home-product-icon">
+                                    <h3 class="home-product-title"><a href="/definitelyworking.html">DefinitelyWorking</a></h3>
+                                </div>
+                                <span class="home-badge-free">Free</span>
+                            </div>
+                            <p class="home-product-desc"><span class="ib">「高度で複雑な作業をしている風」のダミー画面を全画面表示。</span><span class="ib">5テーマ切替を備えたステルスジョークツール。</span></p>
+                            <div class="home-card-actions">
+                                <a href="/definitelyworking.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
+                                <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="DefinitelyWorking を GitHub でダウンロード">
+                                    <i class="bi bi-github"></i><span>DL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="products" class="py-5">
-        <div class="container">
-            <h2 class="text-center mb-5 fw-bold">Products</h2>
-            <div class="row g-4 justify-content-center">
+        <div class="container home-container"><div class="home-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
 
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/ohnuki-san-hub-icon256.png" alt="Ohnuki-san Hub" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">Ohnuki-san Hub</h3>
-                            </div>
-                            <p class="card-text mb-4">従来の Free（旧Lite）・Pro（旧Plus）・Dashboard を1本に統合。PC調査ツールの作成から複数台HTMLレポート集計・無制限Excel用CSV出力まで完結します。</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/ohnuki-san-hub.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
+        <!-- 3. Why chilili kobo? -->
+        <section class="home-section">
+            <div class="container home-container">
+                <div class="text-center mb-4">
+                    <div class="home-section-eyebrow">Craftsmanship</div>
+                    <h2 class="home-section-title">ちりり工房のこだわり</h2>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="home-value-card">
+                            <div class="home-value-icon"><i class="bi bi-usb-drive"></i></div>
+                            <h3>インストール不要・ポータブル</h3>
+                            <p>レジストリを汚さず、ZIPを展開してそのまま起動。USBメモリでの持ち運びや不要時のフォルダ削除も手軽です。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="home-value-card">
+                            <div class="home-value-icon"><i class="bi bi-lightning-charge"></i></div>
+                            <h3>超高速・省リソース設計</h3>
+                            <p>.NET 10 Native AOT を中心にネイティブ化し、ランタイムの追加導入なしで瞬時に起動・軽快に動作します。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="home-value-card">
+                            <div class="home-value-icon"><i class="bi bi-shield-check"></i></div>
+                            <h3>安心の透明性と掲載実績</h3>
+                            <p>窓の杜・Vector・Softpedia 等へ多数掲載。各製品ページでVirusTotalスキャン結果も公開しています。</p>
                         </div>
                     </div>
                 </div>
-
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/simplestats-icon256.png" alt="Simple Stats" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">Simple Stats</h3>
-                            </div>
-                            <p class="card-text mb-4">Win32/GDI+ ＆ .NET NativeAOT製の超軽量デスクトップHUD。壁紙レイヤー固定・最前面ゴーストモード・60秒スパークラインでCPU・GPU（VRAM/温度）・メモリ・ディスク・アクティブNICを可視化。</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/simple-stats.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/clickcapture-icon256.png" alt="ClickCapture" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">ClickCapture</h3>
-                            </div>
-                            <p class="card-text mb-4">左クリック連動で自動キャプチャ。作業の記録を完全に自動化。</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/ClickCapture/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/clickcapture.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/logontime-icon256.png" alt="LogonTime" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">LogonTime</h3>
-                            </div>
-                            <p class="card-text mb-4">Windowsイベントログを分析して、ユーザのログオン/ログオフ時間を計算します。</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/logontime.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">ACL Migration Checker</h3>
-                            </div>
-                            <p class="card-text mb-4">ファイルサーバー移行時のアクセス権（ACL）差異を自動検証。USBで持ち運べるポータブルツール。</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/aclmigrationchecker.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/robocopyscheduler-icon256.png" alt="Robocopy Scheduler" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">Robocopy Scheduler</h3>
-                            </div>
-                            <p class="card-text mb-4">Robocopyを直感的にGUI操作。安全・確実な自動バックアップを実現。</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/robocopyscheduler.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/pinsharpico256.png" alt="PinSharp ICO" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">PinSharp ICO</h3>
-                            </div>
-                            <p class="card-text mb-4">16×16でもディテールを研ぎ澄ます、高鮮鋭Windowsアイコンビルダー</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/pinsharpico.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-5">
-                    <div class="card h-100 shadow">
-                        <div class="card-body p-4 d-flex flex-column">
-                            <div class="d-flex align-items-center mb-3">
-                                <img src="/img/definitelyworking-icon256.png" alt="DefinitelyWorking" class="product-icon me-3 mb-0">
-                                <h3 class="h4 card-title fw-bold mb-0">DefinitelyWorking</h3>
-                            </div>
-                            <p class="card-text mb-4">PC画面上に「高度で複雑な作業を行っている風」のダミー画面を表示。オフィスやリモートワークで役立つ(?)ステルスジョークツール。</p>
-                            <div class="mt-auto">
-                                <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-danger fw-bold w-100 py-2 shadow-sm mb-3">
-                                    <i class="bi bi-github me-1"></i> GitHub で取得
-                                </a>
-                                <div class="text-center">
-                                    <a href="/definitelyworking.html" class="text-accent fw-bold text-decoration-none">詳細を見る →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
-        </div>
-    </section>
+        </section>
+
+        <div class="container home-container"><div class="home-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. Information（最新3件＋過去分折りたたみ） -->
+        <section id="info" class="home-section">
+            <div class="container home-container">
+                <div class="d-flex align-items-end justify-content-between gap-2 flex-wrap mb-4">
+                    <div>
+                        <div class="home-section-eyebrow">Information</div>
+                        <h2 class="home-section-title mb-0">お知らせ・更新情報</h2>
+                    </div>
+                </div>
+
+                <div class="accordion accordion-flush home-info-accordion" id="infoAccordion">
+
+                    <!-- 最新3件 -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-29">
+                                <span class="home-info-date">2026.12.20</span> PinSharp ICO v26.12.20.0 アップデート
+                            </button>
+                        </h3>
+                        <div id="info-item-29" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                            <div class="accordion-body">
+                                16〜32pxの文字・細線ロゴ再現性を強化（Free / Pro共通）し、独立した文字の幹・点・狭い隙間・T字接合部のシーム集約・直線連続スムージング・エッジ端点補正で視認性と抜け感を向上しました。また、32〜64pxにおける2セル細線幅エネルギー保存（不透明・透過切り抜き両対応）と直線エッジ引き締めを導入し、無彩色×有彩色の2色境界保護による色滲み抑制および内部ライブラリの最新化も行っています。
+                                <div class="mt-2"><a href="/pinsharpico.html" class="text-accent text-decoration-none fw-semibold">PinSharp ICO の詳細を見る →</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-28">
+                                <span class="home-info-date">2026.12.18</span> Ohnuki-san Hub v26.12.18.0 アップデート
+                            </button>
+                        </h3>
+                        <div id="info-item-28" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                            <div class="accordion-body">
+                                内蔵スキャナー OhnukiSan.exe v26.12.18.0 を同梱しました。生成された HTML レポートを OneDrive Web 上で開いた際に真っ白になる原因となっていた &lt;script&gt; ブロック内の生の &lt;!-- 出力を解消し、埋め込み JSON スクリプトのエスケープを強化しました（Markdown エクスポート時の復元機能は従来通り維持）。
+                                <div class="mt-2"><a href="/ohnuki-san-hub.html" class="text-accent text-decoration-none fw-semibold">Ohnuki-san Hub の詳細を見る →</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-27">
+                                <span class="home-info-date">2026.12.16</span> Ohnuki-san Hub v26.12.16.0 アップデート
+                            </button>
+                        </h3>
+                        <div id="info-item-27" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                            <div class="accordion-body">
+                                内蔵スキャナー OhnukiSan.exe v26.12.16.0 を同梱しました。IPv4 / IPv6 混在環境において、Hub の集計表示・CSV 出力・HTML レポート概要で IPv6 プレフィックス長（64 等）がサブネットマスクとして出力される不具合を修正し、主 IP アドレスのアドレスファミリに合わせてサブネットマスク・デフォルトゲートウェイ・DNS サーバーが一貫して抽出されるよう改善しました。
+                                <div class="mt-2"><a href="/ohnuki-san-hub.html" class="text-accent text-decoration-none fw-semibold">Ohnuki-san Hub の詳細を見る →</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 過去のお知らせ（26件を折りたたみ格納） -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="olderInfoHeading">
+                            <button id="olderInfoBtn" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderInfoCollapse" aria-expanded="false" aria-controls="olderInfoCollapse">
+                                <i class="bi bi-clock-history me-2"></i>過去のお知らせを見る（26件）
+                            </button>
+                        </h3>
+                        <div id="olderInfoCollapse" class="accordion-collapse collapse" aria-labelledby="olderInfoHeading">
+                            <div class="accordion accordion-flush" id="olderInfoAccordion">
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-26">
+                                            <span class="home-info-date">2026.12.15</span> Ohnuki-san Hub v26.12.15.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-26" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            内蔵スキャナー OhnukiSan.exe v26.12.15.0 を同梱し、Hub UI・スキャナー・生成済み HTML レポートを全17言語に対応（OS言語自動判定・サイドバーおよびレポート内言語切替・--lang &lt;Code&gt; 起動引数追加、旧 --lang-ja / --lang-en も互換維持）しました。また、1ライセンス1管理PC の原則やアップデート時の license.dat 引き継ぎ案内、Windows 11（24H2以降）の位置情報アクセス履歴に関する FAQ・利用規約を更新し、各国語 Windows での仮想アダプタ／Wi-Fi／VPN 判定、SYSTEM 権限実行時の環境解決、非グレゴリオ暦を含む日時パース、HTML レポート出力や言語切替時の UI 不具合を修正しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-25">
+                                            <span class="home-info-date">2026.12.08</span> Robocopy Scheduler v26.12.8.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-25" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            16言語の多言語UI表示に対応（初回起動時のOS言語自動判別・全体設定からの即時切替対応）しました。無限ループコピーや完全同期 (/MIR) 時の親フォルダ消失を防ぐフォルダパス安全検証の追加、【完全コピー】プリセットへの /DCOPY:DAT 付与、タスクスケジューラ自動起動時の優先度改善（通常 Priority 5）、スリープ復帰・時刻変更時のスケジュール判定改善および設定破損時の自動退避強化を行っています。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-24">
+                                            <span class="home-info-date">2026.12.02</span> PinSharp ICO v26.12.2.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-24" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            16×16〜32×32の極小〜小サイズ向け高鮮明化エンジンを大幅刷新（Free / Pro共通）し、極細枠線・狭いスリットの抜け感と曲線・グラデーションの滑らかさを両立しました。白背景・明色背景のグレー濁りや境界にじみを解消し、全11サイズ（16〜256px）の拡大縮小における演算精度と厳密な鏡像対称性も向上しています。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-23">
+                                            <span class="home-info-date">2026.11.29</span> PinSharp ICO v26.11.29.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-23" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            対応言語を全16言語（Free / Pro共通、初回起動時のOS言語自動判定対応）へ拡大しました。ヘッダーの言語切り替えを画面チラつきなしで即時反映される2列ダークポップオーバーメニューへ刷新（[F2] / [Ctrl+L] 対応）し、settings.json を変更せず GUI 起動や CLI 出力・ヘルプの言語を指定できる起動引数（-l, --lang &lt;コード&gt;）も追加しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-22">
+                                            <span class="home-info-date">2026.11.28</span> Simple Stats v26.11.28.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-22" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            Windows標準の DXGI / D3DKMT API による外部ライブラリ不要・ベンダー非依存（NVIDIA / AMD / Intel対応）のリアルタイム GPU パフォーマンス監視（GPU使用率・60秒スパークライン・専用VRAM/共有GPUメモリ・GPU温度・GPU名）に対応。全3レイアウト（Compact Mini の5連ミニゲージ含む）・4テーマ・ワンクリックコピー・一括レポート・トレイツールチップへ統合し、マルチGPU最適制御およびハイブリッドノートPC休止中 dGPU（D3cold）保護も実装しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-21">
+                                            <span class="home-info-date">2026.11.28</span> PinSharp ICO v26.11.28.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-21" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            選択した各サイズを元画像と同じ形式で個別出力できる「元の拡張子 (サイズ別)」モードを Free / Pro 共通で追加（複数サイズ時は {名前}_{拡張子}/ へ自動整理、Pro版CLIの -f, --format same にも対応）。縮小アルゴリズムのさらなる鮮明化改善と、出力形式の設定自動保存にも対応しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-20">
+                                            <span class="home-info-date">2026.11.27</span> Simple Stats v26.11.27.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-20" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            ウィンドウ切替・Win+D・DPI変更時などに最前面ゴーストHUDが背面へ隠れる不具合と、同じモニターでの全画面実行時に最前面ゴーストHUDが残る不具合（自動一時非表示・自動復帰／別モニター時は継続表示）を修正。Compact Mini の3台以上ドライブ折り返しおよび Pure Wallpaper の完全透過・縁取り描画に対応しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-19">
+                                            <span class="home-info-date">2026.11.26</span> Simple Stats v26.11.26.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-19" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            Win32 / GDI+ ＆ .NET 10 NativeAOT へ全面刷新（約3.0 MB・超省メモリ設計）。壁紙レイヤー固定／最前面ゴーストHUD・全画面自動停止、4テーマ・3レイアウト、60秒スパークライン、ドライブ容量バー、アクティブNIC自動追従、1クリックコピー、レジストリ不使用の自動起動、日英自動切替に対応しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-18">
+                                            <span class="home-info-date">2026.11.23</span> ACL Migration Checker v26.11.23.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-18" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            スキャン・比較エンジンを全面刷新して大幅に高速化し、4段階の速度バッジ表示、ライト/ダークテーマ切替、日英リアルタイム切替、エラー一覧画面、ツリー差分フィルタ・◀/▶ジャンプ・右クリックメニュー等を追加しました（※.json.gz形式は旧版と非互換）。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-17">
+                                            <span class="home-info-date">2026.11.22</span> Ohnuki-san Hub v26.11.22.0 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-17" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            従来の Ohnuki-san Lite（→ Free）・Plus（→ Pro）・Dashboard を1つに統合した管理コンソール「Ohnuki-san Hub（大抜さん Hub）」を新規公開しました。ポータブル調査ツール作成、複数台HTMLレポート集計・比較、無制限Excel用CSV出力に対応しています。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-16">
+                                            <span class="home-info-date">2026.11.07</span> Robocopy Scheduler v26.11.7.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-16" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            企業環境向けの14日間無料トライアル機能の追加、全体設定への「設定を破棄」ボタン追加、アプリ終了確認ダイアログおよび終了ボタンの追加、ライセンス情報表示と購入リンク追加、/LOGオプション指定時のコマンド引数最適化、各種UI改善・安定性向上を行いました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-15">
+                                            <span class="home-info-date">2026.11.07</span> ClickCapture v26.11.7.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-15" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            ライセンス認証およびバックグラウンド検証処理の改善（オフライン猶予期間の延長、移行時のライセンス枠保護、セキュリティ強化）、各種環境でのキャプチャ処理・動作安定性を向上しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-14">
+                                            <span class="home-info-date">2026.11.03</span> ClickCapture v26.11.3.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-14" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            永続ライセンスおよび複数ライセンスの認証対応、企業環境（ドメイン参加PC）での20枚無料お試し対応、ライセンス購入プランメニューの追加、タスクトレイ同期不具合の修正を行いました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-13">
+                                            <span class="home-info-date">2026.11.01</span> ClickCapture v26.11.1.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-13" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            ライセンス認証処理の改善、タスクトレイ格納・復元時の表示管理改善、キャプチャ処理・矩形選択・各種オーバーレイの安定性向上を行いました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-12">
+                                            <span class="home-info-date">2026.11.01</span> PinSharp ICO v26.11.1.0 リリース（Pro版登場）
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-12" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            複数画像形式（JPEG/BMP/WebP）、一括＆フォルダ再帰変換、角丸・円形マスク、保存先指定、CLI自動化に対応した「Pro Edition」を新たに実装しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-11">
+                                            <span class="home-info-date">2026.10.25</span> PinSharp ICO v26.10.25.0 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-11" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">初版公開</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-10">
+                                            <span class="home-info-date">2026.09.19</span> DefinitelyWorking v26.9.19.0 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-10" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">初版公開</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-9">
+                                            <span class="home-info-date">2026.09.14</span> Robocopy Scheduler v26.9.14.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-9" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">メジャーバージョンアップ</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-8">
+                                            <span class="home-info-date">2026.07.31</span> ACL Migration Checker v26.7.31.2 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-8" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">ACL Migration Checker リリース</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-7">
+                                            <span class="home-info-date">2026.06.13</span> LogonTime v26.6.13.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-7" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            .NET 10.0 / Native AOTへの移行により実行速度が向上したほか、CSVおよびJSON形式での出力オプション、日英の多言語対応を追加しました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-6">
+                                            <span class="home-info-date">2026.05.30</span> ClickCapture v26.5.30.3 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-6" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">ClickCapture リリース</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-5">
+                                            <span class="home-info-date">2026.05.03</span> Simple Stats v26.5.3.0 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-5" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">Simple Stats リリース</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-4">
+                                            <span class="home-info-date">2026.04.21</span> Ohnuki-san Lite v26.4.21.0 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-4" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">Ohnuki-san Lite リリース。</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-3">
+                                            <span class="home-info-date">2026.04.18</span> Ohnuki-san Dashboard v26.4.18.0 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-3" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            システム情報をグラフィカルに可視化する「Ohnuki-san Dashboard」をリリースしました。Plusで取得したレポートを読み込み、直感的な分析を可能にします。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-1">
+                                            <span class="home-info-date">2026.04.09</span> 公式サイトをリニューアルしました
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-1" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            chilili kobo の新しい拠点として、このサイトを公開しました。<br>
+                                            今後の開発進捗や、ソフトウェアの公開情報をここで発信していく予定です。
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-2">
+                                            <span class="home-info-date">2026.04.01</span> Ohnuki-san Plus v26.4.1.7 リリース
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-2" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            旧「大抜さん」をベースに、UIの刷新と機能強化を図った「Ohnuki-san Plus」をリリースしました。
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

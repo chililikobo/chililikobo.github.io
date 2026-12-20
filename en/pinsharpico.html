@@ -12,18 +12,18 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PinSharp ICO | chilili kobo - Smart PC Utilities</title>
+    <title>PinSharp ICO - Ultra-Sharp 16×16 Windows Icon Builder (.ico) | chilili kobo</title>
     <meta name="description" content="Relentlessly engineered for 256px to 16px downscaling. Build ultra-sharp Windows icon files (.ico) or per-size images in the original format that keep fine lines crisp even at 16×16. Free Edition for personal/commercial use, plus Pro Edition with batch processing, shape masks, multiple formats, and CLI automation.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="chilili kobo">
-    <meta property="og:title" content="PinSharp ICO | chilili kobo - Smart PC Utilities">
+    <meta property="og:title" content="PinSharp ICO - Ultra-Sharp 16×16 Windows Icon Builder (.ico) | chilili kobo">
     <meta property="og:description" content="Relentlessly engineered for 256px to 16px downscaling. Build ultra-sharp Windows icons (.ico) or per-size images in the original format instantly with drag-and-drop. Available in Free and feature-packed Pro Edition.">
     <meta property="og:url" content="https://chililikobo.github.io/en/pinsharpico.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-pinsharpico-en.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PinSharp ICO | chilili kobo - Smart PC Utilities">
+    <meta name="twitter:title" content="PinSharp ICO - Ultra-Sharp 16×16 Windows Icon Builder (.ico) | chilili kobo">
     <meta name="twitter:description" content="Relentlessly engineered for 256px to 16px downscaling. Build ultra-sharp Windows icons (.ico) or per-size images in the original format instantly with drag-and-drop. Available in Free and feature-packed Pro Edition.">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-pinsharpico-en.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -40,775 +40,811 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "PinSharp ICO",
+          "operatingSystem": "Windows 10, Windows 11 (x64)",
+          "applicationCategory": "MultimediaApplication",
+          "softwareVersion": "26.12.20.0",
+          "inLanguage": "en",
+          "description": "An ultra-crisp Windows icon builder engineered for 256px to 16px downscaling. Drag and drop images to generate multi-size ICO files or per-size images in the original format. Portable .NET 10 Native AOT executable with zero installation required.",
+          "featureList": [
+            "Dedicated 256px-to-16px edge-preserving downscaling with stroke-width energy conservation and zero halos",
+            "Drag-and-drop instant auto-save without Save dialogs",
+            "All 11 standard Windows icon sizes (16–256px), ICO and Same Format (per-size) output",
+            "Pro: JPEG, BMP, and WebP input plus multi-file and recursive folder batch conversion",
+            "Pro: Square, Rounded, and Circle anti-aliased shape masks",
+            "Pro: Local headless CLI automation, 16 UI languages, portable .NET 10 Native AOT"
+          ],
+          "url": "https://chililikobo.github.io/en/pinsharpico.html",
+          "downloadUrl": "https://github.com/chililikobo/PinSharpICO/releases/latest",
+          "image": "https://chililikobo.github.io/img/pinsharpico-main-en.png",
+          "author": {
+            "@type": "Organization",
+            "name": "chilili kobo",
+            "url": "https://chililikobo.github.io/en/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free Edition is 100% free for personal and commercial use. Pro Edition (one-time lifetime license) is available on Gumroad."
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can I use PinSharp ICO for commercial projects?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Both Free and Pro Editions can be used freely for personal and commercial work. The Pro license covers PCs managed by the purchaser."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the Pro Edition a subscription or a one-time purchase?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It is a one-time lifetime purchase with no recurring fees. All future updates are included at no extra cost."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I transfer my Pro license when I upgrade to a new PC?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Simply re-enter your license key on your new PC. If reactivation ever fails, contact chilili.kobo@gmail.com for assistance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the Pro Edition require a constant internet connection?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Internet access is only required once during initial license activation. After that, it runs completely offline and never uploads your images or personal data."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I run the Pro CLI in cloud CI/CD environments like GitHub Actions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Because Pro uses machine-bound license activation, ephemeral cloud CI/CD runners are not supported. Use it on local developer PCs or fixed build machines."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which input image formats are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Free Edition supports PNG (.png). Pro Edition supports PNG, JPEG, BMP, and WebP, automatically center-cropping non-square images."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I export individual resized images in the original format instead of an ICO file?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, in both Free and Pro Editions. Choose Same Format (Per Size) in the GUI, or pass -f same in the Pro CLI."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is installation or administrator permission required?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Extract the ZIP archive and run PinSharpICO.exe directly. It does not touch the registry, works from a USB drive, and uninstalls by simply deleting the folder."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why are downscaled icons sharper than standard image editors?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Dedicated micro-icon edge protection, stroke-width preservation, color-fringe suppression, and mathematical boundary clamping prevent thin lines from turning muddy gray or producing white halos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Windows SmartScreen shows 'Windows protected your PC' on launch. Is it safe?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. As an indie-distributed binary without an EV code signing certificate, Windows may show a SmartScreen warning on first run. Click More info then Run anyway. VirusTotal reports 0/64 detections."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
+    <!-- Slim Sticky CTA Bar (visible after scrolling past hero CTA) -->
+    <div class="sticky-cta-bar" aria-label="Quick Actions">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/pinsharpico256.png" alt="PinSharp ICO" class="sticky-cta-icon">
+                <span class="sticky-cta-title">PinSharp ICO</span>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>Free Download
+                </a>
+                <a href="#pro-plans" class="btn-v2-secondary">
+                    <i class="bi bi-stars"></i>Get Pro
+                </a>
+            </div>
+        </div>
+    </div>
 
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/pinsharpico256.png" alt="PinSharp ICO" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">PinSharp <span class="text-accent">ICO</span></h1>
+    <!-- 1. Hero + Interactive Screenshot Showcase + Trust Bar -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/pinsharpico256.png" alt="PinSharp ICO" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">PinSharp <span class="text-accent">ICO</span></h1>
             </div>
 
-            <p class="lead text-white-50 mb-3">Sharpening every detail down to 16×16. An ultra-crisp Windows icon builder.</p>
+            <p class="hero-v2-lead mb-3">Sharpening every detail down to 16×16. An ultra-crisp Windows icon builder.</p>
 
-            <!-- Feature & Trust Pills -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 Ready</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-lightning-charge text-accent me-1"></i>Native AOT Ultra-Fast Execution</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>USB Portable・Zero Registry Footprint</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-gift text-accent me-1"></i>Free Edition / Pro Lifetime License</span>
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 (x64)</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-lightning-charge"></i>Native AOT · Portable</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-translate"></i>16 Languages</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>Free for Personal &amp; Commercial</span>
             </div>
 
-            <div class="d-inline-block">
+            <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                        <i class="bi bi-download me-1"></i> Download for Free
+                    <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download for Free
                     </a>
-                    <a href="https://chililikobo.gumroad.com/l/vefjk" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-3 rounded-pill text-nowrap">
-                        <i class="bi bi-stars me-1 text-accent"></i> Upgrade to Pro (Lifetime)
-                    </a>
-                </div>
-                <p class="small text-white-50 mt-1 mb-2">*Free Edition is 100% free for personal & commercial use / Pro Edition is a one-time lifetime purchase</p>
-                <div class="d-flex justify-content-center gap-3 flex-wrap small">
-                    <a href="#edition-comparison" class="text-accent text-decoration-none">
-                        <i class="bi bi-table me-1"></i>Edition Comparison ↓
-                    </a>
-                    <span class="text-secondary">|</span>
-                    <a href="#how-to-use" class="text-accent text-decoration-none">
-                        <i class="bi bi-question-circle me-1"></i>How to Use ↓
-                    </a>
-                    <span class="text-secondary">|</span>
-                    <a href="#pro-edition" class="text-accent text-decoration-none">
-                        <i class="bi bi-shield-check me-1"></i>Pro Licensing & Buy ↓
+                    <a href="#pro-plans" class="btn-v2-secondary">
+                        Compare &amp; Get Pro <i class="bi bi-arrow-down-short"></i>
                     </a>
                 </div>
+                <p class="hero-reassurance mb-0">Free Edition is 100% free forever · Pro Edition is a one-time lifetime license</p>
+            </div>
+
+            <!-- Interactive 3-Tab Screenshot Showcase -->
+            <div class="showcase-wrap">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-main" data-bs-toggle="pill" data-bs-target="#pane-main" type="button" role="tab" aria-controls="pane-main" aria-selected="true">Main Interface</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-compare" data-bs-toggle="pill" data-bs-target="#pane-compare" type="button" role="tab" aria-controls="pane-compare" aria-selected="false">16px Clarity Comparison</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-license" data-bs-toggle="pill" data-bs-target="#pane-license" type="button" role="tab" aria-controls="pane-license" aria-selected="false">License Activation</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-main" role="tabpanel" aria-labelledby="tab-main">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/pinsharpico-main-en.png" alt="PinSharp ICO Main Interface" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-window-fullscreen me-2 text-secondary"></i>Main Interface</h4>
+                            <p>Drag and drop images to instantly generate crisp ICO or per-size files.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-compare" role="tabpanel" aria-labelledby="tab-compare">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/pinsharpico-compare.png" alt="Quality Comparison with Standard Downscaling" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-zoom-in me-2 text-secondary"></i>Micro-Size Clarity Comparison</h4>
+                            <p>Preserves fine lines and tight slits that standard downscalers blur into gray.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-license" role="tabpanel" aria-labelledby="tab-license">
+                        <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/pinsharpico-license-en.png" alt="License Activation Dialog" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-key me-2 text-secondary"></i>License Activation Dialog</h4>
+                            <p>Enter your purchase email and license key to unlock Pro features immediately.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured &amp; Verified</span>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2160130.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="MadonoMori">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/art/se529945.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://www.virustotal.com/gui/file/5324e635e120a6c26a4e398da9b9f15e560f9a286df1e8b91ec39e5265573224" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/64)
+                </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. Core Features Bento Grid -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title">Purpose-built for 256px to 16px downscaling</h2>
+                    <p class="v2-section-desc">Eliminates muddy white borders, disappearing slits, and edge halos so your icons stay sharp even on the taskbar.</p>
+                </div>
 
-                <!-- 1. Product Overview -->
-                <section class="mb-5">
-                    <h2 class="section-title">Product Overview</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">"From 256px to 16px. Relentlessly engineered for micro-dot clarity."</p>
-                    <p class="text-white-75 mb-3">PinSharp ICO is a specialized Windows icon utility designed to solve common downscaling problems: white borders turning muddy gray, dark narrow slits vanishing, and sharp contours blurring away into vague shapes at small sizes like 16×16 or 24×24.</p>
-                    <p class="text-white-75 mb-4">Downscaling a 256×256px original image down to 16×16px represents an extreme 1/256 area reduction. PinSharp ICO preserves high contrast for delicate borders, typography, and narrow gaps, generating multi-resolution Windows ICO files or individual per-size images in the original format that stand out crisply on taskbars, title bars, and File Explorer.</p>
-
-                    <!-- 6 Feature Highlights Grid -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-bullseye text-accent me-2"></i>Extreme Downscaling Clarity</h3>
-                            <p class="small text-white-75 mb-0">Delivers crisp typography, thin strokes, and tight slits at 16–32px, uniform thin strokes and tight straight edges at 32–64px, and reduces color fringing and white-background bleed—while keeping curves and gradients smooth.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-box-arrow-in-down text-accent me-2"></i>Drag-and-Drop Auto Saving</h3>
-                            <p class="small text-white-75 mb-0">Drop your image into the window and conversion starts immediately, automatically saving the <code>.ico</code> or per-size images without clicking "Save".</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-grid-3x3 text-accent me-2"></i>All 11 Standard Windows Sizes</h3>
-                            <p class="small text-white-75 mb-0">Full coverage for 16, 20, 24, 32, 40, 48, 64, 72, 96, 128, and 256px with presets (All / Standard / Compact). Export as ICO or individual images in the original format.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-check text-accent me-2"></i>Zero-Halo Boundary Clamping</h3>
-                            <p class="small text-white-75 mb-0">Mathematical boundary clamping fundamentally eliminates unnatural white fringe and halo artifacts around edges.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-file-earmark-image text-accent me-2"></i>Expanded Formats & Batch <span class="badge bg-danger ms-1">Pro</span></h3>
-                            <p class="small text-white-75 mb-0">Supports PNG, JPEG, BMP, and WebP. Batch-converts multiple files and recursive folders in a single drop.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-bounding-box-circles text-accent me-2"></i>Modern Masks & Headless CLI <span class="badge bg-danger ms-1">Pro</span></h3>
-                            <p class="small text-white-75 mb-0">Sleek rounded rectangles and circular mask clipping. Includes complete command-line interface for automation.</p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-bullseye"></i></div>
+                            <h3>Razor-Sharp at 16×16</h3>
+                            <p>Keeps fine strokes, text, and tight gaps crisp while eliminating white-background bleed and halos.</p>
                         </div>
                     </div>
 
-                    <!-- Native AOT & Portability Card -->
-                    <div class="card-custom border-accent bg-accent-soft p-4 mt-4">
-                        <h3 class="h5 fw-bold text-white mb-2">
-                            <i class="bi bi-rocket-takeoff-fill text-accent me-2"></i>Zero Installation & Native AOT Execution
-                        </h3>
-                        <p class="small text-white-75 mb-2">
-                            PinSharp ICO is compiled with .NET 10 Native AOT technology. It requires absolutely no .NET runtime or external framework installations.
-                        </p>
-                        <p class="small text-white-75 mb-0">
-                            Simply extract the folder and double-click `PinSharpICO.exe` to run immediately on any Windows PC. It leaves zero registry footprints and runs directly from a USB flash drive. To uninstall, simply delete the folder.
-                        </p>
-                    </div>
-                </section>
-
-                <!-- 2. Edition Comparison (Free vs Pro) -->
-                <section class="mb-5" id="edition-comparison">
-                    <h2 class="section-title">Edition Comparison (Free vs Pro)</h2>
-                    <p class="text-white-75 mb-4">
-                        PinSharp ICO offers two editions: the 100% free <strong>"Free Edition"</strong> for standard everyday needs, and the feature-packed <strong>"Pro Edition"</strong> designed for professional developers, designers, and batch workflows.
-                    </p>
-
-                    <div class="table-responsive mb-4">
-                        <table class="table table-dark table-bordered align-middle text-center small compare-table mb-0">
-                            <thead class="table-secondary text-dark">
-                                <tr>
-                                    <th class="text-start">Feature</th>
-                                    <th>Free Edition</th>
-                                    <th>Pro Edition</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <!-- Category: Core Quality -->
-                                <tr class="table-active text-white fw-bold">
-                                    <td colspan="3" class="text-start text-accent"><i class="bi bi-image me-1"></i> Core Downscaling Quality & Previews</td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Windows Standard Sizes (11 sizes)<br><small class="text-white-50">(16, 20, 24, 32, 40, 48, 64, 72, 96, 128, 256px)</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success me-1"></i>Yes (All 11 sizes)</td>
-                                    <td><i class="bi bi-check-circle-fill text-success me-1"></i>Yes (All 11 sizes)</td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Ultra-Sharp Small-Size Scaling<br><small class="text-white-50">(16–32px typography &amp; thin-stroke clarity, 32–64px uniform strokes, clean edges &amp; 11-size mirror symmetry)</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Multi-Size 1:1 Result Previews<br><small class="text-white-50">(Up to 5 smallest sizes displayed after build)</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">16-Language UI &amp; Settings Persistence<br><small class="text-white-50">(Auto OS detection / 2-column popover, [F2] &amp; [Ctrl+L] live switch / settings.json)</small></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                    <td><i class="bi bi-check-circle-fill text-success"></i></td>
-                                </tr>
-
-                                <!-- Category: Formats & Workflow -->
-                                <tr class="table-active text-white fw-bold">
-                                    <td colspan="3" class="text-start text-accent"><i class="bi bi-collection me-1"></i> Formats, Batch Processing & Masks</td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Supported Image Formats</td>
-                                    <td><span class="badge bg-secondary">PNG only (.png)</span></td>
-                                    <td><span class="text-success fw-bold">PNG, JPEG, BMP, WebP</span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Output Format</td>
-                                    <td><span class="text-success fw-bold">ICO (.ico) / Same Format (Per Size)</span><br><small class="text-white-50">({name}_{size}px.{ext})</small></td>
-                                    <td><span class="text-success fw-bold">ICO (.ico) / Same Format (Per Size)</span><br><small class="text-white-50">(Supported in both GUI &amp; CLI)</small></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Batch &amp; Folder Conversion</td>
-                                    <td>1 file at a time</td>
-                                    <td><span class="text-success fw-bold">Multi-file &amp; Recursive Folders<br><small class="text-white-50">(Auto-scans all subdirectories)</small></span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Shape Masks (Icon Clipping)</td>
-                                    <td>Square<br><small class="text-white-50">(Unclipped source)</small></td>
-                                    <td><span class="text-success fw-bold">Square, Rounded, Circle<br><small class="text-white-50">(Modern app style & avatars)</small></span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Output Destination Routing</td>
-                                    <td>Same folder as source<br><small class="text-white-50">(Auto-creates {name}_{ext}/ for multi-size same-format)</small></td>
-                                    <td><span class="text-success fw-bold">Same folder / icons/ subfolder / Custom<br><small class="text-white-50">(Auto-numbering prevents overwrites)</small></span></td>
-                                </tr>
-
-                                <!-- Category: Automation & Licensing -->
-                                <tr class="table-active text-white fw-bold">
-                                    <td colspan="3" class="text-start text-accent"><i class="bi bi-terminal me-1"></i> Automation & Licensing</td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">Command Line Interface (CLI)</td>
-                                    <td><span class="text-secondary">Not supported</span></td>
-                                    <td><span class="text-success fw-bold"><i class="bi bi-check-circle-fill text-success me-1"></i>Fully supported<br><small class="text-white-50">(Local terminal &amp; script automation)</small></span></td>
-                                </tr>
-                                <tr>
-                                    <td class="text-start">License Model &amp; Pricing</td>
-                                    <td><span class="text-white fw-bold">Free</span><br><small class="text-white-50">(Personal & Commercial)</small></td>
-                                    <td><span class="text-accent fw-bold">One-time purchase (Lifetime)</span><br><small class="text-white-50">(No subscriptions, lifetime updates)</small></td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <!-- Pro Feature Callout Cards -->
-                    <div class="row g-4 mt-1">
-                        <div class="col-md-6">
-                            <div class="card-custom h-100 p-4 mb-0">
-                                <h3 class="h6 fw-bold text-accent mb-2"><i class="bi bi-bounding-box-circles me-2"></i>Modern Shape Masks (Rounded & Circle)</h3>
-                                <p class="small text-white-75 mb-0">Switch between Square, modern Rounded corners (like contemporary mobile and desktop apps), and Circle masks (ideal for avatars and status badges) with a single click. Non-square photos are automatically centered and smoothly anti-aliased.</p>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="card-custom h-100 p-4 mb-0">
-                                <h3 class="h6 fw-bold text-accent mb-2"><i class="bi bi-folder-symlink me-2"></i>Batch Conversion & Recursive Folder Scan</h3>
-                                <p class="small text-white-75 mb-0">Directly convert JPEG, BMP, and WebP along with PNG. Drop multiple images at once, or drop an entire folder hierarchy—PinSharp ICO scans all subdirectories and converts every image automatically with collision-free numbering.</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-box-arrow-in-down"></i></div>
+                            <h3>Drop &amp; Auto-Save</h3>
+                            <p>Drop an image into the window to convert immediately—no Save dialogs or extra clicks needed.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 3. Screenshots -->
-                <section class="mb-5">
-                    <h2 class="section-title">Screenshots</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>Click any image to enlarge (keyboard arrow keys supported for navigation).</p>
-
-                    <div class="row g-4">
-                        <!-- 1. Main Interface -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/pinsharpico-main-en.png" alt="PinSharp ICO Main Interface" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-window-fullscreen me-1"></i>Main Interface</h4>
-                                <p class="text-white-75 small mb-0">Clean, focused workspace—drag and drop images to generate crisp icon files or per-size images instantly.</p>
-                            </div>
-                        </div>
-
-                        <!-- 2. License Activation Dialog -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/pinsharpico-license-en.png" alt="License Activation Dialog" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-key me-1"></i>License Activation Dialog</h4>
-                                <p class="text-white-75 small mb-0">Enter your purchased License Key and email address to instantly unlock all Pro features.</p>
-                            </div>
-                        </div>
-
-                        <!-- 3. Quality Comparison -->
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(2)">
-                                <img src="/img/pinsharpico-compare.png" alt="Quality Comparison with Standard Downscaling" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-zoom-in me-1"></i>Micro-Size Clarity Comparison</h4>
-                                <p class="text-white-75 small mb-0">Preserves fine lines and slits that conventional bilinear/bicubic algorithms blur into muddy gray.</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-grid-3x3"></i></div>
+                            <h3>All 11 Windows Sizes</h3>
+                            <p>Supports 16–256px with 3 presets. Export as a multi-size ICO or individual per-size images.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 4. How to Use -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">How to Use</h2>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-file-earmark-image"></i></div>
+                            <h3>Multi-Format &amp; Batch <span class="badge-pro">Pro</span></h3>
+                            <p>Adds JPEG, BMP, and WebP input plus batch conversion for multiple files and nested folders.</p>
+                        </div>
+                    </div>
 
-                    <!-- GUI Usage -->
-                    <h3 class="h5 fw-bold text-white mb-3"><i class="bi bi-window me-2 text-accent"></i>Using the GUI Window</h3>
-                    <div class="card-custom mb-4">
-                        <div class="row g-4 text-center">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-bounding-box-circles"></i></div>
+                            <h3>Shape Masks <span class="badge-pro">Pro</span></h3>
+                            <p>Auto-crop icons to Square, Rounded, or Circle masks. Non-square images are smoothly centered.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-terminal"></i></div>
+                            <h3>CLI &amp; 16 Languages <span class="badge-pro">Pro</span></h3>
+                            <p>Automate conversions from local scripts via CLI. Auto-detects OS language across 16 UI locales.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. How to Use (GUI / CLI Tabs) -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-4">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">How to Use</h2>
+                    <ul class="nav nav-pills v2-tabs mt-3" id="usageTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="tab-gui" data-bs-toggle="pill" data-bs-target="#pane-gui" type="button" role="tab" aria-controls="pane-gui" aria-selected="true">
+                                <i class="bi bi-window me-1"></i>GUI (3 Steps)
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="tab-cli" data-bs-toggle="pill" data-bs-target="#pane-cli" type="button" role="tab" aria-controls="pane-cli" aria-selected="false">
+                                <i class="bi bi-terminal me-1"></i>CLI Automation <span class="badge-pro ms-1">Pro</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tab-content" id="usageTabContent">
+                    <!-- GUI 3 Steps -->
+                    <div class="tab-pane fade show active" id="pane-gui" role="tabpanel" aria-labelledby="tab-gui">
+                        <div class="row g-3 g-md-4">
                             <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold text-white">Launch</h4>
-                                <p class="small mb-0 text-white-75">Extract the ZIP package and double-click `PinSharpICO.exe` (no setup required).</p>
+                                <div class="step-card">
+                                    <div class="step-num">01</div>
+                                    <h3 class="h6 fw-bold text-white mb-2">Extract &amp; Launch</h3>
+                                    <p class="small text-white-50 mb-0">Extract the ZIP and run <code>PinSharpICO.exe</code>. No installer required.</p>
+                                </div>
                             </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold text-white">Drop</h4>
-                                <p class="small mb-0 text-white-75">Drag and drop your image (or folder [Pro]) into the center. Pick sizes, output format (ICO / Same Format), shapes, or destination as needed.</p>
+                            <div class="col-md-4">
+                                <div class="step-card">
+                                    <div class="step-num">02</div>
+                                    <h3 class="h6 fw-bold text-white mb-2">Drop Images</h3>
+                                    <p class="small text-white-50 mb-0">Drop an image or folder (Pro) onto the window. Pick sizes, format, or mask if needed.</p>
+                                </div>
                             </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold text-white">Auto-Saved</h4>
-                                <p class="small mb-0 text-white-75">Saved automatically in an instant (multi-size same-format exports go into <code>{name}_{ext}/</code>). Click "Show in Explorer" to locate.</p>
+                            <div class="col-md-4">
+                                <div class="step-card">
+                                    <div class="step-num">03</div>
+                                    <h3 class="h6 fw-bold text-white mb-2">Auto-Saved</h3>
+                                    <p class="small text-white-50 mb-0">Preview at 1:1 scale while files auto-save (multiple per-size files go into <code>{name}_{ext}/</code>).</p>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- CLI Usage (Pro Edition) -->
-                    <h3 class="h5 fw-bold text-white mb-3"><i class="bi bi-terminal me-2 text-accent"></i>Using the Command Line (CLI) <span class="badge bg-danger ms-2 font-monospace">Pro Edition</span></h3>
-                    <div class="card-custom p-4">
-                        <p class="small text-white-75 mb-2">
-                            Run automated headless batch conversions directly from Command Prompt, PowerShell, or local build scripts without opening the GUI.
-                        </p>
-                        <p class="small text-warning mb-3">
-                            <i class="bi bi-exclamation-triangle-fill me-1"></i><strong>Note:</strong> Cloud-hosted ephemeral CI/CD environments (such as GitHub Actions runners) are not supported due to machine-bound license activation. Please use on local development machines or dedicated build PCs.
-                        </p>
+                    <!-- CLI Reference (collapsed into tab, kept in DOM for SEO) -->
+                    <div class="tab-pane fade" id="pane-cli" role="tabpanel" aria-labelledby="tab-cli">
+                        <div class="cli-panel">
+                            <p class="small text-white-75 mb-3">
+                                Run headless batch conversions from Command Prompt, PowerShell, or local build scripts.
+                            </p>
+                            <div class="cli-note mb-4">
+                                <i class="bi bi-exclamation-triangle-fill me-1"></i><strong>Note:</strong> Because Pro uses machine-bound activation, ephemeral cloud CI/CD environments (such as GitHub-hosted runners) are not supported. Use it on local developer PCs or fixed build machines.
+                            </div>
 
-                        <h4 class="h6 fw-bold text-white mb-2"><i class="bi bi-code-slash text-accent me-2"></i>Syntax</h4>
-                        <pre class="bg-black text-light p-3 rounded border border-secondary font-monospace small mb-3"><code>PinSharpICO.exe &lt;image-or-folder-path(s)...&gt; [options]</code></pre>
+                            <h3 class="h6 fw-bold text-white mb-2">Syntax</h3>
+                            <pre class="mb-4"><code>PinSharpICO.exe &lt;image or folder paths...&gt; [options]</code></pre>
 
-                        <h4 class="h6 fw-bold text-white mb-2"><i class="bi bi-sliders text-accent me-2"></i>Common Options</h4>
-                        <div class="table-responsive mb-3">
-                            <table class="table table-dark table-sm table-bordered align-middle small mb-0">
-                                <thead class="table-secondary text-dark">
-                                    <tr>
-                                        <th style="width: 28%;">Option</th>
-                                        <th>Description</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td><code>-o, --output &lt;path&gt;</code></td>
-                                        <td>Output destination folder (or .ico file path for single image)</td>
-                                    </tr>
-                                    <tr>
-                                        <td><code>--subfolder</code></td>
-                                        <td>Automatically save into an <code>icons/</code> subfolder next to source images</td>
-                                    </tr>
-                                    <tr>
-                                        <td><code>-f, --format &lt;format&gt;</code></td>
-                                        <td>Output format: <code>ico</code> (default) or <code>same</code> (original extension per size)</td>
-                                    </tr>
-                                    <tr>
-                                        <td><code>-c, --shape &lt;shape&gt;</code></td>
-                                        <td>Shape mask: <code>square</code>, <code>rounded</code>, or <code>circle</code></td>
-                                    </tr>
-                                    <tr>
-                                        <td><code>-s, --sizes &lt;sizes&gt;</code></td>
-                                        <td>Comma-separated sizes (e.g., <code>16,32,48,256</code>)</td>
-                                    </tr>
-                                    <tr>
-                                        <td><code>-l, --lang &lt;code&gt;</code></td>
-                                        <td>Temporarily override display language without modifying <code>settings.json</code> (launches GUI in that language when passed alone; also applies to CLI output &amp; <code>--help</code>)</td>
-                                    </tr>
-                                    <tr>
-                                        <td><code>-h, --help</code></td>
-                                        <td>Display command-line help information</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
+                            <h3 class="h6 fw-bold text-white mb-2">Common Options</h3>
+                            <div class="table-responsive mb-4">
+                                <table class="table table-dark table-sm align-middle small cli-table mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th style="width: 30%;">Option</th>
+                                            <th>Description</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><code>-o, --output &lt;path&gt;</code></td>
+                                            <td class="text-white-75">Output folder (or target .ico path for a single file)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>--subfolder</code></td>
+                                            <td class="text-white-75">Auto-create an <code>icons/</code> subfolder next to the source image</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>-f, --format &lt;fmt&gt;</code></td>
+                                            <td class="text-white-75">Output format (<code>ico</code>: ICO [default], <code>same</code>: per-size in original format)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>-c, --shape &lt;shape&gt;</code></td>
+                                            <td class="text-white-75">Shape mask (<code>square</code>, <code>rounded</code>, <code>circle</code>)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>-s, --sizes &lt;list&gt;</code></td>
+                                            <td class="text-white-75">Comma-separated sizes (e.g., <code>16,32,48,256</code>)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>-l, --lang &lt;code&gt;</code></td>
+                                            <td class="text-white-75">Temporary UI/CLI language override without changing <code>settings.json</code></td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>-h, --help</code></td>
+                                            <td class="text-white-75">Display command-line help</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
 
-                        <h4 class="h6 fw-bold text-white mb-2"><i class="bi bi-terminal-fill text-accent me-2"></i>Examples</h4>
-                        <pre class="bg-black text-light p-3 rounded border border-secondary font-monospace small mb-0"><code># 1. Simplest conversion (saves .ico next to source image)
-PinSharpICO.exe "app_icon.png"
+                            <h3 class="h6 fw-bold text-white mb-2">Examples</h3>
+                            <pre class="mb-0"><code># 1. Convert a single PNG to ICO
+PinSharpICO.exe "my_icon.png"
 
-# 2. Convert image with modern rounded corners
+# 2. Apply a rounded mask to a photo
 PinSharpICO.exe "photo.jpg" --shape rounded
 
-# 3. Convert image with circular mask
+# 3. Create a circular avatar icon
 PinSharpICO.exe "avatar.webp" --shape circle
 
-# 4. Batch-convert an entire folder with rounded corners to an output directory
-PinSharpICO.exe "D:\Assets\Images" -o "D:\Assets\Icons" --shape rounded
+# 4. Batch convert a folder into another directory
+PinSharpICO.exe "D:\Images" -o "D:\Icons" --shape rounded
 
-# 5. Automatically save into an 'icons/' subfolder
-PinSharpICO.exe "D:\Assets\Images" --subfolder
+# 5. Save automatically to an 'icons/' subfolder
+PinSharpICO.exe "D:\Images" --subfolder
 
-# 6. Generate only specific sizes
+# 6. Export selected sizes only
 PinSharpICO.exe "icon.png" -s 16,32,48,256
 
-# 7. Export each selected size as an individual image in the original format
+# 7. Export per-size images in the original format
 PinSharpICO.exe "icon.png" -f same -s 16,32,48,256
 
-# 8. Launch GUI (or run CLI) temporarily in a specific language
-PinSharpICO.exe --lang ja</code></pre>
+# 8. Launch the GUI temporarily in English
+PinSharpICO.exe --lang en</code></pre>
+                        </div>
                     </div>
-                </section>
+                </div>
+            </div>
+        </section>
 
-                <!-- 5. Pro Edition Licensing & Activation -->
-                <section class="mb-5" id="pro-edition">
-                    <h2 class="section-title">Pro Edition Licensing &amp; Activation</h2>
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
 
-                    <div class="card-custom border-accent bg-accent-soft p-4 mb-4">
-                        <div class="row align-items-center">
-                            <div class="col-lg-7">
-                                <span class="badge bg-danger mb-2 font-monospace">LIFETIME LICENSE</span>
-                                <h3 class="h4 fw-bold text-white mb-2">PinSharp ICO Pro Edition</h3>
-                                <p class="text-white-75 small mb-2">
-                                    No monthly subscriptions. A single purchase grants you a <strong>lifetime license</strong> with all future updates included at no extra charge.
-                                </p>
-                                <div class="small text-white-50">
-                                    <span><i class="bi bi-shield-check text-accent me-1"></i>Secure 256-bit SSL Checkout (Gumroad)</span>
-                                    <span class="mx-2">|</span>
-                                    <span><i class="bi bi-laptop text-accent me-1"></i>Use on your own PCs (Reactivation supported)</span>
-                                    <span class="mx-2">|</span>
-                                    <span><i class="bi bi-wifi-off text-accent me-1"></i>Works 100% offline after activation</span>
+        <!-- 4. Editions & Pricing -->
+        <section class="v2-section" id="edition-comparison">
+            <div class="container v2-container" id="pro-plans">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Pricing</div>
+                    <h2 class="v2-section-title">Choose Your Edition</h2>
+                    <p class="v2-section-desc">Same ultra-sharp downscaling engine in both editions. Upgrade to Pro for batch processing, shape masks, and CLI automation.</p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <!-- Free Edition -->
+                    <div class="col-md-6">
+                        <div class="pricing-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Free Edition</h3>
+                                <span class="badge bg-secondary bg-opacity-50 text-white-75 fw-semibold">Freeware</span>
+                            </div>
+                            <div class="pricing-price mb-1">FREE</div>
+                            <p class="small text-white-50 mb-4">100% free for personal &amp; commercial use</p>
+
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Micro-size sharpening engine (all 11 sizes, 16–256px)</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>PNG input · ICO &amp; Same Format (per-size) output</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>1:1 live preview &amp; 16-language UI</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Single-file conversion (Square, saved next to source)</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Auto-saved settings (<code>settings.json</code>) &amp; fully portable</span></li>
+                            </ul>
+
+                            <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                                <i class="bi bi-github"></i>Download Free on GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Pro Edition -->
+                    <div class="col-md-6">
+                        <div class="pricing-card pricing-card-pro">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="h5 fw-bold text-white mb-0">Pro Edition</h3>
+                                <span class="badge-pro">Lifetime License</span>
+                            </div>
+                            <div class="pricing-price mb-1">One-Time Purchase</div>
+                            <p class="small text-white-50 mb-4">No subscriptions · Includes all future updates</p>
+
+                            <p class="small fw-bold text-white mb-2">Everything in Free, plus:</p>
+                            <ul class="pricing-list">
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>JPEG, BMP &amp; WebP</strong> input support</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Multi-file &amp; recursive folder</strong> batch conversion</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Rounded &amp; Circle</strong> anti-aliased shape masks</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span>Custom output folder (<code>icons/</code> or any path) &amp; auto-numbering</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Headless CLI</strong> for local script automation</span></li>
+                            </ul>
+
+                            <a href="https://chililikobo.gumroad.com/l/vefjk" target="_blank" rel="noopener noreferrer" class="btn-v2-primary w-100">
+                                <i class="bi bi-cart-fill"></i>Buy on Gumroad
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calm reassurance row -->
+                <div class="pricing-reassurance">
+                    <span><i class="bi bi-shield-lock"></i>SSL-encrypted Gumroad checkout</span>
+                    <span><i class="bi bi-wifi-off"></i>Works offline after activation</span>
+                    <span><i class="bi bi-laptop"></i>Reactivation supported on new PCs</span>
+                </div>
+
+                <!-- Collapsible Activation Steps -->
+                <div class="mt-4 mx-auto" style="max-width: 720px;">
+                    <div class="accordion accordion-flush v2-accordion" id="activationAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="activationHeading">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#activationCollapse" aria-expanded="false" aria-controls="activationCollapse">
+                                    <i class="bi bi-key text-white-50 me-2"></i>How to Activate Your Pro License (3 Steps)
+                                </button>
+                            </h3>
+                            <div id="activationCollapse" class="accordion-collapse collapse" aria-labelledby="activationHeading" data-bs-parent="#activationAccordion">
+                                <div class="accordion-body">
+                                    <ol class="mb-0 ps-3">
+                                        <li class="mb-2"><strong class="text-white">Open Activation:</strong> Click "Upgrade to Pro" in the top-right corner of the app.</li>
+                                        <li class="mb-2"><strong class="text-white">Enter Details:</strong> Paste the license key and email address from your Gumroad receipt.</li>
+                                        <li><strong class="text-white">Click Activate:</strong> All Pro features unlock instantly.</li>
+                                    </ol>
                                 </div>
                             </div>
-                            <div class="col-lg-5 text-center text-lg-end mt-3 mt-lg-0">
-                                <a href="https://chililikobo.gumroad.com/l/vefjk" target="_blank" rel="noopener noreferrer" class="buy-button text-nowrap px-4 py-3 shadow">
-                                    <i class="bi bi-cart-fill me-2"></i> Buy on Gumroad
-                                </a>
-                            </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
 
-                    <!-- Activation Steps -->
-                    <h3 class="h5 fw-bold text-white mb-3"><i class="bi bi-key me-2 text-accent"></i>Activation Steps</h3>
-                    <div class="license-box mb-4">
-                        <div class="license-step">
-                            <div class="step-badge">1</div>
-                            <div>
-                                <strong class="text-white">Open Activation Dialog</strong>
-                                <p class="small text-white-75 mb-0">Click the <strong>"Upgrade to Pro"</strong> button in the upper-right corner of the app window.</p>
-                            </div>
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 5. Compact Bottom Area (Specs + FAQ + Changelog) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <!-- Specifications -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Specifications</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item">
+                            <div class="spec-label">OS</div>
+                            <div class="spec-value">Windows 10 / 11</div>
                         </div>
-                        <div class="license-step">
-                            <div class="step-badge">2</div>
-                            <div>
-                                <strong class="text-white">Enter License Key &amp; Email</strong>
-                                <p class="small text-white-75 mb-0">Enter the License Key and purchase Email address received from Gumroad.</p>
-                            </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Arch</div>
+                            <div class="spec-value">64-bit (x64)</div>
                         </div>
-                        <div class="license-step mb-0">
-                            <div class="step-badge">3</div>
-                            <div>
-                                <strong class="text-white">Click "Activate"</strong>
-                                <p class="small text-white-75 mb-0">Instantly unlocks all Pro capabilities: multiple image formats, batch &amp; recursive folder conversion, modern masks, and CLI.</p>
-                            </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Input</div>
+                            <div class="spec-value">PNG (Free)<br><span class="small fw-normal text-white-50">+JPG / BMP / WebP (Pro)</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Output &amp; Sizes</div>
+                            <div class="spec-value">ICO / Same Format<br><span class="small fw-normal text-white-50">16–256px (11 sizes)</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Languages</div>
+                            <div class="spec-value">16 Languages</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Runtime</div>
+                            <div class="spec-value">None (Native AOT)<br><span class="small fw-normal text-white-50">Fully Portable</span></div>
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <!-- 6. Frequently Asked Questions (FAQ) -->
-                <section class="mb-5">
-                    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+                <!-- FAQ -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Frequently Asked Questions</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
 
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
-
-                        <!-- 1. Commercial use -->
-                        <div class="accordion-item bg-dark border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h1">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Can I use PinSharp ICO for commercial projects?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c1" aria-expanded="false" aria-controls="faq-c1">
+                                    Can I use PinSharp ICO for commercial projects?
                                 </button>
                             </h3>
                             <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes! Both Free Edition and Pro Edition can be freely used for commercial projects, corporate software, client work, and open-source applications. (Pro Edition is licensed for use on PCs owned and managed by the purchaser).
+                                <div class="accordion-body">
+                                    Yes. Both Free and Pro Editions can be used for personal, commercial, and client work. The Pro license covers PCs managed by the purchaser.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 2. License model -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h2">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Is Pro Edition a subscription or a one-time purchase?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c2" aria-expanded="false" aria-controls="faq-c2">
+                                    Is the Pro Edition a subscription or a one-time purchase?
                                 </button>
                             </h3>
                             <div id="faq-c2" class="accordion-collapse collapse" aria-labelledby="faq-h2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> It is a <strong>one-time purchase (Lifetime License)</strong>. There are no recurring subscriptions or hidden fees, and all future updates are included.
+                                <div class="accordion-body">
+                                    It is a <strong class="text-white">one-time lifetime purchase</strong> with no recurring fees. All future updates are included at no extra cost.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 3. PC Replacement -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h3">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Can I reactivate my Pro license if I switch or upgrade my PC?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c3" aria-expanded="false" aria-controls="faq-c3">
+                                    Can I transfer my Pro license when I upgrade to a new PC?
                                 </button>
                             </h3>
                             <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes. You can reactivate your license key on your new PC. If you ever encounter any issues during reactivation, simply reach out to support at <a href="mailto:chilili.kobo@gmail.com" class="text-accent">chilili.kobo@gmail.com</a> and we will assist promptly.
+                                <div class="accordion-body">
+                                    Yes. Enter your license key on your new PC to reactivate. If you ever run into activation issues during a migration, reach out to <a href="mailto:chilili.kobo@gmail.com" class="text-accent">chilili.kobo@gmail.com</a>.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 4. Offline operation -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h4">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Does Pro Edition require a constant internet connection?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c4" aria-expanded="false" aria-controls="faq-c4">
+                                    Does the Pro Edition require a constant internet connection?
                                 </button>
                             </h3>
                             <div id="faq-c4" class="accordion-collapse collapse" aria-labelledby="faq-h4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> No. Internet access is only needed once during initial key activation. After that, PinSharp ICO runs <strong>100% offline</strong> without any network access. Your images and personal files are never uploaded to any remote server.
+                                <div class="accordion-body">
+                                    Only during initial license activation. Once activated, it runs <strong class="text-white">completely offline</strong> and never transmits your images or personal data over the internet.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 5. Cloud CI/CD environments -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h-ci">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-ci" aria-expanded="false" aria-controls="faq-c-ci">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Can I use it in cloud CI/CD environments (e.g., GitHub Actions)?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-ci" aria-expanded="false" aria-controls="faq-c-ci">
+                                    Can I run the Pro CLI in cloud CI/CD environments like GitHub Actions?
                                 </button>
                             </h3>
                             <div id="faq-c-ci" class="accordion-collapse collapse" aria-labelledby="faq-h-ci" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> No. Because the license is tied to specific PC hardware, ephemeral cloud CI/CD runners (like GitHub-hosted runners) that spin up and destroy instances per job are not supported. Please use CLI automation on local developer PCs or dedicated build machines.
+                                <div class="accordion-body">
+                                    No. Because Pro uses machine-bound activation, ephemeral cloud CI/CD runners (such as GitHub-hosted runners) are not supported. Use it on local developer PCs or fixed build machines.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 5. Source image requirements -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h5">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. What image formats and aspect ratios are supported?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c5" aria-expanded="false" aria-controls="faq-c5">
+                                    Which input image formats are supported?
                                 </button>
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Free Edition supports <strong>PNG images (.png)</strong>. Pro Edition adds full support for <strong>JPEG (.jpg / .jpeg), BMP (.bmp), and WebP (.webp)</strong>. With Pro Edition, non-square images are automatically centered and cleanly clipped into your chosen shape mask.
+                                <div class="accordion-body">
+                                    Free Edition supports <strong class="text-white">PNG (.png)</strong>. Pro Edition adds <strong class="text-white">JPEG (.jpg / .jpeg), BMP (.bmp), and WebP (.webp)</strong>, automatically center-cropping non-square images.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 5.5 Output format (Same Format Per Size) -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h-format">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-format" aria-expanded="false" aria-controls="faq-c-format">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Can I export individual resized images in the original format instead of an ICO file?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c-format" aria-expanded="false" aria-controls="faq-c-format">
+                                    Can I export individual resized images in the original format instead of an ICO file?
                                 </button>
                             </h3>
                             <div id="faq-c-format" class="accordion-collapse collapse" aria-labelledby="faq-h-format" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Yes, in both Free and Pro editions. Select "Same Format (Per Size)" as the output format (or pass <code>-f same</code> / <code>--format same</code> in the Pro CLI) to export each selected size as a separate image in its original format (e.g., <code>icon_16px.png</code>, <code>icon_32px.png</code>). When multiple sizes are selected, files are automatically organized into a <code>{name}_{ext}/</code> subfolder.
+                                <div class="accordion-body">
+                                    Yes, in both Free and Pro Editions. Choose Same Format (Per Size) in the GUI (or pass <code>-f same</code> / <code>--format same</code> in the Pro CLI) to output files like <code>icon_16px.png</code>. Multiple sizes are organized into a <code>{name}_{ext}/</code> subfolder.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 6. Admin & install -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h6">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Does it require an installer or Administrator privileges?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c6" aria-expanded="false" aria-controls="faq-c6">
+                                    Is installation or administrator permission required?
                                 </button>
                             </h3>
                             <div id="faq-c6" class="accordion-collapse collapse" aria-labelledby="faq-h6" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Neither. There is no installer—simply extract the archive and run the executable. It requires no elevated administrator rights, writes zero keys to the Windows registry, and can be run on a portable USB drive. To uninstall, just delete the folder.
+                                <div class="accordion-body">
+                                    No. Extract the ZIP archive and launch <code>PinSharpICO.exe</code> directly. It writes nothing to the Windows registry, runs from USB drives, and uninstalls by simply deleting the folder.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 7. Why sharper -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h7">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c7" aria-expanded="false" aria-controls="faq-c7">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Why is the downscaled output crisper than general photo editing software?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c7" aria-expanded="false" aria-controls="faq-c7">
+                                    Why are downscaled icons sharper than standard image editors?
                                 </button>
                             </h3>
                             <div id="faq-c7" class="accordion-collapse collapse" aria-labelledby="faq-h7" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> Standard image scaling algorithms (Bilinear, Bicubic, Lanczos) average surrounding pixel values, which washes out thin 1px white lines and narrow black gaps into muddy gray. PinSharp ICO incorporates specialized edge-preservation filtering and mathematical boundary clamping to eliminate halos and keep contrast vivid down to 16×16px on both transparent and white/light backgrounds, while preserving smooth curves and gradients.
+                                <div class="accordion-body">
+                                    Generic bilinear/bicubic downscaling averages pixels together, turning thin strokes and narrow slits into muddy gray. PinSharp ICO combines 16–32px glyph/stroke sharpening, 32–64px stroke-width energy preservation, color-fringe suppression, and mathematical boundary clamping to keep both transparent and white-background icons crisp without halos.
                                 </div>
                             </div>
                         </div>
 
-                        <!-- 8. SmartScreen warning -->
-                        <div class="accordion-item bg-dark border-secondary border-top">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faq-h8">
-                                <button class="accordion-button collapsed bg-dark text-white shadow-none py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c8" aria-expanded="false" aria-controls="faq-c8">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Q. Windows SmartScreen displays a warning on launch.
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-c8" aria-expanded="false" aria-controls="faq-c8">
+                                    Windows SmartScreen shows "Windows protected your PC" on launch. Is it safe?
                                 </button>
                             </h3>
                             <div id="faq-c8" class="accordion-collapse collapse" aria-labelledby="faq-h8" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small border-top border-secondary">
-                                    <strong>A.</strong> As an independently developed executable, Windows SmartScreen may present a blue prompt on the very first launch. Simply click <strong>"More info"</strong> and then click <strong>"Run anyway"</strong>. The software is thoroughly verified clean on VirusTotal (<a href="https://www.virustotal.com/gui/file/5324e635e120a6c26a4e398da9b9f15e560f9a286df1e8b91ec39e5265573224" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View Scan Report (0/64)</a>).
+                                <div class="accordion-body">
+                                    Yes. Because this is an indie-developed binary without an EV code signing certificate, SmartScreen may display a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/5324e635e120a6c26a4e398da9b9f15e560f9a286df1e8b91ec39e5265573224" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/64)</a>).
                                 </div>
                             </div>
                         </div>
 
-                    </div>
-                </section>
-
-                <!-- 7. Bottom CTA -->
-                <div class="card-custom text-center py-4 bg-accent-soft border-accent mb-5">
-                    <h3 class="h5 fw-bold text-white mb-2">Ready to Build Ultra-Sharp Windows Icons?</h3>
-                    <p class="small text-white-75 mb-3">Core features are 100% free forever. Upgrade to Pro Edition for batch automation, shape masks, expanded formats, and CLI.</p>
-                    <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                            <i class="bi bi-download me-1"></i> Download for Free
-                        </a>
-                        <a href="https://chililikobo.gumroad.com/l/vefjk" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-2 text-nowrap">
-                            <i class="bi bi-stars me-1 text-accent"></i> Upgrade to Pro (Lifetime)
-                        </a>
                     </div>
                 </div>
 
-                <!-- 8. Update History -->
-                <section class="mb-5">
-                    <h2 class="section-title">Update History</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-danger me-2">v26.12.20.0</span> <span class="text-white-50 small">2026.12.20</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">Sharper 16–32px Typography &amp; Thin Strokes, 32–64px Stroke Uniformity &amp; Cleaner Outlines</strong>
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>Enhanced typography and thin-stroke rendering at 16px–32px (Free &amp; Pro): refined seam consolidation, straight-line continuity smoothing, and edge-end sharpening for isolated text stems, dots, tight gaps, and T-junctions without sacrificing curved shapes</li>
-                                        <li>Added 2-cell thin-stroke width energy conservation (for both opaque and transparent cutout icons) and straight-edge tightening at 32px–64px to eliminate 2px bloating, 1px thinning, and 2-cell split blur</li>
-                                        <li>Added neutral-vs-chromatic two-tone boundary protection to reduce color fringing on anti-aliased text and logo outlines, and updated internal libraries for improved stability</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item">
-                                <span class="badge bg-secondary me-2">v26.12.2.0</span> <span class="text-white-50 small">2026.12.02</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">Major Upgrade to Small-Size Engine, Clean White Backgrounds &amp; Exact Mirror Symmetry</strong>
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>Overhauled the ultra-sharp downscaling engine for tiny sizes (16×16, 20×20, 24×24, and 32×32; Free &amp; Pro): keeps fine wireframes, tight slits, and crisp straight borders open and high-contrast while keeping circular rims, rounded curves, soft drop shadows, and photographic gradients smooth and natural</li>
-                                        <li>Eliminated gray smudges and pale edge tinting on flat white and light-colored backgrounds, delivering transparent-cutout clarity while preserving subtle light-toned details and crisp JPEG borders</li>
-                                        <li>Refined subpixel sampling and multi-stage precision across downscaling, near-scale resizing, and upscaling so symmetric designs maintain exact mirror symmetry across all 11 sizes (16px to 256px)</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item">
-                                <span class="badge bg-secondary me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">16-Language Support, 2-Column Popover Switcher &amp; CLI Language Option</strong>
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>Expanded UI language support to 16 languages (Free &amp; Pro): added Simplified Chinese (<code>zh-Hans</code>), Traditional Chinese (<code>zh-Hant</code>), Korean (<code>ko</code>), Spanish (<code>es</code>), German (<code>de</code>), French (<code>fr</code>), Brazilian Portuguese (<code>pt-BR</code>), Italian (<code>it</code>), Russian (<code>ru</code>), Turkish (<code>tr</code>), Indonesian (<code>id</code>), Vietnamese (<code>vi</code>), Thai (<code>th</code>), and Polish (<code>pl</code>) alongside English and Japanese, with automatic OS language detection on first launch</li>
-                                        <li>Redesigned the header language badge into a 2-column dark popover menu with zero-flicker live UI updates without reopening the window (<code>[F2]</code> / <code>[Ctrl+L]</code> quick-cycle also supported)</li>
-                                        <li>Added command-line language option (<code>-l, --lang &lt;code&gt;</code>) to temporarily launch the GUI (when passed alone) or output CLI messages and <code>--help</code> in any supported language without modifying <code>settings.json</code></li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item">
-                                <span class="badge bg-secondary me-2">v26.11.28.0</span> <span class="text-white-50 small">2026.11.28</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">"Same Format (Per Size)" Export &amp; Downscaling Engine Improvements</strong>
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>Added "Same Format (Per Size)" output mode (Free &amp; Pro) to export each selected size as an individual image in its original format (e.g., <code>icon_16px.png</code>), auto-organized into <code>{name}_{ext}/</code> when multiple sizes are selected (GUI and Pro CLI <code>-f, --format same</code>)</li>
-                                        <li>Refined and tuned the perceptual downscaling engine for sharper edges, fine lines, and text legibility across tiny sizes (16×16, 20×20, 24×24) and all standard resolutions</li>
-                                        <li>Added automatic saving and restoration of the selected output format (ICO or Same Format) via <code>settings.json</code></li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item">
-                                <span class="badge bg-secondary me-2">v26.11.1.0</span> <span class="text-white-50 small">2026.11.01</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <strong class="text-white">PinSharp ICO Pro Edition &amp; Major Enhancements</strong>
-                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
-                                        <li>Added support for JPEG, BMP, and WebP image formats (Pro)</li>
-                                        <li>Added batch multi-file and recursive folder drag-and-drop conversion (Pro)</li>
-                                        <li>Added modern shape masks: Rounded rectangle and Circle clipping (Pro)</li>
-                                        <li>Added output destination routing (same folder / icons subfolder / custom) (Pro)</li>
-                                        <li>Added full headless Command Line Interface (CLI) automation (Pro)</li>
-                                        <li>Added bilingual English &amp; Japanese instant toggle ([F2] key)</li>
-                                        <li>Added persistent settings memory via settings.json</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item">
-                                <span class="badge bg-secondary me-2">v26.10.25.0</span> <span class="text-white-50 small">2026.10.25</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Initial launch. 256px→16px micro-scaling sharpening engine, drag-and-drop auto-saving, all 11 Windows standard icon sizes.
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-
-            </div>
-
-            <!-- Right Sidebar -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- Free Edition Card -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent"><i class="bi bi-gift me-2"></i>Free Edition</h3>
-                        <p class="small text-white-75 mb-3">100% free for both personal and commercial use with full core sharpening power.</p>
-                        <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light w-100 fw-bold mb-3">
-                            <i class="bi bi-github me-2"></i>Download on GitHub
-                        </a>
-
-                        <div class="border-top border-secondary pt-3 mt-2">
-                            <div class="small text-white-75">
-                                <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Freeware (Personal &amp; Commercial)</p>
-                                <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Portable (Zero installation, USB ready)</p>
-                                <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> Zero registry footprint &amp; standalone</p>
-                            </div>
+                <!-- Changelog (Latest 1 + Collapsible History) -->
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">Changelog</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.20.0</span>
+                            <span class="text-white-50 small">2026.12.20</span>
                         </div>
-
-                        <!-- External Badges -->
-                        <div class="border-top border-secondary pt-4 mt-3 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">Trusted & Featured On</p>
-                            <div class="badge-row">
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/art/se529945.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2160130.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="MadonoMori">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Pro Edition Card -->
-                    <div class="card-custom mb-4 border-accent bg-accent-soft" id="pro-plans">
-                        <div class="d-flex justify-content-between align-items-center mb-2">
-                            <h3 class="h5 fw-bold mb-0 text-white"><i class="bi bi-stars text-accent me-2"></i>Pro Edition</h3>
-                            <span class="badge bg-danger font-monospace">LIFETIME LICENSE</span>
-                        </div>
-                        <p class="small text-white-75 mb-3">Packed with batch processing, multiple formats, shape masks, and headless CLI.</p>
-
-                        <div class="p-3 border border-secondary rounded text-center mb-3 bg-dark">
-                            <div class="small text-white-50 mb-1">Lifetime License</div>
-                            <p class="h4 fw-bold mb-2 text-white">Lifetime Access <small class="text-white-50 plan-unit">(No subscriptions)</small></p>
-                            <a href="https://chililikobo.gumroad.com/l/vefjk" target="_blank" rel="noopener noreferrer" class="btn btn-danger w-100 fw-bold py-2 shadow-sm text-nowrap">
-                                <i class="bi bi-cart-fill me-1"></i> Buy on Gumroad
-                            </a>
-                            <p class="note-text text-white-50 mt-2 mb-0">Includes all future updates with zero recurring fees</p>
-                        </div>
-
-                        <div class="small text-white-75 mb-3">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> PNG, JPEG, BMP &amp; WebP formats</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Batch multi-file &amp; recursive folder scans</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Modern Rounded &amp; Circle shape masks</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Full Command Line Interface (CLI)</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> Purchaser's PCs (Reactivation supported)</p>
-                        </div>
-
-                        <div class="border-top border-secondary pt-2 text-center">
-                            <p class="note-text text-white-50 mb-0">
-                                <i class="bi bi-shield-lock me-1"></i>Payments safely processed via Gumroad (SSL encrypted)
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Specs Card -->
-                    <div class="card-custom mt-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Specifications</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 / 11</td></tr>
-                                <tr><th>Arch</th><td>64-bit (x64)</td></tr>
-                                <tr><th>Input Formats</th><td>PNG (Free)<br>PNG, JPEG, BMP, WebP (Pro)</td></tr>
-                                <tr><th>Output Formats</th><td>ICO (.ico)<br>Same Format (Per Size)</td></tr>
-                                <tr><th>Output Sizes</th><td>16 to 256px (All 11 sizes)</td></tr>
-                                <tr><th>Shape Masks</th><td>Square (Free)<br>Square, Rounded, Circle (Pro)</td></tr>
-                                <tr><th>CLI Execution</th><td>Supported (Pro)</td></tr>
-                                <tr><th>Languages</th><td>16 Languages (EN, JA, ZH, KO, etc.)</td></tr>
-                                <tr><th>Runtime</th><td>None required (Native AOT)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> Zero installation, zero registry modifications. Fully portable via USB drives.
+                        <p class="small text-white-75 mb-2">
+                            Enhanced 16–32px glyph/stroke fidelity, added 32–64px stroke-width energy preservation and straight-edge tightening, and suppressed color fringing across achromatic/chromatic boundaries (Free &amp; Pro).
                         </p>
+
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (5)
+                                    </button>
+                                </div>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.2.0</span> <span class="text-white-50 small">2026.12.02</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    <strong class="text-white">Major Micro-Size Sharpening Engine Overhaul</strong>
+                                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                                        <li>Re-engineered 16–32px downscaling for sharper fine strokes and slits while keeping smooth curves and gradients (Free &amp; Pro)</li>
+                                                        <li>Eliminated gray muddiness and color bleed on white/light backgrounds</li>
+                                                        <li>Improved sub-pixel accuracy and strict symmetry across all 11 sizes (16–256px)</li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.29.0</span> <span class="text-white-50 small">2026.11.29</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    <strong class="text-white">16-Language UI &amp; CLI Language Flag</strong>
+                                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                                        <li>Expanded to 16 UI languages with OS auto-detection and instant switching (<code>[F2]</code> / <code>[Ctrl+L]</code>)</li>
+                                                        <li>Added <code>-l, --lang &lt;code&gt;</code> flag without modifying <code>settings.json</code></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.28.0</span> <span class="text-white-50 small">2026.11.28</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    <strong class="text-white">Same Format (Per-Size) Output &amp; Engine Tuning</strong>
+                                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                                        <li>Added Same Format (Per Size) output in GUI and Pro CLI (<code>-f same</code>)</li>
+                                                        <li>Improved downscaling clarity and auto-saving for output format preference</li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.1.0</span> <span class="text-white-50 small">2026.11.01</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    <strong class="text-white">PinSharp ICO Pro Edition Launch</strong>
+                                                    <ul class="mb-0 mt-1 ps-3 text-white-75">
+                                                        <li>Added JPEG/BMP/WebP support, recursive folder batching, Rounded/Circle masks, output path options, and CLI (Pro)</li>
+                                                        <li>Added JP/EN toggle (<code>[F2]</code>) and automatic <code>settings.json</code> persistence</li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.10.25.0</span> <span class="text-white-50 small">2026.10.25</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Initial public release with micro-size sharpening engine, drag-and-drop auto-saving, and all 11 standard Windows sizes.
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-
-                    <!-- ※ Sidebar legal links (Terms, etc.) are injected automatically via common.js -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

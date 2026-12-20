@@ -1,130 +1,562 @@
 /* ==========================================
    index.html 専用設定 (index.css)
+   product.css の .product-v2 と統一したモダンダークUI
    ========================================== */
+
+body.home-page {
+    --home-surface: #17181c;
+    --home-surface-elevated: #1c1e23;
+    --home-border: rgba(255, 255, 255, 0.08);
+    --home-border-strong: rgba(255, 255, 255, 0.16);
+    --home-brand-red: #C03221;
+    --home-brand-red-hover: #a02719;
+    --home-text-secondary: rgba(255, 255, 255, 0.68);
+    --home-text-muted: rgba(255, 255, 255, 0.48);
+    background-color: #101114;
+}
+
+.home-container {
+    max-width: 1080px;
+}
+
+.ib {
+    display: inline-block;
+}
 
 /* ヒーローセクション */
 .hero-section {
-    padding: 120px 0;
-    background-color: var(--bg-card);
-    border-bottom: 1px solid var(--border-dark);
+    position: relative;
+    padding: 56px 0 44px;
+    background:
+        radial-gradient(ellipse 65% 45% at 50% 0%, rgba(192, 50, 33, 0.14), transparent 70%),
+        #101114;
+    border-bottom: 1px solid var(--home-border);
 }
 
 .hero-lockup {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 24px;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
 .hero-symbol {
-    width: 140px;
-    height: 140px;
+    width: 96px;
+    height: 96px;
     display: block;
-    border-radius: 0;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    border-radius: 0; /* ブランドガイドライン厳守: 直角 */
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
 }
 
 .hero-logo {
-    max-width: 420px;
+    max-width: 280px;
     width: 100%;
     height: auto;
-    filter: drop-shadow(0 0 10px rgba(220, 53, 69, 0.2));
+    filter: drop-shadow(0 0 10px rgba(192, 50, 33, 0.18));
 }
 
 .hero-brand-sub {
-    font-size: 0.95rem;
-    letter-spacing: 0.14em;
+    font-size: 0.85rem;
+    letter-spacing: 0.16em;
+    color: var(--home-text-muted);
 }
 
-/* 製品カード */
-.card {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-dark);
-    color: var(--text-main);
-    transition: transform 0.3s, border-color 0.3s;
+.hero-tagline {
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 720px;
+    margin: 0 auto;
+    text-wrap: balance;
+    word-break: auto-phrase;
 }
 
-    .card:hover {
-        transform: translateY(-5px);
-        border-color: var(--accent-red);
-    }
-
-.card-title {
-    font-weight: bold;
+.hero-meta-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px 16px;
+    font-size: 0.82rem;
+    color: var(--home-text-muted);
 }
 
-.card-text {
-    color: #bbb;
-    min-height: 3.0em;
+.hero-meta-pills span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
 }
 
-/* モーダル (indexでのみ使用する場合) */
+.hero-meta-dot {
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.home-btn-primary {
+    background-color: var(--home-brand-red);
+    color: #fff !important;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 12px 26px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    white-space: nowrap;
+}
+
+.home-btn-primary:hover {
+    background-color: var(--home-brand-red-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px rgba(192, 50, 33, 0.35);
+}
+
+.home-btn-secondary {
+    background-color: rgba(255, 255, 255, 0.04);
+    color: #fff !important;
+    border: 1px solid var(--home-border-strong);
+    border-radius: 999px;
+    padding: 12px 24px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+}
+
+.home-btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.28);
+    transform: translateY(-1px);
+}
+
+.hero-news-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--home-border);
+    color: var(--home-text-secondary) !important;
+    font-size: 0.8rem;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    max-width: 100%;
+}
+
+.hero-news-pill:hover {
+    border-color: var(--home-border-strong);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff !important;
+}
+
+.hero-news-badge {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(192, 50, 33, 0.22);
+    color: #ff8b7d;
+    border: 1px solid rgba(192, 50, 33, 0.4);
+    flex-shrink: 0;
+}
+
+/* セクション共通 */
+.home-section {
+    padding: 60px 0;
+}
+
+body.home-page section[id] {
+    scroll-margin-top: var(--navbar-height, 89px);
+}
+
+.home-section-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #e05a47;
+    margin-bottom: 8px;
+}
+
+.home-section-title {
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #fff;
+    margin-bottom: 10px;
+    text-wrap: balance;
+    word-break: auto-phrase;
+}
+
+.home-section-desc {
+    font-size: 0.92rem;
+    color: var(--home-text-secondary);
+    max-width: 640px;
+    margin: 0 auto;
+    text-wrap: balance;
+    word-break: auto-phrase;
+}
+
+.home-divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 auto;
+    max-width: 1080px;
+}
+
+.home-divider::before,
+.home-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--home-border);
+}
+
+.home-divider img {
+    width: 20px;
+    height: 20px;
+    opacity: 0.35;
+}
+
+/* カテゴリフィルタータブ */
+.home-filter-tabs {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--home-border);
+    border-radius: 999px;
+    padding: 4px;
+}
+
+.home-filter-btn {
+    color: var(--home-text-secondary);
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 7px 16px;
+    border-radius: 999px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    white-space: nowrap;
+}
+
+.home-filter-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.home-filter-btn.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.14);
+}
+
+/* 製品 Bento カード */
+.home-product-card {
+    background: linear-gradient(180deg, #1b1d22 0%, #15161a 100%);
+    border: 1px solid var(--home-border);
+    border-radius: 16px;
+    padding: 24px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-product-card:hover {
+    border-color: var(--home-border-strong);
+    transform: translateY(-3px);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+
+.home-product-icon {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.home-product-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.01em;
+    margin: 0;
+}
+
+.home-product-title a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.home-product-title a:hover {
+    color: #ff8b7d;
+}
+
+.home-badge-free {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.72);
+    border: 1px solid var(--home-border);
+    white-space: nowrap;
+}
+
+.home-badge-pro {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: rgba(192, 50, 33, 0.18);
+    color: #ff7b6b;
+    border: 1px solid rgba(192, 50, 33, 0.4);
+    white-space: nowrap;
+}
+
+.home-product-desc {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: var(--home-text-secondary);
+    margin: 0 0 20px;
+}
+
+.home-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.home-btn-detail {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff !important;
+    border: 1px solid var(--home-border-strong);
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.home-btn-detail:hover {
+    background: var(--home-brand-red);
+    border-color: var(--home-brand-red);
+}
+
+.home-btn-dl {
+    background: transparent;
+    color: var(--home-text-secondary) !important;
+    border: 1px solid var(--home-border-strong);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    white-space: nowrap;
+}
+
+.home-btn-dl:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff !important;
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+/* Why chilili kobo 3カード */
+.home-value-card {
+    background: var(--home-surface);
+    border: 1px solid var(--home-border);
+    border-radius: 14px;
+    padding: 24px;
+    height: 100%;
+}
+
+.home-value-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--home-border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+}
+
+.home-value-card h3 {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.home-value-card p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--home-text-secondary);
+    margin: 0;
+}
+
+/* Information アコーディオン */
+.home-info-accordion {
+    background: var(--home-surface);
+    border: 1px solid var(--home-border);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.home-info-accordion .accordion-item {
+    background: transparent !important;
+    border: none;
+    border-bottom: 1px solid var(--home-border) !important;
+}
+
+.home-info-accordion .accordion-item:last-child {
+    border-bottom: none !important;
+}
+
+.home-info-accordion .accordion-button {
+    background: transparent !important;
+    color: #fff !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 16px 20px;
+    box-shadow: none !important;
+}
+
+.home-info-accordion .accordion-button:hover {
+    background: rgba(255, 255, 255, 0.03) !important;
+}
+
+.home-info-accordion .accordion-button:not(.collapsed) {
+    background: rgba(255, 255, 255, 0.03) !important;
+}
+
+.home-info-accordion .accordion-body {
+    background: transparent !important;
+    color: var(--home-text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.75;
+    padding: 0 20px 18px;
+}
+
+.home-info-date {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+    color: #e05a47;
+    font-weight: 600;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+#olderInfoBtn {
+    background: rgba(255, 255, 255, 0.02) !important;
+    color: var(--home-text-secondary) !important;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+#olderInfoBtn:hover {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #fff !important;
+}
+
+#olderInfoAccordion .accordion-item {
+    border-bottom: 1px solid var(--home-border) !important;
+}
+
+#olderInfoAccordion .accordion-button {
+    padding: 13px 20px;
+    font-size: 0.84rem;
+    font-weight: 500;
+}
+
+#olderInfoAccordion .accordion-body {
+    padding: 0 20px 14px;
+    font-size: 0.82rem;
+}
+
+/* モーダル */
 .modal-content {
     background-color: var(--bg-card);
     color: #fff;
     border: 1px solid #444;
 }
 
-.modal-header, .modal-footer {
+.modal-header,
+.modal-footer {
     border-color: var(--border-dark);
 }
 
-/* アコーディオンの矢印アイコンを白くする */
-.accordion-button::after {
-    filter: brightness(0) invert(1);
-}
-
-.terms-content {
-    font-size: 0.9rem;
-    line-height: 1.8;
-    color: #ccc;
-}
-
 /* スマホ対応 */
-@media (max-width: 768px) {
+@media (max-width: 767.98px) {
+    .hero-section {
+        padding: 40px 0 36px;
+    }
+
     .hero-lockup {
         flex-direction: column;
-        gap: 16px;
+        gap: 12px;
     }
 
     .hero-symbol {
-        width: 96px;
-        height: 96px;
+        width: 72px;
+        height: 72px;
     }
 
     .hero-logo {
-        max-width: 260px;
+        max-width: 210px;
     }
-}
 
-/* プロダクトアイコンのスタイル */
-.product-icon {
-    width: 64px; /* サイズはお好みで調整してください */
-    height: 64px;
-    object-fit: contain; /* 画像の比率を維持して表示 */
-    /* align-self: start; は親要素のFlexboxで制御するため削除 */
-}
+    .hero-meta-dot {
+        display: none;
+    }
 
+    .home-section {
+        padding: 44px 0;
+    }
 
-/* Information アコーディオン */
-#infoAccordion .accordion-button:hover {
-    background-color: #242424 !important;
-}
-
-#olderInfoBtn {
-    background-color: #1e1e1e !important;
-    color: #fff !important;
-    font-weight: 600;
-    transition: 0.2s ease;
-}
-
-#olderInfoBtn:hover {
-    background-color: rgba(220, 53, 69, 0.15) !important;
-    color: #fff !important;
-}
-
-#olderInfoBtn:not(.collapsed) {
-    background-color: #242424 !important;
-    color: #fff !important;
+    .home-product-card {
+        padding: 20px;
+    }
 }
