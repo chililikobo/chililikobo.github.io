@@ -7,97 +7,13 @@
     padding-bottom: 0;
 }
 
-/* 戻るリンクのナビゲーション */
-.nav-back {
-    padding: 30px 0;
-}
-
-    .nav-back a {
-        color: var(--text-muted);
-        text-decoration: none;
-        transition: 0.3s;
-    }
-
-        .nav-back a:hover {
-            color: var(--accent-red);
-        }
-
-/* ヒーローセクション */
-.hero-product {
-    background-color: var(--bg-card);
-    padding: 80px 0;
-    border-top: 1px solid var(--border-dark);
-    border-bottom: 1px solid var(--border-dark);
-    margin-bottom: 50px;
-}
-
-.hero-product-icon {
-    width: 96px; /* お好みで 96px 〜 128px 程度 */
-    height: 96px;
-    object-fit: contain;
-    /* margin-bottom: 1.5rem; は横並びにするため削除 */
-}
-
-/* セクション見出し (赤い左線) */
-.section-title {
-    border-left: 4px solid var(--accent-red);
-    padding-left: 15px;
-    margin-bottom: 30px;
-    font-weight: bold;
-    font-size: 1.5rem;
-}
-
-/* カスタムカード */
+/* カスタムカード（Ohnuki-san Hub の構成図などで使用） */
 .card-custom {
     background-color: var(--bg-card);
     border: 1px solid var(--border-dark);
     padding: 25px;
     margin-bottom: 30px;
     border-radius: 8px;
-}
-
-/* スペックテーブル (幅 35%) */
-.spec-table th {
-    width: 35%;
-    color: #888;
-    font-weight: normal;
-    border-bottom-color: var(--border-dark);
-}
-
-.spec-table td {
-    border-bottom-color: var(--border-dark);
-    color: #eee;
-}
-
-/* 購入・体験ボタン */
-.buy-button {
-    background-color: var(--accent-red);
-    color: white !important;
-    font-weight: bold;
-    padding: 15px 40px;
-    border-radius: 50px;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    transition: 0.3s;
-    border: none;
-    text-align: center;
-}
-
-    .buy-button:hover {
-        background-color: var(--accent-red-hover);
-        transform: translateY(-2px);
-        box-shadow: 0 5px 15px rgba(220, 53, 69, 0.3);
-    }
-
-/* CTAカード内のアウトラインボタン（.buy-buttonと並ぶボタンの垂直・水平中央揃え） */
-.card-custom .btn-outline-danger,
-.card-custom .btn-outline-light,
-.card-custom .btn-outline-secondary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
 }
 
 /* 更新履歴 */
@@ -138,217 +54,13 @@
     transform: scale(1.05);
 }
 
-/* 縦長・可変アスペクト比HUDウィジェット用スクリーンショット（切り抜き防止） */
-.screenshot-container.screenshot-hud {
-    aspect-ratio: auto;
-    height: 360px;
-    padding: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: radial-gradient(circle at center, #1d2229 0%, #0d1014 100%);
-}
-
-.screenshot-container.screenshot-hud .screenshot-img {
-    width: auto;
-    height: auto;
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-    border-radius: 6px;
-}
-
-.screenshot-container.screenshot-hud:hover .screenshot-img {
-    opacity: 0.92;
-    transform: scale(1.03);
-}
-
-@media (max-width: 576px) {
-    .screenshot-container.screenshot-hud {
-        height: 300px;
-    }
-}
-
-/* ライセンスボックス */
-.license-box {
-    background-color: #252525;
-    border: 1px solid #444;
-    padding: 20px;
-    border-radius: 8px;
-    color: #ffffff;
-}
-
-.license-step {
-    display: flex;
-    align-items: flex-start;
-    margin-bottom: 1rem;
-}
-
-.step-badge {
-    background-color: var(--accent-red);
-    color: #fff;
-    border-radius: 50%;
-    width: 24px;
-    height: 24px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.8rem;
-    font-weight: bold;
-    margin-right: 12px;
-    flex-shrink: 0;
-    margin-top: 3px;
-}
-
-/* 【利用制限】アラート */
-.limit-alert {
-    background-color: rgba(255, 193, 7, 0.1);
-    border: 1px solid #ffc107;
-    color: #ffc107;
-    padding: 15px;
-    border-radius: 8px;
-    margin-bottom: 20px;
-}
-
-.badge-row {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px; /* バッジ間の距離 */
-    flex-wrap: wrap;
-}
-
-/* すべてのバッジの「箱」に共通のルール */
-.badge-item {
-    height: 55px; /* ★ 全体の高さを55pxに統一 */
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    /* 上下のpaddingを削除し、flexのalign-items: center;で中央寄せします */
-}
-
-/* Softpedia専用：背景白と角丸 */
-.badge-bg-white {
-    background-color: white;
-    border-radius: 4px;
-    padding: 0 5px; /* ★ 左右のみに白い余白を作る（ロゴが端にくっつかないように） */
-}
-
-/* 基本の画像サイズ（Product Hunt, AlternativeToなど） */
-.badge-item img {
-    height: 55px; /* 親要素の55pxにぴったり合わせる */
-    width: auto;
-    display: block; /* <a>タグ内での不要な隙間を防ぐ */
-}
-
-/* Softpediaの画像だけ少し小さくする（箱の中で上下2.5pxずつの余白ができます） */
-.badge-bg-white img {
-    height: 50px; /* ★ 50pxに縮小 */
-}
-
-.table-dark .text-success {
-    color: #22c55e !important; /* 明るく視認性の高いグリーン */
-}
-
-.table-dark .text-danger {
-    color: #ef4444 !important; /* 少し明るめで柔らかなレッド */
-}
-
-
-/* Badge title */
-.badge-title {
-    font-size: 0.75rem;
-}
-
-/* Compare table */
-.compare-table th:nth-child(1) {
-    width: 30%;
-}
-.compare-table th:nth-child(2),
-.compare-table th:nth-child(3) {
-    width: 35%;
-}
-
-/* Trial banner */
-.alert-trial {
-    background-color: transparent;
-    border: 2px solid #ff4d5e;
-    color: #ff4d5e;
-    font-size: 0.9rem;
-}
-
-/* Device limit alert */
-.limit-alert-danger {
-    background-color: rgba(255, 77, 94, 0.1);
-    border: 1px solid #ff4d5e;
-    padding: 12px;
-    border-radius: 4px;
-}
-
-.limit-alert-border {
-    border-left: 4px solid #ff4d5e;
-    padding-left: 15px;
-}
-
-/* Plan price unit */
-.plan-unit {
-    font-size: 0.8rem;
-}
-
-/* Plan badge */
-.plan-badge {
-    font-size: 0.7rem;
-}
-
-/* Device limit note */
-.limit-note {
-    font-size: 0.8rem;
-    line-height: 1.4;
-}
-
-/* Footnote */
-.note-text {
-    font-size: 0.7rem;
-    line-height: 1.3;
-}
-
-/* Highlight accent card */
-.card-highlight-accent {
-    background: rgba(220, 53, 69, 0.08);
-    border: 1px solid rgba(220, 53, 69, 0.3);
-}
-
-/* Primary soft background */
-.bg-primary-soft {
-    background-color: rgba(13, 110, 253, 0.05) !important;
-}
-
-/* Limit alert strong heading */
-.limit-alert strong {
-    font-size: 1rem;
-}
-
 /* ==========================================
-   追加改善スタイル (Sticky, ギャラリー, FAQ, コントラスト)
+   追加改善スタイル (ギャラリー, アコーディオン, コントラスト)
    ========================================== */
 
 /* テキストコントラスト向上 (75% 不透明度) */
 .text-white-75 {
     color: rgba(255, 255, 255, 0.75) !important;
-}
-
-/* PC時の追従サイドバー */
-@media (min-width: 992px) {
-    .sticky-sidebar {
-        position: sticky;
-        top: 105px;
-        max-height: calc(100vh - 120px);
-        overflow-y: auto;
-        scrollbar-width: thin;
-        scrollbar-color: var(--border-dark) transparent;
-        padding-right: 2px;
-        padding-bottom: 20px;
-    }
 }
 
 /* Pro版プランのハイライト演出 */
@@ -430,41 +142,9 @@
     }
 }
 
-/* ダークモード用アコーディオン (FAQ) */
-.product-page .accordion-item {
-    background-color: var(--bg-card) !important;
-    border-color: var(--border-dark) !important;
-}
-
-.product-page .accordion-button {
-    background-color: var(--bg-card) !important;
-    color: var(--text-main) !important;
-    font-weight: 600;
-}
-
-.product-page .accordion-button:not(.collapsed) {
-    background-color: rgba(220, 53, 69, 0.1) !important;
-    color: #fff !important;
-    box-shadow: none;
-}
-
+/* ダークモード用アコーディオンの矢印アイコン反転 */
 .product-page .accordion-button::after {
     filter: brightness(0) invert(1);
-}
-
-.product-page .accordion-body {
-    background-color: var(--bg-card);
-    color: rgba(255, 255, 255, 0.75);
-    line-height: 1.7;
-}
-
-/* アンカーリンクジャンプ時に固定ヘッダーで隠れないよう余白を確保 */
-.product-page #demo,
-.product-page #pro-plans,
-.product-page section[id],
-.product-page div[id],
-.product-page .accordion-header[id] {
-    scroll-margin-top: 125px;
 }
 
 /* 更新履歴用アコーディオン */
