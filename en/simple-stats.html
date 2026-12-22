@@ -7,24 +7,23 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-4B8PSQRQ7X');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Stats | chilili kobo - Real-time System Monitor</title>
-    <meta name="description" content="Ultra-lightweight Win32/GDI+ & .NET 10 NativeAOT desktop HUD (~3.0 MB, zero registry) tracking CPU, GPU (usage/VRAM/temp), Wallpaper Layer, Ghost Overlay, 60s sparklines, and active NIC.">
+    <title>Simple Stats - Ultra-Light 3MB Windows Desktop CPU/GPU/Net HUD | chilili kobo</title>
+    <meta name="description" content="Ultra-lightweight Win32/GDI+ & .NET 10 NativeAOT desktop HUD (~3.0 MB, zero registry) tracking CPU, GPU (usage/VRAM/temp), Wallpaper Layer, Ghost Overlay, 60s sparklines, and active NIC. 100% free for personal & commercial use.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="chilili kobo">
-    <meta property="og:title" content="Simple Stats | chilili kobo - Real-time System Monitor">
+    <meta property="og:title" content="Simple Stats - Ultra-Light 3MB Windows Desktop CPU/GPU/Net HUD | chilili kobo">
     <meta property="og:description" content="Ultra-lightweight native desktop telemetry HUD. Monitor CPU, GPU (usage/VRAM/temp), RAM, Disk, and active NIC with Wallpaper Layer / Ghost Overlay modes and 60s sparklines.">
     <meta property="og:url" content="https://chililikobo.github.io/en/simple-stats.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-simple-stats-en.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Simple Stats | chilili kobo - Real-time System Monitor">
+    <meta name="twitter:title" content="Simple Stats - Ultra-Light 3MB Windows Desktop CPU/GPU/Net HUD | chilili kobo">
     <meta name="twitter:description" content="Ultra-lightweight native desktop telemetry HUD. Monitor CPU, GPU (usage/VRAM/temp), RAM, Disk, and active NIC with Wallpaper Layer / Ghost Overlay modes and 60s sparklines.">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-simple-stats-en.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -41,448 +40,575 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Simple Stats",
+          "operatingSystem": "Windows 10, Windows 11 (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.11.28.0",
+          "inLanguage": "en",
+          "description": "Ultra-lightweight Win32/GDI+ & .NET 10 NativeAOT desktop telemetry HUD (~3.0 MB, zero registry) tracking CPU, GPU (usage/VRAM/temp), RAM, Disk I/O, and active NIC.",
+          "featureList": [
+            "Real-time CPU, GPU (usage/VRAM/SHM/temp), RAM, physical Disk I/O, per-drive bars, and network monitoring with 60s sparklines",
+            "Vendor-neutral DXGI / D3DKMT GPU telemetry (NVIDIA, AMD & Intel) with hybrid laptop dGPU D3cold sleep protection",
+            "Dual display modes: Wallpaper Layer (survives Win+D) and Ghost Overlay (click-through with proximity fade)",
+            "Per-monitor Fullscreen Auto-Pause that hides HUD and suspends timers during games or presentations",
+            "4 themes (Obsidian Glass, Pure Wallpaper, Cyber Cyan, Frost Light), 3 layouts, and 3 font sizes",
+            "Active NIC auto-tracking (link speed, IPv4/CIDR, GW, DNS), 1-click row copy, and full snapshot copy",
+            "~3.0 MB single-file .NET 10 NativeAOT executable, zero registry footprint, auto EN/JA UI switching"
+          ],
+          "url": "https://chililikobo.github.io/en/simple-stats.html",
+          "downloadUrl": "https://github.com/chililikobo/SimpleStats/releases/latest",
+          "image": "https://chililikobo.github.io/img/simplestats-main-en.png",
+          "author": {
+            "@type": "Organization",
+            "name": "chilili kobo",
+            "url": "https://chililikobo.github.io/en/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "100% freeware for personal and commercial use."
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will it get in the way of work windows or fullscreen games?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. In default Wallpaper Layer Mode (WALL), the HUD stays behind windows, survives Win+D, and stays hidden from the Taskbar and Alt+Tab. In Ghost Overlay Mode, it is click-through and fades out when your cursor nears (hold Ctrl + Alt to unlock). Fullscreen Auto-Pause hides the HUD during fullscreen apps on the same monitor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will this impact system performance, memory, or battery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Built with pure Win32 / GDI+ and .NET 10 NativeAOT, it ships as a ~3.0 MB single file with minimal memory footprint and near-zero CPU. Adjustable refresh intervals (1s/2s/5s/60s), Fullscreen Auto-Pause, and hybrid laptop dGPU D3cold sleep protection keep battery impact negligible."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do Auto-Start and uninstallation work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Enabling Auto-Start creates SimpleStats.lnk in your Windows Startup folder. Because zero registry keys are written, simply turn off Auto-Start and delete SimpleStats.exe and window_settings.json to uninstall."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is it free for commercial use? Does it send any data externally?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, it is 100% freeware for personal and commercial use (secondary distribution is prohibited in principle). It makes zero external network requests and never transmits any system or network data."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is it safe if Windows SmartScreen warns on first launch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, completely safe. Click More info -> Run anyway. It makes zero external requests and scored 0/66 detections on VirusTotal."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/simplestats-icon256.png" alt="Simple Stats" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Simple <span class="text-accent">Stats</span></h1>
+    <!-- Slim Sticky CTA Bar -->
+    <div class="sticky-cta-bar" aria-label="Quick actions">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/simplestats-icon256.png" alt="Simple Stats" class="sticky-cta-icon">
+                <span class="sticky-cta-title">Simple Stats</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">An ultra-lightweight desktop telemetry HUD that blends into your workspace, visualizing PC resources and network diagnostics.</p>
-
-            <!-- Feature Pills -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 (x64)</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-layers text-accent me-1"></i>Wallpaper Layer &amp; Ghost Overlay HUD</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>Single-File (~3.0 MB) · Zero Registry</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>Featured on Softpedia &amp; AlternativeTo</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-github me-1"></i> Download Free on GitHub
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>Free Download
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">*No installation or .NET runtime required (.NET 10 NativeAOT). 100% free for personal &amp; commercial use.</p>
-                <a href="#how-to-use" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-question-circle me-1"></i>How to Use &amp; Features ↓
+                <a href="#how-to-use" class="btn-v2-secondary">
+                    <i class="bi bi-question-circle"></i>How to Use
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Hero + 6-Tab HUD Showcase + Trust Bar -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/simplestats-icon256.png" alt="Simple Stats" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Simple <span class="text-accent">Stats</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3">An ultra-light ~3MB desktop telemetry HUD that blends cleanly into your workspace.</p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 (x64)</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-usb-drive"></i>~3.0MB Single EXE · Zero Registry</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-layers"></i>Wallpaper Layer / Ghost HUD</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>100% Free</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download Free on GitHub
+                    </a>
+                    <a href="#how-to-use" class="btn-v2-secondary">
+                        How to Use <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">Zero install or .NET runtime (.NET 10 NativeAOT) · Zero telemetry</p>
+            </div>
+
+            <!-- Interactive 6-Tab HUD Showcase -->
+            <div class="showcase-wrap">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-obsidian" data-bs-toggle="pill" data-bs-target="#pane-obsidian" type="button" role="tab" aria-controls="pane-obsidian" aria-selected="true">Obsidian Glass</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-wallpaper" data-bs-toggle="pill" data-bs-target="#pane-wallpaper" type="button" role="tab" aria-controls="pane-wallpaper" aria-selected="false">Pure Wallpaper</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-cyber" data-bs-toggle="pill" data-bs-target="#pane-cyber" type="button" role="tab" aria-controls="pane-cyber" aria-selected="false">Cyber Cyan</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-frost" data-bs-toggle="pill" data-bs-target="#pane-frost" type="button" role="tab" aria-controls="pane-frost" aria-selected="false">Frost Light</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-zen" data-bs-toggle="pill" data-bs-target="#pane-zen" type="button" role="tab" aria-controls="pane-zen" aria-selected="false">Minimal Zen</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-mini" data-bs-toggle="pill" data-bs-target="#pane-mini" type="button" role="tab" aria-controls="pane-mini" aria-selected="false">Compact Mini</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-obsidian" role="tabpanel" aria-labelledby="tab-obsidian">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/simplestats-main-en.png" alt="Simple Stats Obsidian Glass Theme (Standard Layout)" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-display me-2 text-secondary"></i>Obsidian Glass (Standard Layout)</h4>
+                            <p>Default dark glass theme with 5 arc gauges, 60s sparklines, drive bars, NIC link speed, and boot/uptime.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-wallpaper" role="tabpanel" aria-labelledby="tab-wallpaper">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/simplestats-wallpaper-en.png" alt="Simple Stats Pure Wallpaper Theme (Standard Layout)" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-layers me-2 text-secondary"></i>Pure Wallpaper (Standard Layout)</h4>
+                            <p>Fully transparent frameless style with dark halo outlines for crisp readability on any wallpaper.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-cyber" role="tabpanel" aria-labelledby="tab-cyber">
+                        <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/simplestats-cyber-en.png" alt="Simple Stats Cyber Cyan Theme (Standard Layout)" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-cpu me-2 text-secondary"></i>Cyber Cyan (Standard Layout)</h4>
+                            <p>High-contrast cyan accent theme that shifts gauges and sparklines into alert red under heavy load.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-frost" role="tabpanel" aria-labelledby="tab-frost">
+                        <div class="screenshot-container" onclick="openGallery(3)">
+                            <img src="/img/simplestats-frost-en.png" alt="Simple Stats Frost Light Theme (Standard Layout)" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-brightness-high me-2 text-secondary"></i>Frost Light (Standard Layout)</h4>
+                            <p>Clean frosted light theme designed for bright wallpapers and light-mode desktops.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-zen" role="tabpanel" aria-labelledby="tab-zen">
+                        <div class="screenshot-container" onclick="openGallery(4)">
+                            <img src="/img/simplestats-zen-en.png" alt="Simple Stats Minimal Zen Layout" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-list-ul me-2 text-secondary"></i>Minimal Zen Layout</h4>
+                            <p>Replaces sparklines with slim progress bars for full telemetry in a shorter vertical footprint.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-mini" role="tabpanel" aria-labelledby="tab-mini">
+                        <div class="screenshot-container" onclick="openGallery(5)">
+                            <img src="/img/simplestats-mini-en.png" alt="Simple Stats Compact Mini Layout" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-aspect-ratio me-2 text-secondary"></i>Compact Mini Layout</h4>
+                            <p>Horizontal bar with 5 mini gauges and auto-wrapping drive space for minimal screen usage.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured &amp; Verified</span>
+                <a href="https://www.softpedia.com/get/System/System-Info/Simple-Stats.shtml" target="_blank" rel="noopener noreferrer" class="trust-badge-link trust-badge-light">
+                    <img src="https://www.softpedia.com/_img/softpedia_100_free.webp" alt="100% FREE Softpedia">
+                </a>
+                <a href="https://alternativeto.net/software/simple-stats/about/" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/util/se528838.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2108789.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="MadonoMori">
+                </a>
+                <a href="https://www.virustotal.com/gui/file/36b09098b165776fcbca65c4bd20dfade4b15b6ec98bbfd3a9e607a3edf6a63e?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. Core Features Bento Grid -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title">Essential telemetry, zero clutter</h2>
+                    <p class="v2-section-desc">Pure Win32 / GDI+ rendering and .NET 10 NativeAOT keep memory minimal and CPU near zero.</p>
+                </div>
 
-                <!-- 1. Product Description -->
-                <section class="mb-5">
-                    <h2 class="section-title">Product Overview</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">"Essential PC and network telemetry at a glance—without getting in your way."</p>
-                    <p class="text-white-75 mb-4">Simple Stats is an ultra-lightweight desktop telemetry HUD that keeps essential PC resource and network metrics cleanly visible without cluttering your workflow. Powered by pure Win32 / GDI+ rendering and .NET 10 NativeAOT, it ships as a ~3.0 MB single executable with a minimal memory footprint and near-zero CPU overhead.</p>
-
-                    <!-- 6-Feature Grid -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-speedometer text-accent me-2"></i>Real-Time Monitoring &amp; 60s Sparklines</h3>
-                            <p class="small text-white-75 mb-0">Tracks Task Manager-aligned CPU, GPU usage/VRAM/temp (DXGI / D3DKMT across NVIDIA, AMD &amp; Intel), RAM, physical Disk I/O (R/W), per-drive capacity bars, and Network throughput (▼/▲), smoothly shifting green → amber → red under load.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-layers text-accent me-2"></i>Dual Non-Intrusive Display Modes</h3>
-                            <p class="small text-white-75 mb-0">Switch between <strong>Wallpaper Layer Mode</strong> (default: behind windows, survives <code>Win+D</code>) and <strong>Ghost Overlay Mode</strong> (click-through with mouse-proximity fade and <code>Ctrl + Alt</code> temporary unlock).</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-pause-circle text-accent me-2"></i>Fullscreen Auto-Pause</h3>
-                            <p class="small text-white-75 mb-0">Automatically hides the HUD and suspends rendering/timers while a fullscreen game or presentation runs on the same monitor, restoring it on exit (stays visible on secondary monitors).</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-palette text-accent me-2"></i>4 Themes, 3 Layouts &amp; 3 Font Sizes</h3>
-                            <p class="small text-white-75 mb-0">Choose Obsidian Glass, Pure Wallpaper, Cyber Cyan, or Frost Light across Standard, Minimal Zen, and Compact Mini layouts with Small / Medium / Large fonts.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-hdd-network text-accent me-2"></i>Active NIC Tracking &amp; 1-Click Copy</h3>
-                            <p class="small text-white-75 mb-0">Auto-follows your active adapter with link speed, IPv4/CIDR, Gateway, and DNS. Left-click any host, CPU, GPU, drive, or network row to copy, or double-click the tray icon for a full snapshot.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-lightning-charge text-accent me-2"></i>NativeAOT &amp; Zero-Registry Design</h3>
-                            <p class="small text-white-75 mb-0">Single portable executable requiring no .NET runtime. Startup shortcut toggling (<code>SimpleStats.lnk</code>) writes zero registry keys and supports automatic EN/JA UI switching.</p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-speedometer"></i></div>
+                            <h3>Real-Time Metrics &amp; 60s Sparklines</h3>
+                            <p>Tracks CPU, GPU (usage/VRAM/temp), RAM, Disk I/O, and network load with color-shifting 60s sparklines.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 2. Monitored Metrics -->
-                <section class="mb-5">
-                    <h2 class="section-title">Monitored Metrics &amp; Capabilities</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-cpu text-accent me-2"></i>CPU Utility, Model &amp; Threads</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-gpu-card text-accent me-2"></i>GPU Load, VRAM/SHM, Temp &amp; Model</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-memory text-accent me-2"></i>RAM % &amp; Used / Total GB</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-device-ssd text-accent me-2"></i>Physical Disk I/O &amp; R/W Speed</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-hdd text-accent me-2"></i>Per-Drive % &amp; Used / Free Bars</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-arrow-down-up text-accent me-2"></i>Network Load &amp; Down/Up (▼/▲)</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-graph-up text-accent me-2"></i>60s Sparklines &amp; Load Colors</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-ethernet text-accent me-2"></i>NIC (Link Speed), IP/CIDR, GW, DNS</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-pc-display text-accent me-2"></i>Host, OS Build, User &amp; Boot/Uptime</div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-layers"></i></div>
+                            <h3>Dual Non-Intrusive Modes</h3>
+                            <p>Switch between Wallpaper Layer (survives Win+D) and click-through Ghost Overlay with proximity fade.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 3. Primary Use Cases -->
-                <section class="mb-5">
-                    <h2 class="section-title">Primary Use Cases</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-code-slash text-accent me-2"></i>Live CPU, GPU/VRAM, RAM, Disk R/W, and drive-space tracking in Wallpaper Layer Mode during builds, rendering, or AI workloads</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-controller text-accent me-2"></i>Seamless work and fullscreen gaming with Ghost Overlay auto-fade and Fullscreen Auto-Pause</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-laptop text-accent me-2"></i>Checking active IP/CIDR, link speed, Gateway, and DNS across VPNs/multi-NIC setups with 1-click copy</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-window-dock text-accent me-2"></i>Ultra-light, minimal-memory telemetry HUD pinned cleanly to a secondary monitor</div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-pause-circle"></i></div>
+                            <h3>Fullscreen Auto-Pause</h3>
+                            <p>Hides the HUD and suspends timers during fullscreen games or presentations on the same monitor.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 4. Screenshots -->
-                <section class="mb-5">
-                    <h2 class="section-title">Screenshots</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>Click any image to enlarge (use Left / Right arrow keys to navigate).</p>
-
-                    <div class="row g-4">
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container screenshot-hud shadow" onclick="openGallery(0)">
-                                <img src="/img/simplestats-main-en.png" alt="Simple Stats Obsidian Glass Theme (Standard Layout)" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-display me-1"></i>Obsidian Glass (Standard Layout)</h4>
-                                <p class="text-white-50 small mb-0">Default dark glass theme showing host, OS build, user, <code>WALL</code> mode badge, 5 arc gauges (CPU/GPU/RAM/Disk/Net) with 60s sparklines, drive bars, NIC link speed, and boot/uptime.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container screenshot-hud shadow" onclick="openGallery(1)">
-                                <img src="/img/simplestats-wallpaper-en.png" alt="Simple Stats Pure Wallpaper Theme (Standard Layout)" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-layers me-1"></i>Pure Wallpaper (Standard Layout)</h4>
-                                <p class="text-white-50 small mb-0">Fully transparent frameless style (including card interiors and mode badge) with dark halo outlines for crisp readability on any wallpaper.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container screenshot-hud shadow" onclick="openGallery(2)">
-                                <img src="/img/simplestats-cyber-en.png" alt="Simple Stats Cyber Cyan Theme (Standard Layout)" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-cpu me-1"></i>Cyber Cyan (Standard Layout)</h4>
-                                <p class="text-white-50 small mb-0">High-contrast cyan accent theme where high CPU or disk load smoothly shifts gauges and sparklines into alert red.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container screenshot-hud shadow" onclick="openGallery(3)">
-                                <img src="/img/simplestats-frost-en.png" alt="Simple Stats Frost Light Theme (Standard Layout)" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-brightness-high me-1"></i>Frost Light (Standard Layout)</h4>
-                                <p class="text-white-50 small mb-0">Clean frosted light theme designed for bright wallpapers and light-mode desktops with crisp contrast.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container screenshot-hud shadow" onclick="openGallery(4)">
-                                <img src="/img/simplestats-zen-en.png" alt="Simple Stats Minimal Zen Layout" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-list-ul me-1"></i>Minimal Zen Layout</h4>
-                                <p class="text-white-50 small mb-0">Replaces sparklines with slim progress bars to pack full telemetry, NIC details, and boot/uptime into a shorter footprint.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container screenshot-hud shadow" onclick="openGallery(5)">
-                                <img src="/img/simplestats-mini-en.png" alt="Simple Stats Compact Mini Layout" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-aspect-ratio me-1"></i>Compact Mini Layout</h4>
-                                <p class="text-white-50 small mb-0">Horizontal mini strip condensing hostname, IP, 5 arc gauges (5-gauge horizontal bar), and drive space (auto-wrapping at 2 drives per row for 3+ drives) into minimal screen space.</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-palette"></i></div>
+                            <h3>4 Themes, 3 Layouts &amp; 3 Fonts</h3>
+                            <p>Pick from frameless wallpaper styles to a compact horizontal bar with Small, Medium, or Large fonts.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 5. How to Use -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">How to Use</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold">Launch &amp; Place</h4>
-                                <p class="small mb-0 text-white-50">Run <code>SimpleStats.exe</code> from any folder and drag it anywhere (16px magnetic snapping) or pick a corner preset via right-click.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold">Right-Click to Customize</h4>
-                                <p class="small mb-0 text-white-50">Right-click the HUD or tray icon to configure Display Mode, Theme, Layout, Font Size, Opacity, Refresh Interval (<code>1s</code>/<code>2s</code>/<code>5s</code>/<code>60s</code>), and Auto-Start.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold">1-Click Copy &amp; Tray Controls</h4>
-                                <p class="small mb-0 text-white-50">Left-click any host, CPU, GPU, drive, or network row to copy its value. Single-click the tray icon to show/hide, or double-click to copy the full system snapshot.</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-hdd-network"></i></div>
+                            <h3>Active NIC &amp; 1-Click Copy</h3>
+                            <p>Follows your active adapter with link speed, IPv4/CIDR, GW, and DNS. Left-click any row to copy.</p>
                         </div>
                     </div>
-                    <p class="small text-white-50 text-center mt-3 mb-0">
-                        <i class="bi bi-magic me-1 text-accent"></i> Settings are saved to <code>window_settings.json</code> and Auto-Start uses <code>SimpleStats.lnk</code> with zero Windows Registry writes (force UI language via <code>--lang=en</code> / <code>--lang=ja</code>).
-                    </p>
-                </section>
 
-                <!-- 6. FAQ -->
-                <section class="mb-5">
-                    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-lightning-charge"></i></div>
+                            <h3>~3MB Single EXE &amp; Zero Registry</h3>
+                            <p>No .NET runtime required. Auto-Start (.lnk) writes zero registry keys with automatic EN/JA switching.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. How to Use (3 Steps) -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">How to Use (3 Steps)</h2>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Launch &amp; Place</h3>
+                            <p class="small text-white-50 mb-0">Run <code>SimpleStats.exe</code> from any folder and drag it into place (16px magnetic snapping) or pick a corner preset.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Right-Click to Customize</h3>
+                            <p class="small text-white-50 mb-0">Configure Display Mode, Theme, Layout, Font Size, Opacity, Refresh Interval (<code>1s</code>/<code>2s</code>/<code>5s</code>/<code>60s</code>), and Auto-Start.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">1-Click Copy &amp; Tray Controls</h3>
+                            <p class="small text-white-50 mb-0">Click any row to copy values. Hold <code>Ctrl + Alt</code> in Ghost mode to move, or double-click the tray icon for a full snapshot.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. Free Download CTA Card (Pattern C) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="free-cta-card">
+                    <div>
+                        <span class="free-cta-badge mb-2">FREE</span>
+                        <h2 class="h4 fw-bold text-white mb-1">100% Free for Personal &amp; Commercial Use</h2>
+                        <p class="small text-white-50 mb-0">~3.0MB single executable, zero installation, zero registry. Download the latest release from GitHub.</p>
+                    </div>
+                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download Free on GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 5. Compact Bottom Area (Specs + FAQ + Changelog) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <!-- System Requirements -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Requirements</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item">
+                            <div class="spec-label">OS</div>
+                            <div class="spec-value">Windows 10 / 11</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Arch</div>
+                            <div class="spec-value">64-bit (x64)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Runtime</div>
+                            <div class="spec-value">None<br><span class="small fw-normal text-white-50">.NET 10 NativeAOT</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Format</div>
+                            <div class="spec-value">Single EXE (~3.0MB)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Settings / Startup</div>
+                            <div class="spec-value">JSON / .lnk<br><span class="small fw-normal text-white-50">Zero Registry</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Languages</div>
+                            <div class="spec-value">English / Japanese<br><span class="small fw-normal text-white-50">Auto / <code>--lang</code></span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Frequently Asked Questions (FAQ)</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading1">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Will it get in the way of work windows or fullscreen games?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                    Will it get in the way of work windows or fullscreen games?
                                 </button>
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    No. In default <strong>Wallpaper Layer Mode</strong> (shown as <code>WALL</code> in the header), the HUD stays behind windows, survives <code>Win+D</code>, and stays hidden from the Taskbar and <code>Alt+Tab</code>. In <strong>Ghost Overlay Mode</strong>, it stays always-on-top with click-through and fades out automatically when your cursor nears (hold <code>Ctrl + Alt</code> to temporarily interact). <strong>Fullscreen Auto-Pause</strong> automatically hides the HUD and suspends timers while a fullscreen game or presentation runs on the same monitor, restoring it on exit (while staying visible on other monitors).
+                                <div class="accordion-body">
+                                    No. In default <strong class="text-white">Wallpaper Layer Mode</strong> (shown as <code>WALL</code> in the header), the HUD stays behind windows, survives <code>Win+D</code>, and stays hidden from the Taskbar and <code>Alt+Tab</code>. In <strong class="text-white">Ghost Overlay Mode</strong>, it stays always-on-top with click-through and fades out automatically when your cursor nears (hold <code>Ctrl + Alt</code> to temporarily interact). <strong class="text-white">Fullscreen Auto-Pause</strong> automatically hides the HUD and suspends timers while a fullscreen game or presentation runs on the same monitor, restoring it on exit (while staying visible on other monitors).
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading2">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Will this impact system performance, memory, or battery?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                    Will this impact system performance, memory, or battery?
                                 </button>
                             </h3>
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     Built with pure Win32 / GDI+ and .NET 10 NativeAOT, it ships as a ~3.0 MB single file and runs with a minimal memory footprint and near-zero CPU. Adjustable refresh intervals (<code>1s</code>/<code>2s</code>/<code>5s</code>/<code>60s</code>), Fullscreen Auto-Pause, and hybrid laptop dGPU <code>D3cold</code> sleep protection keep battery impact negligible.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading3">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>How do Auto-Start and uninstallation work?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                    How do Auto-Start and uninstallation work?
                                 </button>
                             </h3>
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     Enabling Auto-Start creates <code>SimpleStats.lnk</code> in your Windows Startup folder (auto-repaired if you move the executable). Because zero registry keys are written, simply turn off Auto-Start and delete <code>SimpleStats.exe</code> and <code>window_settings.json</code> to uninstall (<code>--lang=en</code> / <code>--lang=ja</code> supported).
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading4">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Is it free for commercial use? Does it send any data externally?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                    Is it free for commercial use? Does it send any data externally?
                                 </button>
                             </h3>
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     Yes, it is 100% freeware for personal and commercial use (secondary distribution is prohibited in principle). It makes zero external network requests and never transmits any system or network data.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading5">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Is it safe if Windows SmartScreen warns on first launch?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                    Is it safe if Windows SmartScreen warns on first launch?
                                 </button>
                             </h3>
                             <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    Yes, completely safe. Because this indie utility lacks an EV code-signing certificate, SmartScreen may appear once—click <strong>More info</strong> → <strong>Run anyway</strong>. It makes zero external requests and scored 0/66 detections on VirusTotal (<a href="https://www.virustotal.com/gui/file/36b09098b165776fcbca65c4bd20dfade4b15b6ec98bbfd3a9e607a3edf6a63e?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View Scan Report (0/66)</a>).
+                                <div class="accordion-body">
+                                    Yes, completely safe. Because this indie utility lacks an EV code-signing certificate, SmartScreen may appear once—click <strong class="text-white">More info</strong> → <strong class="text-white">Run anyway</strong>. It makes zero external requests and scored 0/66 detections on VirusTotal (<a href="https://www.virustotal.com/gui/file/36b09098b165776fcbca65c4bd20dfade4b15b6ec98bbfd3a9e607a3edf6a63e?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View Scan Report (0/66)</a>).
                                 </div>
                             </div>
                         </div>
 
                     </div>
-                </section>
-
-                <!-- 7. Bottom CTA -->
-                <section class="mb-5">
-                    <div class="card-custom text-center p-4 border-accent bg-accent-soft">
-                        <h2 class="h4 fw-bold text-white mb-2">Monitor Your PC with an Ultra-Light NativeAOT HUD</h2>
-                        <p class="small text-white-50 mb-4">Single executable (~3.0 MB), zero installation, zero registry, 100% free. Download from GitHub today.</p>
-                        <div class="d-flex justify-content-center gap-3 flex-wrap">
-                            <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> Download on GitHub
-                            </a>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 8. Changelog -->
-                <section class="mb-5">
-                    <h2 class="section-title">Changelog</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.11.28.0</span> <span class="text-white-50 small">Nov 28, 2026</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <ul class="mb-0 ps-3">
-                                        <li>Added vendor-neutral, zero-dependency real-time GPU telemetry via native Windows <code>DXGI</code> &amp; <code>D3DKMT</code> APIs—visualizing Task Manager-aligned GPU utilization (<code>%</code>), 60s sparklines, resident Dedicated VRAM usage (<code>GB</code>, with automatic Shared GPU Memory <code>SHM</code> fallback on shared-only iGPUs), GPU temperature (<code>°C</code>), and GPU model name across NVIDIA, AMD, and Intel GPUs</li>
-                                        <li>Integrated GPU metrics seamlessly across all 3 layouts (<em>Standard</em>, <em>Minimal Zen</em>, and <em>Compact Mini</em> 5-gauge horizontal bar), all 4 themes, 1-click row copy (also enabled on the Standard CPU card), the full system snapshot report (including both Dedicated and Shared GPU memory), and the system tray tooltip</li>
-                                        <li>Added smart multi-GPU handling (prioritizing discrete GPUs without flickering to background iGPUs, tracking active workloads across multi-dGPU setups, auto re-syncing on driver updates or <code>WM_DISPLAYCHANGE</code>) and hybrid laptop dGPU <code>D3cold</code> sleep protection</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.11.27.0</span> <span class="text-white-50 small">Nov 27, 2026</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <ul class="mb-0 ps-3">
-                                        <li>Fixed an issue where Ghost Overlay Mode could occasionally drop behind windows during window switches, <code>Win+D</code>, or display/DPI changes, and prevented maximized frameless apps from false-triggering fullscreen auto-hide</li>
-                                        <li>Fixed per-monitor Fullscreen Auto-Pause to temporarily hide and auto-restore the HUD when a fullscreen app runs on the same monitor (prevents Ghost Overlay from staying on top; stays visible on other monitors)</li>
-                                        <li>Fixed multi-drive text clipping in Compact Mini layout by wrapping at 2 drives per row and dynamically expanding HUD height</li>
-                                        <li>Polished Pure Wallpaper theme with fully transparent card interiors and mode badge (<code>WALL</code> / <code>GHOST</code> / <code>LOCK</code>) plus dark halo outlines for crisp legibility on any wallpaper</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.11.26.0</span> <span class="text-white-50 small">Nov 26, 2026</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <ul class="mb-0 ps-3">
-                                        <li>Rebuilt on pure Win32 / GDI+ &amp; .NET 10 NativeAOT (~3.0 MB single file, minimal memory footprint, near-zero CPU)</li>
-                                        <li>Added Wallpaper Layer Mode (default, survives <code>Win+D</code>) and Ghost Overlay Mode (click-through, proximity auto-fade, <code>Ctrl+Alt</code> unlock) plus Fullscreen Auto-Pause</li>
-                                        <li>Added 4 themes, 3 slim layouts, 3 font sizes, 60s sparklines, 16px magnetic snapping, and refresh intervals (<code>1s</code>/<code>2s</code>/<code>5s</code>/<code>60s</code>)</li>
-                                        <li>Implemented Task Manager-aligned CPU (<code>PDH</code>/<code>CPUID</code>), physical Disk I/O (R/W), per-drive capacity bars, active NIC tracking (link speed/CIDR), and boot/uptime display</li>
-                                        <li>Added 1-click row &amp; full-snapshot copy, zero-registry Startup toggle (<code>SimpleStats.lnk</code>), and automatic EN/JA localization (<code>--lang=en</code>/<code>--lang=ja</code>)</li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.5.3.0</span> <span class="text-white-50 small">May 3, 2026</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Initial release of Simple Stats. Live CPU/RAM/Disk/Network monitoring, detailed network parameters, and persistent window coordinates.
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-            </div>
-
-            <!-- Right Column Sidebar -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- Download Card -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <div class="mb-4 p-3 border border-accent rounded text-center">
-                            <p class="small text-white-50 mb-1">Standard Edition</p>
-                            <p class="h3 fw-bold mb-2">FREE</p>
-                            <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> Get on GitHub
-                            </a>
-                        </div>
-
-                        <div class="small text-white-50 mb-4">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Freeware (Personal &amp; Commercial)</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Redistribution Prohibited</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> No User Registration Required</p>
-                        </div>
-
-                        <!-- External Badges -->
-                        <div class="border-top border-secondary pt-4 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">Trusted &amp; Featured On</p>
-                            <div class="badge-row">
-                                <div class="badge-item badge-bg-white">
-                                    <a href="https://www.softpedia.com/get/System/System-Info/Simple-Stats.shtml" target="_blank" rel="noopener">
-                                        <img src="https://www.softpedia.com/_img/softpedia_100_free.webp" alt="100% FREE Softpedia">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://alternativeto.net/software/simple-stats/about/" target="_blank" rel="noopener">
-                                        <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se528838.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2108789.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="MadonoMori">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- System Requirements -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-4 text-accent">Requirements</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 / 11</td></tr>
-                                <tr><th>Arch</th><td>64-bit (x64)</td></tr>
-                                <tr><th>Runtime</th><td>None (.NET 10 NativeAOT)</td></tr>
-                                <tr><th>Format</th><td>Single Executable (~3.0 MB)</td></tr>
-                                <tr><th>Languages</th><td>English / Japanese (Auto)</td></tr>
-                                <tr><th>Settings / Startup</th><td>JSON / .lnk (No Registry)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> No installation, separate .NET Runtime, or external language folders required. Truly portable with zero registry traces.
-                        </p>
-                    </div>
-
-                    <!-- Legal links (Terms of Service, etc.) at the bottom of the sidebar are automatically generated by common.js -->
-
                 </div>
+
+                <!-- Changelog (Latest 1 + Older Collapsed) -->
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">Changelog</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.28.0</span>
+                            <span class="text-white-50 small">Nov 28, 2026</span>
+                        </div>
+                        <p class="small text-white-75 mb-2">
+                            Added vendor-neutral GPU telemetry via native Windows <code>DXGI</code> / <code>D3DKMT</code> APIs (usage, VRAM/SHM, temperature, model name) across all 3 layouts, 4 themes, 1-click copy, and tray tooltip, with multi-GPU handling and <code>D3cold</code> sleep protection.
+                        </p>
+
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>View older releases (3)
+                                    </button>
+                                </div>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.27.0</span> <span class="text-white-50 small">Nov 27, 2026</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    <ul class="mb-0 ps-3">
+                                                        <li>Fixed an issue where Ghost Overlay Mode could occasionally drop behind windows during window switches, <code>Win+D</code>, or display/DPI changes, and prevented maximized frameless apps from false-triggering fullscreen auto-hide</li>
+                                                        <li>Fixed per-monitor Fullscreen Auto-Pause to temporarily hide and auto-restore the HUD when a fullscreen app runs on the same monitor (stays visible on other monitors)</li>
+                                                        <li>Fixed multi-drive text clipping in Compact Mini layout by wrapping at 2 drives per row and dynamically expanding HUD height</li>
+                                                        <li>Polished Pure Wallpaper theme with fully transparent card interiors and mode badge (<code>WALL</code> / <code>GHOST</code> / <code>LOCK</code>) plus dark halo outlines</li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v26.11.26.0</span> <span class="text-white-50 small">Nov 26, 2026</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    <ul class="mb-0 ps-3">
+                                                        <li>Rebuilt on pure Win32 / GDI+ &amp; .NET 10 NativeAOT (~3.0 MB single file, minimal memory footprint, near-zero CPU)</li>
+                                                        <li>Added Wallpaper Layer Mode (default, survives <code>Win+D</code>) and Ghost Overlay Mode (click-through, proximity auto-fade, <code>Ctrl+Alt</code> unlock) plus Fullscreen Auto-Pause</li>
+                                                        <li>Added 4 themes, 3 slim layouts, 3 font sizes, 60s sparklines, 16px magnetic snapping, and refresh intervals (<code>1s</code>/<code>2s</code>/<code>5s</code>/<code>60s</code>)</li>
+                                                        <li>Implemented Task Manager-aligned CPU (<code>PDH</code>/<code>CPUID</code>), physical Disk I/O (R/W), per-drive capacity bars, active NIC tracking (link speed/CIDR), and boot/uptime display</li>
+                                                        <li>Added 1-click row &amp; full-snapshot copy, zero-registry Startup toggle (<code>SimpleStats.lnk</code>), and automatic EN/JA localization (<code>--lang=en</code>/<code>--lang=ja</code>)</li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v26.5.3.0</span> <span class="text-white-50 small">May 3, 2026</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Initial release of Simple Stats. Live CPU/RAM/Disk/Network monitoring, detailed network parameters, and persistent window coordinates.
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

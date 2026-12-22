@@ -7,24 +7,23 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-4B8PSQRQ7X');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LogonTime | ちりり工房（chilili kobo） - Windows Logon Log Analyzer</title>
-    <meta name="description" content="Windowsのイベントログからログオン・ログオフ時間を解析し、滞在時間を自動計算。勤怠管理のエビデンスにも役立つ、超高速・軽量なコマンドラインツールです。">
+    <title>LogonTime - Windowsログオン・ログオフ履歴から稼働時間を集計するCLIツール | ちりり工房（chilili kobo）</title>
+    <meta name="description" content="Windowsのイベントログからログオン・ログオフ時間を解析し、滞在稼働時間を自動計算。CSV/JSON出力対応、勤怠管理やテレワーク実働エビデンスに役立つ超高速Native AOTコマンドラインツール。">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="ちりり工房（chilili kobo）">
-    <meta property="og:title" content="LogonTime | ちりり工房（chilili kobo） - Logon Log Analyzer">
+    <meta property="og:title" content="LogonTime - Windowsログオン・ログオフ履歴から稼働時間を集計するCLIツール | ちりり工房（chilili kobo）">
     <meta property="og:description" content="イベントログを瞬時に解析。ランタイム不要で動作する超高速コマンドラインツール。">
     <meta property="og:url" content="https://chililikobo.github.io/logontime.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-logontime.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="LogonTime | ちりり工房（chilili kobo） - Logon Log Analyzer">
+    <meta name="twitter:title" content="LogonTime - Windowsログオン・ログオフ履歴から稼働時間を集計するCLIツール | ちりり工房（chilili kobo）">
     <meta name="twitter:description" content="Windowsのイベントログを解析し、PCの滞在時間を自動計算。勤怠入力の支援に最適です。">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-logontime.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -41,340 +40,441 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LogonTime",
+          "operatingSystem": "Windows 10 (1607+), Windows 11, Windows Server 2012+ (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.6.13.0",
+          "inLanguage": "ja",
+          "description": "WindowsのSystemイベントログからログオン・ログオフ時刻を抽出し、PCの滞在稼働時間を自動計算する超高速CLIツール（.NET 10 Native AOT・単一EXE）。",
+          "featureList": [
+            "引数で集計期間を自由指定（デフォルト直近30日間）",
+            "色分けコンソール表示に加え --csv / --json エクスポートを標準搭載",
+            "OS言語に応じた日本語・英語メッセージ自動切替（i18n）",
+            "標準ユーザー権限で実行可能・管理者権限不要",
+            ".NET 10 Native AOT単一実行ファイル・インストール＆レジストリ不要"
+          ],
+          "url": "https://chililikobo.github.io/logontime.html",
+          "downloadUrl": "https://github.com/chililikobo/LogonTime/releases/latest",
+          "image": "https://chililikobo.github.io/img/logontime-main.png",
+          "author": {
+            "@type": "Organization",
+            "name": "ちりり工房（chilili kobo）",
+            "url": "https://chililikobo.github.io/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "JPY",
+            "description": "個人・法人問わず完全無料（フリーウェア）。"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "管理者権限（UAC）は必要ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "一般的なWindowsクライアント環境であれば、標準ユーザー権限のまま実行して自身のSystemログオン履歴を読み取ることができます。特別な昇格権限は必要ありません。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "勤怠管理システムとの連携は可能ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。LogonTime.exe --csv > log.csv のようにリダイレクトしてCSVファイルを出力できるため、Excelへの取り込みや社内勤怠システム・スクリプト連携のエビデンスとして容易に活用できます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "商用利用や会社PCでの利用は無料ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい、個人・法人を問わず完全無料でご利用いただけます。従業員の客観的労働時間把握やテレワーク管理などに自由にお役立てください。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/logontime-icon256.png" alt="LogonTime" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Logon<span class="text-accent">Time</span></h1>
+    <!-- スクロール時のみ表示されるスリム追従CTAバー -->
+    <div class="sticky-cta-bar" aria-label="クイックアクション">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/logontime-icon256.png" alt="LogonTime" class="sticky-cta-icon">
+                <span class="sticky-cta-title">LogonTime</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">イベントログを瞬時に解析。PCの滞在時間を自動計算する超高速コマンドラインツール。</p>
-
-            <!-- 信頼性・特徴ハイライト -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 / Server 対応</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-lightning-charge text-accent me-1"></i>.NET 10 Native AOT (超高速起動)</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>単一ファイル・レジストリ不使用</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>窓の杜 / Vector / Softpedia 掲載</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-github me-1"></i> 最新版をダウンロード（GitHub）
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>無料ダウンロード
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">※インストール不要・商用個人完全無料・単体で動作</p>
-                <a href="#how-to-use" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-terminal me-1"></i>コマンド引数・使い方を見る ↓
+                <a href="#how-to-use" class="btn-v2-secondary">
+                    <i class="bi bi-terminal"></i>使い方
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. ヒーロー ＋ 2タブ画面ショーケース ＋ 信頼バー -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/logontime-icon256.png" alt="LogonTime" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Logon<span class="text-accent">Time</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3"><span class="ib">Windowsイベントログを瞬時に解析し、</span><span class="ib">ログオン・稼働時間を自動集計する</span><span class="ib">超高速CLIツール。</span></p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-lightning-charge"></i>.NET 10 Native AOT</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-usb-drive"></i>単一EXE・レジストリ不使用</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>個人・商用とも完全無料</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>無料でダウンロード
+                    </a>
+                    <a href="#how-to-use" class="btn-v2-secondary">
+                        コマンド引数・使い方 <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">インストール不要・管理者権限不要 ／ CSV・JSON出力対応</p>
+            </div>
+
+            <!-- インタラクティブ 2タブ スクリーンショット -->
+            <div class="showcase-wrap">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-output" data-bs-toggle="pill" data-bs-target="#pane-output" type="button" role="tab" aria-controls="pane-output" aria-selected="true">実行結果（標準出力）</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-help" data-bs-toggle="pill" data-bs-target="#pane-help" type="button" role="tab" aria-controls="pane-help" aria-selected="false">ヘルプ画面（--help）</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-output" role="tabpanel" aria-labelledby="tab-output">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/logontime-main.png" alt="LogonTime 実行画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-terminal-fill me-2 text-secondary"></i>実行結果（標準出力）</h4>
+                            <p>ログオン・ログオフの時刻と計算された滞在時間が色分けで見やすく表示されます。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-help" role="tabpanel" aria-labelledby="tab-help">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/logontime-help.png" alt="LogonTime ヘルプ画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-question-circle-fill me-2 text-secondary"></i>ヘルプ画面（--help）</h4>
+                            <p>利用可能な引数やオプション一覧（CSV/JSON出力など）をターミナルで確認できます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 信頼バー -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured On</span>
+                <a href="https://www.softpedia.com/get/System/System-Info/LogonTime.shtml" target="_blank" rel="noopener noreferrer" class="trust-badge-link trust-badge-light">
+                    <img src="https://www.softpedia.com/_img/softpedia_100_free.webp" alt="100% FREE Softpedia">
+                </a>
+                <a href="https://alternativeto.net/software/logontime/about/" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/util/se524450.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2117287.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="窓の杜">
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. コア特徴 Bentoグリッド -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title"><span class="ib">見えないログを、</span><span class="ib">確かなエビデンスに</span></h2>
+                    <p class="v2-section-desc"><span class="ib">日々の勤怠入力支援やテレワーク時の実働証跡を、</span><span class="ib">単一コマンドで手軽に抽出・集計できます。</span></p>
+                </div>
 
-                <!-- 1. 製品説明 -->
-                <section class="mb-5">
-                    <h2 class="section-title">製品説明</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">「見えないログを、確かなエビデンスに。」</p>
-                    <p class="text-white-75 mb-4">LogonTimeは、Windowsの「System」イベントログからユーザーのログオン・ログオフ時間を抽出し、PCの滞在稼働時間を自動計算して一覧表示する超高速コマンドラインツールです。日々の勤怠アプリへの入力支援や、テレワーク・在宅勤務時の稼働エビデンス（実働証跡）として、手軽かつ高精度にご活用いただけます。</p>
-
-                    <!-- 特徴 4選グリッド -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-calendar-range text-accent me-2"></i>期間の自由指定</h3>
-                            <p class="small text-white-75 mb-0">過去何日分のログを取得するか、引数から自由に指定可能（デフォルトは直近30日間）。月初の勤怠確認に最適です。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-file-earmark-code text-accent me-2"></i>CSV / JSON 出力対応</h3>
-                            <p class="small text-white-75 mb-0">コンソールでの見やすい色分け表示に加え、スクリプトや外部ツール連携に便利な <code>--csv</code> および <code>--json</code> 出力を標準搭載。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-translate text-accent me-2"></i>多言語自動判定 (i18n)</h3>
-                            <p class="small text-white-75 mb-0">OSの言語環境を自動判別し、日本語/英語に最適化されたメッセージを表示。グローバルな社内環境でもそのまま利用できます。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-lightning text-accent me-2"></i>.NET 10 Native AOT</h3>
-                            <p class="small text-white-75 mb-0">.NETランタイムの事前導入は一切不要。単一の実行ファイル（.exe）のみで瞬時に起動し、システム負荷も極小です。</p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-calendar-range"></i></div>
+                            <h3>期間の自由指定</h3>
+                            <p>取得日数を引数で自由に指定可能（デフォルト直近30日）。月末の勤怠確認や時間外監査に最適です。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 2. 主な解析項目 -->
-                <section class="mb-5">
-                    <h2 class="section-title">主な解析・表示項目</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-box-arrow-in-right text-accent me-2"></i>ログオン開始時刻</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-box-arrow-right text-accent me-2"></i>ログオフ・シャットダウン時刻</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-clock-history text-accent me-2"></i>稼働滞在時間（Duration）</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-person text-accent me-2"></i>ログオンユーザー名</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-calendar3 text-accent me-2"></i>日付ごとの自動集約</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-file-earmark-spreadsheet text-accent me-2"></i>CSVエクスポート</div>
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-file-earmark-code"></i></div>
+                            <h3>CSV / JSON 出力対応</h3>
+                            <p>色分けコンソール表示に加え、Excelやスクリプト連携に便利な <code>--csv</code>・<code>--json</code> を標準搭載。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 3. 主なユースケース -->
-                <section class="mb-5">
-                    <h2 class="section-title">主なユースケース</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-laptop text-accent me-2"></i>テレワーク・在宅勤務の実働時間エビデンス（客観的証跡）作成</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-pencil-square text-accent me-2"></i>月末の勤怠入力漏れやタイムカード修正時のPC起動・終了時刻確認</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-terminal text-accent me-2"></i>PowerShell等のバッチからCSV形式で月次ログを自動収集・保存</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-shield-lock text-accent me-2"></i>社内PCの不審な深夜稼働や時間外アクセスの簡易セキュリティ監査</div>
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-translate"></i></div>
+                            <h3>多言語自動判定 (i18n)</h3>
+                            <p>OSの言語環境を自動判別し、日本語・英語に最適化された出力メッセージを表示します。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 4. スクリーンショット -->
-                <section class="mb-5">
-                    <h2 class="section-title">スクリーンショット</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>画像をクリックすると拡大表示できます。</p>
-
-                    <div class="row g-4">
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/logontime-main.png" alt="LogonTime 実行画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>拡大表示
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-terminal-fill me-1"></i>実行結果（標準出力）</h4>
-                                <p class="text-white-50 small mb-0">ログオン・ログオフのアクションと、計算された滞在時間が色分けされて見やすく表示されます。</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/logontime-help.png" alt="LogonTime ヘルプ画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>拡大表示
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-question-circle-fill me-1"></i>ヘルプ画面（--help）</h4>
-                                <p class="text-white-50 small mb-0">利用可能な引数やオプション一覧（CSV/JSON出力など）をターミナル上でいつでも確認できます。</p>
-                            </div>
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-lightning"></i></div>
+                            <h3>.NET 10 Native AOT</h3>
+                            <p>ランタイム不要の単一EXEで瞬時に起動。標準ユーザー権限のままパイプ処理やバッチに組み込めます。</p>
                         </div>
                     </div>
-                </section>
+                </div>
+            </div>
+        </section>
 
-                <!-- 5. 使用方法 -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">使用方法</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold">簡易実行</h4>
-                                <p class="small mb-0 text-white-50">LogonTime.exe をダブルクリックするだけで過去30日分のログを画面に表示します（画面保持機能付き）。</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold">期間指定</h4>
-                                <p class="small mb-0 text-white-50">コマンドラインから <code>LogonTime.exe 14</code> のように日数を指定して取得期間を変更できます。</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold">データ出力</h4>
-                                <p class="small mb-0 text-white-50"><code>--csv</code> や <code>--json</code> オプションを付与することで、外部連携や集計が簡単に行えます。</p>
-                            </div>
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. 使い方（3ステップ + コマンド例） -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">使い方・コマンド例</h2>
+                </div>
+
+                <div class="row g-3 g-md-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">簡易実行</h3>
+                            <p class="small text-white-50 mb-0"><code>LogonTime.exe</code> をダブルクリックするだけで過去30日分のログを表示（画面保持機能付き）。</p>
                         </div>
                     </div>
-                    <p class="small text-white-50 text-center mt-3 mb-0">
-                        <i class="bi bi-magic me-1 text-accent"></i> ターミナル実行時は即座に終了し、パイプ処理やリダイレクトにも自然に対応します。
-                    </p>
-                </section>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">期間指定</h3>
+                            <p class="small text-white-50 mb-0">コマンドラインから <code>LogonTime.exe 14</code> のように日数を指定して取得期間を変更できます。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">データ出力</h3>
+                            <p class="small text-white-50 mb-0"><code>--csv</code> や <code>--json</code> を付与し、リダイレクトで勤怠集計・外部連携へ簡単に保存できます。</p>
+                        </div>
+                    </div>
+                </div>
 
-                <!-- 6. よくある質問 (FAQ) -->
-                <section class="mb-5">
-                    <h2 class="section-title">よくある質問 (FAQ)</h2>
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+                <div class="cli-panel">
+                    <h3 class="h6 fw-bold text-white mb-2">よく使うコマンド例</h3>
+                    <pre class="mb-0"><code># 過去30日分のログオン・稼働履歴を表示（デフォルト）
+LogonTime.exe
 
-                        <div class="accordion-item bg-transparent border-secondary">
+# 過去14日分に期間を絞って表示
+LogonTime.exe 14
+
+# CSV形式でファイル出力（Excel・勤怠入力連携）
+LogonTime.exe --csv &gt; log.csv
+
+# JSON形式で出力（PowerShell・スクリプト連携）
+LogonTime.exe --json &gt; log.json
+
+# ヘルプ・オプション一覧を表示
+LogonTime.exe --help</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. 完全無料ダウンロードCTA（パターンC） -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="free-cta-card">
+                    <div>
+                        <span class="free-cta-badge mb-2">FREE</span>
+                        <h2 class="h4 fw-bold text-white mb-1"><span class="ib">個人・法人を問わず</span><span class="ib">完全無料で利用可能</span></h2>
+                        <p class="small text-white-50 mb-0">単一ファイル・インストール不要・二次配布禁止。GitHub Releases から最新版をすぐ取得できます。</p>
+                    </div>
+                    <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>GitHubから無料ダウンロード
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 5. コンパクト下部エリア（動作環境 + FAQ + 更新履歴） -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <!-- 動作環境 -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">動作環境</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item">
+                            <div class="spec-label">OS</div>
+                            <div class="spec-value">Windows 10 (1607+) / 11</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Server</div>
+                            <div class="spec-value">Windows Server 2012+</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Arch</div>
+                            <div class="spec-value">64bit (x64)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Runtime</div>
+                            <div class="spec-value">不要<br><span class="small fw-normal text-white-50">.NET 10 Native AOT</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">配布形態</div>
+                            <div class="spec-value">単一実行ファイル (.exe)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- よくある質問 (FAQ) -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">よくある質問 (FAQ)</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading1">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>管理者権限（UAC）は必要ですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                    管理者権限（UAC）は必要ですか？
                                 </button>
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     一般的なWindowsクライアント環境であれば、標準ユーザー権限のまま実行して自身のSystemログオン履歴を読み取ることができます。特別な昇格権限は必要ありません。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading2">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>勤怠管理システムとの連携は可能ですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                    勤怠管理システムとの連携は可能ですか？
                                 </button>
                             </h3>
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    はい。<code>LogonTime.exe --csv > log.csv</code> のようにリダイレクトしてCSVファイルを出力できるため、Excelへの取り込みや社内勤怠システム・スクリプト連携のエビデンスとして容易に活用できます。
+                                <div class="accordion-body">
+                                    はい。<code>LogonTime.exe --csv &gt; log.csv</code> のようにリダイレクトしてCSVファイルを出力できるため、Excelへの取り込みや社内勤怠システム・スクリプト連携のエビデンスとして容易に活用できます。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading3">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>商用利用や会社PCでの利用は無料ですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                    商用利用や会社PCでの利用は無料ですか？
                                 </button>
                             </h3>
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     はい、個人・法人を問わず完全無料でご利用いただけます。従業員の客観的労働時間把握やテレワーク管理などに自由にお役立てください。
                                 </div>
                             </div>
                         </div>
 
                     </div>
-                </section>
+                </div>
 
-                <!-- 7. ボトムCTAカード -->
-                <section class="mb-5">
-                    <div class="card-custom text-center p-4 border-accent bg-accent-soft">
-                        <h2 class="h4 fw-bold text-white mb-2">PCのログオン時間を瞬時に把握</h2>
-                        <p class="small text-white-50 mb-4">単一ファイル・Native AOTによる爆速起動。GitHubから今すぐダウンロードしてご利用いただけます。</p>
-                        <div class="d-flex justify-content-center gap-3 flex-wrap">
-                            <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> 最新版をダウンロード（GitHub）
-                            </a>
+                <!-- 更新履歴（最新1件 ＋ 過去履歴折りたたみ） -->
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">更新履歴</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.6.13.0</span>
+                            <span class="text-white-50 small">2026.06.13</span>
                         </div>
-                    </div>
-                </section>
+                        <p class="small text-white-75 mb-2">
+                            .NET 10.0 / Native AOTへの移行、CSV/JSON出力オプションの追加、多言語（日英）対応を実装。
+                        </p>
 
-                <!-- 8. 更新履歴 -->
-                <section class="mb-5">
-                    <h2 class="section-title">更新履歴</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.6.13.0</span> <span class="text-white-50 small">2026.06.13</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    .NET 10.0 / Native AOTへの移行、CSV/JSON出力オプションの追加、多言語（日英）対応を実装。
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（4件）
+                                    </button>
                                 </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v24.3.5.0</span> <span class="text-white-50 small">2024.03.05</span>
-                                            <div class="mt-1 ps-1 text-white-50 small">英語版OS環境への対応。</div>
-                                        </li>
-
-                                        <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v23.10.31.1</span> <span class="text-white-50 small">2023.10.31</span>
-                                            <div class="mt-1 ps-1 text-white-50 small">ユーザー名が不明な場合にエラーが発生するバグを修正。</div>
-                                        </li>
-
-                                        <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v22.6.12.0</span> <span class="text-white-50 small">2022.06.12</span>
-                                            <div class="mt-1 ps-1 text-white-50 small">バイナリサイズの軽量化と処理最適化。</div>
-                                        </li>
-
-                                        <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v22.5.27.1</span> <span class="text-white-50 small">2022.05.27</span>
-                                            <div class="mt-1 ps-1 text-white-50 small">初版公開（ローンチ）。</div>
-                                        </li>
-
-                        </ul>
-
-                    </div>
-                </section>
-            </div>
-
-            <!-- 右カラム：サイドバー -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- ダウンロードカード -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <div class="mb-4 p-3 border border-accent rounded text-center">
-                            <p class="small text-white-50 mb-1">Standard Edition</p>
-                            <p class="h3 fw-bold mb-2">FREE</p>
-                            <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> GitHub で取得
-                            </a>
-                        </div>
-
-                        <div class="small text-white-50 mb-4">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> フリーウェア（個人・法人無料）</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> 二次配布禁止</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> 商用・非商用問わず完全無料</p>
-                        </div>
-
-                        <!-- 信頼の外部評価・掲載実績 -->
-                        <div class="border-top border-secondary pt-4 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">信頼の外部評価・掲載実績</p>
-                            <div class="badge-row">
-                                <div class="badge-item badge-bg-white">
-                                    <a href="https://www.softpedia.com/get/System/System-Info/LogonTime.shtml" target="_blank" rel="noopener">
-                                        <img src="https://www.softpedia.com/_img/softpedia_100_free.webp" alt="100% FREE Softpedia">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://alternativeto.net/software/logontime/about/" target="_blank" rel="noopener">
-                                        <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se524450.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2117287.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="窓の杜">
-                                    </a>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v24.3.5.0</span> <span class="text-white-50 small">2024.03.05</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">英語版OS環境への対応。</div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v23.10.31.1</span> <span class="text-white-50 small">2023.10.31</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">ユーザー名が不明な場合にエラーが発生するバグを修正。</div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v22.6.12.0</span> <span class="text-white-50 small">2022.06.12</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">バイナリサイズの軽量化と処理最適化。</div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v22.5.27.1</span> <span class="text-white-50 small">2022.05.27</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">初版公開（ローンチ）。</div>
+                                            </li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
-                    <!-- 動作環境スペックカード -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-4 text-accent">動作環境</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 (1607+) / 11</td></tr>
-                                <tr><th>Server</th><td>Windows Server 2012+</td></tr>
-                                <tr><th>Arch</th><td>64bit (x64)</td></tr>
-                                <tr><th>Runtime</th><td>不要 (.NET 10 Native AOT)</td></tr>
-                                <tr><th>配布形態</th><td>単一実行ファイル (.exe)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> インストール不要。レジストリを汚さずポータブルに動作します。
-                        </p>
-                    </div>
-
-                    <!-- ※サイドバー末尾の法的リンク（利用規約等）は common.js により自動生成されます -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

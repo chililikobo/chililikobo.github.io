@@ -7,24 +7,23 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-4B8PSQRQ7X');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ACL Migration Checker | ちりり工房（chilili kobo）</title>
-    <meta name="description" content="ファイルサーバー等のデータ移行において、移行元と移行先のアクセス権（ACL）に差異がないかを検証する専用チェックツール。ポータブルでインストール不要。">
+    <title>ACL Migration Checker - ファイルサーバー移行時のアクセス権(ACL)差分検証ツール | ちりり工房（chilili kobo）</title>
+    <meta name="description" content="ファイルサーバー等のデータ移行において、移行元と移行先のアクセス権（ACL）に差異がないかを検証する専用チェックツール。Workgroup/AD対応、オフライン比較（.json.gz）、CSV出力。ポータブルでインストール不要。">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="ちりり工房（chilili kobo）">
-    <meta property="og:title" content="ACL Migration Checker | ちりり工房（chilili kobo）">
+    <meta property="og:title" content="ACL Migration Checker - ファイルサーバー移行時のアクセス権(ACL)差分検証ツール | ちりり工房（chilili kobo）">
     <meta property="og:description" content="ファイルサーバー移行時のアクセス権（ACL）差異を自動検証。ポータブルでランタイム不要のチェックツール。">
     <meta property="og:url" content="https://chililikobo.github.io/aclmigrationchecker.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-aclmigrationchecker.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ACL Migration Checker | ちりり工房（chilili kobo）">
+    <meta name="twitter:title" content="ACL Migration Checker - ファイルサーバー移行時のアクセス権(ACL)差分検証ツール | ちりり工房（chilili kobo）">
     <meta name="twitter:description" content="ファイルサーバー移行時のアクセス権（ACL）差異を自動検証。ポータブルでランタイム不要のチェックツール。">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-aclmigrationchecker.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -41,355 +40,473 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "ACL Migration Checker",
+          "operatingSystem": "Windows 10, Windows 11, Windows Server 2016-2025 (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.11.23.0",
+          "inLanguage": "ja",
+          "description": "ファイルサーバーやNASのデータ移行において、移行元と移行先のアクセス権（ACL）に差異や欠落がないかを高速・高精度に検証するポータブル監査ツール。",
+          "featureList": [
+            "高速スキャンと軽量 .json.gz スナップショット保存による完全オフライン比較",
+            "Active Directory・Workgroup両対応（拒否権限、260文字超パス、ジャンクション含む）",
+            "左右同期ツリー表示・差分リスト・エラー一覧の3ビューと並列ACL詳細ペイン",
+            "監査エビデンスとしてそのまま使えるExcel対応CSVエクスポート",
+            "ライト／ダークテーマと日本語／英語表示の再起動なしライブ切替",
+            "インストール不要・レジストリ不使用・NativeAOT自己完結型（商用・個人無料）"
+          ],
+          "url": "https://chililikobo.github.io/aclmigrationchecker.html",
+          "downloadUrl": "https://github.com/chililikobo/AclMigrationChecker/releases/latest",
+          "image": "https://chililikobo.github.io/img/aclchecker-main.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "ちりり工房（chilili kobo）",
+            "url": "https://chililikobo.github.io/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "JPY",
+            "description": "個人・法人問わず完全無料（フリーウェア）。"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "移行元と移行先のサーバーが直接通信できない環境でも比較できますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい、可能です。スキャン結果の保存（.json.gz）と2つのデータの比較が分離されているため、USBメモリ等で移行先や管理PCへ持ち運んで完全にオフラインで比較検証が行えます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "商用利用や企業内での利用は無料ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい、個人利用・法人利用を問わず完全無料でご利用いただけます。SIer様のデータ移行案件や社内ファイルサーバー更改プロジェクトでも自由にご活用いただけます。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "大容量ストレージや数万ファイルでも高速に動作しますか？標準ユーザーのまま使えますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい。v26.11.23.0 でスキャン・比較エンジンを全面刷新し大幅に高速化しました。通常は標準ユーザーで起動し、必要な場合のみヘッダーの「管理者として再起動」ボタンから昇格できます（管理者モードのローカルNTFSで最速モードが自動有効）。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "旧版（v26.7.31.2）で保存した .json.gz ファイルは読み込めますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "いいえ、v26.11.23.0 以降の .json.gz 保存形式は全面刷新されたため、旧版（26.7.31.2）で作成したファイルとは互換性がありません。必ず v26.11.23.0 以降で再スキャンしてください。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "起動時に Windows SmartScreen の警告が出た場合は安全ですか？実行ファイル単体で移動できますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい、安全です。「詳細情報」→「実行」で起動できます。外部通信ゼロで、VirusTotal でも検知数ゼロ（0/66）を確認済みです。ポータブル利用時は同梱DLL（av_libglesv2.dll / libHarfBuzzSharp.dll / libSkiaSharp.dll）と同じフォルダのままコピーしてください。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">ACL Migration <span class="text-accent">Checker</span></h1>
+    <!-- スクロール時のみ表示されるスリム追従CTAバー -->
+    <div class="sticky-cta-bar" aria-label="クイックアクション">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="sticky-cta-icon">
+                <span class="sticky-cta-title">ACL Migration Checker</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">ファイルサーバー移行時のアクセス権（ACL）差異を自動検証。USBで持ち運べるポータブルツール。</p>
-
-            <!-- 信頼性・特徴ハイライト -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 / Server 対応</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>完全ポータブル・レジストリ不使用</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-check2-all text-success me-1"></i>商用・個人完全無料</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>窓の杜 / Vector / Softpedia 掲載</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-github me-1"></i> 最新版をダウンロード（GitHub）
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>無料ダウンロード
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">※インストール不要・ポータブル・商用利用可能</p>
-                <a href="#how-to-use" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-question-circle me-1"></i>使い方・比較手順を見る ↓
+                <a href="#how-to-use" class="btn-v2-secondary">
+                    <i class="bi bi-question-circle"></i>使い方
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. ヒーロー ＋ 2タブ画面ショーケース ＋ 信頼バー -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">ACL Migration <span class="text-accent">Checker</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3"><span class="ib">ファイルサーバー移行時の</span><span class="ib">アクセス権（ACL）差異を高速・正確に自動検証する</span><span class="ib">ポータブルツール。</span></p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-usb-drive"></i>ポータブル・レジストリ不使用</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-arrow-left-right"></i>Workgroup / AD・オフライン比較</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>個人・商用とも完全無料</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>無料でダウンロード
+                    </a>
+                    <a href="#how-to-use" class="btn-v2-secondary">
+                        使い方・比較手順 <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">インストール不要・ランタイム不要（NativeAOT） ／ 外部通信ゼロ</p>
+            </div>
+
+            <!-- インタラクティブ 2タブ スクリーンショット -->
+            <div class="showcase-wrap">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-tree" data-bs-toggle="pill" data-bs-target="#pane-tree" type="button" role="tab" aria-controls="pane-tree" aria-selected="true">ツリー表示＆並列ACL比較</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-diff" data-bs-toggle="pill" data-bs-target="#pane-diff" type="button" role="tab" aria-controls="pane-diff" aria-selected="false">差分リスト＆CSV出力</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-tree" role="tabpanel" aria-labelledby="tab-tree">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/aclchecker-main.jpg" alt="ACL Migration Checker ツリー表示画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-diagram-3 me-2 text-secondary"></i>ツリー表示＆並列ACL詳細比較</h4>
+                            <p>左右同期ツリーで差分絞込や ◀/▶ ジャンプを行い、下部並列ペインで具体的な権限差異を確認。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-diff" role="tabpanel" aria-labelledby="tab-diff">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/aclchecker-compare.jpg" alt="ACL Migration Checker 差分リスト画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-list-check me-2 text-secondary"></i>差分リスト＆フィルタ・CSV出力</h4>
+                            <p>一致・不一致・欠損・追加の絞込、検索、フォルダを開く、Excel対応CSVエクスポートに対応。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 信頼バー -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured &amp; Verified</span>
+                <a href="https://www.softpedia.com/get/System/File-Management/ACL-Migration-Checker.shtml" target="_blank" rel="noopener noreferrer" class="trust-badge-link trust-badge-light">
+                    <img src="https://www.softpedia.com/_img/softpedia_100_clean.webp" alt="100% CLEAN Softpedia">
+                </a>
+                <a href="https://alternativeto.net/software/acl-migration-checker/about/" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/util/se524483.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2141531.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="窓の杜">
+                </a>
+                <a href="https://www.virustotal.com/gui/file/259c4969452a7a6a678503a4a6f70699fd3c760062c8086a830131b92e6d5944" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. コア特徴 Bentoグリッド -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title"><span class="ib">確実なデータ移行のための</span><span class="ib">高速・高精度ACL検証</span></h2>
+                    <p class="v2-section-desc"><span class="ib">Active Directory移行からSID引き継ぎ困難なWorkgroup環境まで、</span><span class="ib">権限の不一致や欠落を見逃さず検出します。</span></p>
+                </div>
 
-                <!-- 1. 製品説明 -->
-                <section class="mb-5">
-                    <h2 class="section-title">製品説明</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">「確実なデータ移行のための、高速・高精度アクセス権検証ツール。」</p>
-                    <p class="text-white-75 mb-4">ACL Migration Checkerは、ファイルサーバーやNAS、ストレージサーバーのデータ移行（マイグレーション）作業において、移行元と移行先のアクセス権（ACL）に差異や欠落がないかを高速かつ正確に検証する専用チェックツールです。Active Directory環境での移行はもちろん、SID（セキュリティ識別子）の移行が困難なWorkgroup環境での権限再設定チェックにも強力な威力を発揮します。</p>
-
-                    <!-- 特徴 4選グリッド -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-lightning-charge text-accent me-2"></i>高速スキャン＆スナップショット保存</h3>
-                            <p class="small text-white-75 mb-0">ローカルドライブや共有フォルダを最適モードで高速スキャンし、ヘッダーの4段階速度バッジで表示（管理者モードでのローカルNTFSスキャンで最速動作）。軽量な <code>.json.gz</code> 形式で保存しオフライン比較も可能です。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-arrow-left-right text-accent me-2"></i>ホスト名・構成変更にも強い差分比較</h3>
-                            <p class="small text-white-75 mb-0">サーバー名・IPアドレス・トップフォルダ名が異なっていても配下の構成とACL（拒否権限含む）を正確に検証。Workgroup環境の同名アカウント照合、260文字超パス、ジャンクションにも対応します。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-layout-split text-accent me-2"></i>3種類の画面ビュー＆並列ACL詳細</h3>
-                            <p class="small text-white-75 mb-0">左右同期「ツリー表示」（差分絞込・◀/▶ジャンプ）、「差分リスト」（状態フィルタ・検索）、「エラー一覧」を切り替え、画面下部の並列ペインで権限の違いを即座に精査できます。</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-palette text-accent me-2"></i>テーマ・日英ライブ切替＆CSV出力</h3>
-                            <p class="small text-white-75 mb-0">ヘッダーからライト／ダークテーマと日本語／英語表示を再起動なしで即時切替。比較結果やエラー一覧はExcelでそのまま開けるCSV形式で出力でき、監査エビデンス作成に最適です。</p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-lightning-charge"></i></div>
+                            <h3>高速スキャン＆スナップショット</h3>
+                            <p>4段階速度バッジで最適モードを可視化。軽量な <code>.json.gz</code> 保存でオフライン比較も可能です。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 2. 主な検証項目 -->
-                <section class="mb-5">
-                    <h2 class="section-title">主な検証項目</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-shield-lock text-accent me-2"></i>権限の不足・不一致</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-shield-exclamation text-accent me-2"></i>拒否（Deny）権限の差異</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-person-check text-accent me-2"></i>Workgroup / AD アカウント照合</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-folder-x text-accent me-2"></i>フォルダ・ファイルの欠損</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-folder-plus text-accent me-2"></i>移行先の追加・余剰項目</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-exclamation-triangle text-accent me-2"></i>アクセス拒否等のエラー記録</div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-arrow-left-right"></i></div>
+                            <h3>Workgroup＆AD 柔軟比較</h3>
+                            <p>ホスト名やルート名が変わっても拒否権限・260文字超パス・ジャンクション含め正確に検証。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 3. 主なユースケース -->
-                <section class="mb-5">
-                    <h2 class="section-title">主なユースケース</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-hdd-network text-accent me-2"></i>ファイルサーバー（NAS/Windows Server）移行完了後のACL完全性監査</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-people text-accent me-2"></i>Active Directoryドメイン移行・再編に伴う共有フォルダのアクセス権検証</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-arrow-repeat text-accent me-2"></i>Workgroup環境でSID引き継ぎができない場合の権限再設定ミス検知</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-journal-check text-accent me-2"></i>データ移行プロジェクトにおける監査提出用CSVエビデンスの作成</div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-layout-split"></i></div>
+                            <h3>3種類のビュー＆並列ACL詳細</h3>
+                            <p>同期ツリー・差分リスト・エラー一覧を切替し、下部並列ペインで具体的な権限差を精査。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 4. スクリーンショット -->
-                <section class="mb-5">
-                    <h2 class="section-title">スクリーンショット</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>画像をクリックすると拡大表示できます（矢印キーで前後の画像へ移動可能）。</p>
-
-                    <div class="row g-4">
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/aclchecker-main.jpg" alt="ACL Migration Checker ツリー表示画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>拡大表示
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-diagram-3 me-1"></i>ツリー表示 ＆ 並列ACL詳細比較</h4>
-                                <p class="text-white-50 small mb-0">左右同期ツリー上で「差分のみ絞込」や ◀/▶ ジャンプを行いながら、画面下部の並列ペインで具体的な権限差異を確認できます。</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/aclchecker-compare.jpg" alt="ACL Migration Checker 差分リスト画面" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>拡大表示
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-list-check me-1"></i>差分リスト ＆ フィルタ・CSV出力</h4>
-                                <p class="text-white-50 small mb-0">一致・不一致・欠損・追加での絞り込みやキーワード検索、パスコピー・フォルダを開く、Excel対応CSVエクスポートに対応します。</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-file-earmark-spreadsheet"></i></div>
+                            <h3>Excel対応CSV監査出力</h3>
+                            <p>比較結果やスキップされたエラー一覧をCSV出力し、移行案件のエビデンス提出にそのまま活用。</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 5. 使用方法 -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">使用方法</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold">移行元のスキャン・保存</h4>
-                                <p class="small mb-0 text-white-50">「1. 移行元データ (基準)」にフォルダや共有パス（\\server\share）を指定してスキャン。別環境へ持ち運ぶ場合は .json.gz 形式で保存します。</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold">移行先の指定と比較実行</h4>
-                                <p class="small mb-0 text-white-50">「2. 移行先データ (比較先)」に移行先パスまたは保存済み .json.gz ファイルを読み込み、「比較実行」をクリックします。</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold">差異確認とCSV出力</h4>
-                                <p class="small mb-0 text-white-50">ツリー表示・差分リスト・エラー一覧を切り替えて差異やスキップ項目を精査し、必要に応じてCSV形式でエクスポートします。</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-palette"></i></div>
+                            <h3>テーマ＆日英ライブ切替</h3>
+                            <p>ヘッダーからライト／ダークと日本語／英語を再起動なしで即時切替でき、現場でも快適。</p>
                         </div>
                     </div>
-                    <p class="small text-white-50 text-center mt-3 mb-0">
-                        <i class="bi bi-magic me-1 text-accent"></i> ネットワーク越しに両サーバーが直接疎通しなくても、スナップショット（.json.gz）を持ち運んでオフライン比較が可能です。
-                    </p>
-                </section>
 
-                <!-- 6. よくある質問 (FAQ) -->
-                <section class="mb-5">
-                    <h2 class="section-title">よくある質問 (FAQ)</h2>
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-usb-drive"></i></div>
+                            <h3>USBポータブル＆ゼロレジストリ</h3>
+                            <p>ランタイム・インストール不要。標準ユーザー起動＆必要時のみヘッダーから管理者昇格。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. 使い方（3ステップ） -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">使い方（3ステップ）</h2>
+                    <p class="v2-section-desc"><span class="ib">直接通信できない隔離サーバー間でも、</span><span class="ib"><code>.json.gz</code> スナップショットでオフライン比較できます。</span></p>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">移行元のスキャン・保存</h3>
+                            <p class="small text-white-50 mb-0">フォルダや共有パス（<code>\\server\share</code>）を指定してスキャン。持ち運ぶ場合は <code>.json.gz</code> 形式で保存。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">移行先の指定と比較実行</h3>
+                            <p class="small text-white-50 mb-0">比較先パスまたは保存済み <code>.json.gz</code> ファイルを読み込み、「比較実行」をクリックします。</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">差異確認とCSV出力</h3>
+                            <p class="small text-white-50 mb-0">ツリー・差分リスト・エラー一覧で差異を精査し、必要に応じてExcel対応CSVへエクスポート。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. 完全無料ダウンロードCTA（パターンC） -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="free-cta-card">
+                    <div>
+                        <span class="free-cta-badge mb-2">FREE</span>
+                        <h2 class="h4 fw-bold text-white mb-1"><span class="ib">SIer案件・社内更改でも</span><span class="ib">完全無料で利用可能</span></h2>
+                        <p class="small text-white-50 mb-0">インストール不要・二次配布禁止。GitHub Releases から最新版をすぐ取得できます。</p>
+                    </div>
+                    <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>GitHubから無料ダウンロード
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 5. コンパクト下部エリア（動作環境 + FAQ + 更新履歴） -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <!-- 動作環境 -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">動作環境</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item">
+                            <div class="spec-label">OS</div>
+                            <div class="spec-value">Windows 10 / 11 (x64)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Server</div>
+                            <div class="spec-value">Windows Server<br><span class="small fw-normal text-white-50">2016 - 2025 (x64)</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Runtime</div>
+                            <div class="spec-value">不要<br><span class="small fw-normal text-white-50">NativeAOT 自己完結型</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">配布・携帯時の注意</div>
+                            <div class="spec-value small fw-normal text-white-75">同梱DLL（<code>av_libglesv2.dll</code> / <code>libHarfBuzzSharp.dll</code> / <code>libSkiaSharp.dll</code>）と同じフォルダのまま配置</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- よくある質問 (FAQ) -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">よくある質問 (FAQ)</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading1">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>移行元と移行先のサーバーが直接通信できない環境でも比較できますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                    移行元と移行先のサーバーが直接通信できない環境でも比較できますか？
                                 </button>
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     はい、可能です。本ツールは「スキャン結果の保存」と「2つのデータの比較」が完全に分離されています。移行元サーバーで保存したスキャンデータ（<code>.json.gz</code>）をUSBメモリ等で移行先や管理用PCにコピーするだけで、完全にオフラインで比較検証が行えます。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading2">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>商用利用や企業内での利用は無料ですか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                    商用利用や企業内での利用は無料ですか？
                                 </button>
                             </h3>
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     はい、個人利用・法人利用を問わず完全無料でご利用いただけます。SIer様のデータ移行案件や社内ファイルサーバー更改プロジェクトでも自由にご活用いただけます。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading3">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>大容量ストレージや数万ファイルでも高速に動作しますか？標準ユーザーのまま使えますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                    大容量ストレージや数万ファイルでも高速に動作しますか？標準ユーザーのまま使えますか？
                                 </button>
                             </h3>
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     はい。v26.11.23.0 でスキャン・比較エンジンを全面刷新し、ローカルドライブ・共有フォルダともに大幅に高速化しました。通常は標準ユーザーで起動し、必要な場合のみヘッダーの「管理者として再起動」ボタンからパスと言語を引き継いで昇格できます（管理者モードでローカル NTFS ドライブをスキャンすると最速モードが自動有効になります）。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading4">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>旧版（v26.7.31.2）で保存した .json.gz ファイルは読み込めますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                    旧版（v26.7.31.2）で保存した .json.gz ファイルは読み込めますか？
                                 </button>
                             </h3>
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     いいえ、v26.11.23.0 以降の <code>.json.gz</code> 保存形式は全面刷新されたため、旧版（<code>26.7.31.2</code>）で作成したファイルとは互換性がありません（旧ファイルを開いた場合はエラー表示で安全に拒否されます）。必ず v26.11.23.0 以降で再スキャンしてください。
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading5">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>起動時に Windows SmartScreen の警告が出た場合は安全ですか？実行ファイル単体で移動できますか？
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                    起動時に Windows SmartScreen の警告が出た場合は安全ですか？実行ファイル単体で移動できますか？
                                 </button>
                             </h3>
                             <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    はい、安全です。高額なEVコードサイン証明書を保持していないため初回起動時に SmartScreen の警告が表示される場合がありますが、画面上の<strong>「詳細情報」→「実行」</strong>で起動できます。本ソフトは外部へ一切通信を行わず、VirusTotal でも検知数ゼロ（0/66）が確認されています（<a href="https://www.virustotal.com/gui/file/259c4969452a7a6a678503a4a6f70699fd3c760062c8086a830131b92e6d5944" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">スキャンレポートを見る (0/66)</a>）。<br>
+                                <div class="accordion-body">
+                                    はい、安全です。高額なEVコードサイン証明書を保持していないため初回起動時に SmartScreen の警告が表示される場合がありますが、画面上の<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます。本ソフトは外部へ一切通信を行わず、VirusTotal でも検知数ゼロ（0/66）が確認されています（<a href="https://www.virustotal.com/gui/file/259c4969452a7a6a678503a4a6f70699fd3c760062c8086a830131b92e6d5944" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">スキャンレポートを見る (0/66)</a>）。<br>
                                     なお、ポータブル利用時は <code>AclMigrationChecker.exe</code> 単体ではなく、同梱の DLL（<code>av_libglesv2.dll</code> / <code>libHarfBuzzSharp.dll</code> / <code>libSkiaSharp.dll</code>）と同じフォルダに配置したままコピーしてください。
                                 </div>
                             </div>
                         </div>
 
                     </div>
-                </section>
+                </div>
 
-                <!-- 7. ボトムCTAカード -->
-                <section class="mb-5">
-                    <div class="card-custom text-center p-4 border-accent bg-accent-soft">
-                        <h2 class="h4 fw-bold text-white mb-2">ファイルサーバー移行のアクセス権差異を確実にチェック</h2>
-                        <p class="small text-white-50 mb-4">インストール不要・完全無料。GitHubから今すぐダウンロードしてご利用いただけます。</p>
-                        <div class="d-flex justify-content-center gap-3 flex-wrap">
-                            <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> 最新版をダウンロード（GitHub）
-                            </a>
+                <!-- 更新履歴（最新1件 ＋ 過去履歴折りたたみ） -->
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">更新履歴</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.23.0</span>
+                            <span class="text-white-50 small">2026.11.23</span>
                         </div>
-                    </div>
-                </section>
+                        <p class="small text-white-75 mb-2">
+                            スキャン・比較エンジン全面刷新による大幅高速化、4段階速度バッジ、Workgroup・拒否権限・260文字超パス・ジャンクション検証強化、ライト／ダーク・日英ライブ切替・エラー一覧・CSV出力を追加。<strong class="text-warning">※ <code>.json.gz</code> 形式は旧版 <code>26.7.31.2</code> と非互換。</strong>
+                        </p>
 
-                <!-- 8. 更新履歴 -->
-                <section class="mb-5">
-                    <h2 class="section-title">更新履歴</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.11.23.0</span> <span class="text-white-50 small">2026.11.23</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <ul class="mb-0 ps-3">
-                                        <li>スキャン・比較処理を全面刷新し大幅に高速化（管理者モード時のローカル NTFS 高速スキャンに対応）</li>
-                                        <li>ヘッダーに 4 段階の速度インジケーター付きエンジンバッジ（超高速 / 高速 / 中速 / 低速）を追加</li>
-                                        <li>Workgroup 環境やサーバー名・トップフォルダ名が異なる環境での比較精度を強化（拒否権限・260文字超パス・ジャンクション等に対応）</li>
-                                        <li>UI を刷新（ライト／ダークテーマ切替、日英リアルタイム切替、エラー一覧画面、標準ユーザー起動＋「管理者として再起動」を追加）</li>
-                                        <li>ツリー表示での「差分のみ絞込」「フォルダのみ」・◀/▶ ジャンプ・フォルダを開く・右クリックメニュー、Excel 対応 CSV 出力を追加</li>
-                                        <li><strong class="text-warning">【重要】</strong><code>.json.gz</code> の保存形式を刷新（旧版 <code>26.7.31.2</code> で保存したファイルとは非互換）</li>
-                                    </ul>
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（1件）
+                                    </button>
                                 </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.7.31.2</span> <span class="text-white-50 small">2026.07.31</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    初版公開（ローンチ）。ACL情報の取得・保存、移行前後の差分比較、CSVエクスポート機能を実装。
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-            </div>
-
-            <!-- 右カラム：サイドバー -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- ダウンロードカード -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <div class="mb-4 p-3 border border-accent rounded text-center">
-                            <p class="small text-white-50 mb-1">Standard Edition</p>
-                            <p class="h3 fw-bold mb-2">FREE</p>
-                            <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> GitHub で取得
-                            </a>
-                        </div>
-
-                        <div class="small text-white-50 mb-4">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> フリーウェア（個人・法人無料）</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> 二次配布禁止</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> 商用・非商用問わず完全無料</p>
-                        </div>
-
-                        <!-- 信頼の外部評価・掲載実績 -->
-                        <div class="border-top border-secondary pt-4 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">信頼の外部評価・掲載実績</p>
-                            <div class="badge-row">
-                                <div class="badge-item badge-bg-white">
-                                    <a href="https://www.softpedia.com/get/System/File-Management/ACL-Migration-Checker.shtml" target="_blank" rel="noopener">
-                                        <img src="https://www.softpedia.com/_img/softpedia_100_clean.webp" alt="100% CLEAN Softpedia">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://alternativeto.net/software/acl-migration-checker/about/" target="_blank" rel="noopener">
-                                        <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se524483.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2141531.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="窓の杜">
-                                    </a>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.7.31.2</span> <span class="text-white-50 small">2026.07.31</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    初版公開（ローンチ）。ACL情報の取得・保存、移行前後の差分比較、CSVエクスポート機能を実装。
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
-                    <!-- 動作環境スペックカード -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-4 text-accent">動作環境</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 / 11 (x64)</td></tr>
-                                <tr><th>Server</th><td>Windows Server 2016 - 2025 (x64)</td></tr>
-                                <tr><th>Runtime</th><td>不要 (NativeAOT 自己完結型)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> インストール不要・レジストリ不使用。同梱DLL（<code>av_libglesv2.dll</code> / <code>libHarfBuzzSharp.dll</code> / <code>libSkiaSharp.dll</code>）と同じフォルダのままUSB等で持ち運べます。
-                        </p>
-                    </div>
-
-                    <!-- ※サイドバー末尾の法的リンク（利用規約等）は common.js により自動生成されます -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

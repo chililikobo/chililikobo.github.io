@@ -7,25 +7,24 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-4B8PSQRQ7X');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ohnuki-san Dashboard | chilili kobo - Visual IT Asset Management</title>
-    <meta name="description" content="Visualize collected system reports. Ohnuki-san Dashboard is a visual analytics and IT asset management utility by chilili kobo.">
+    <title>Ohnuki-san Dashboard (Consolidated into Ohnuki-san Hub) | chilili kobo</title>
+    <meta name="description" content="Ohnuki-san Dashboard's aggregation and charting features are now built directly into the unified Ohnuki-san Hub.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="chilili kobo">
-    <meta property="og:title" content="Ohnuki-san Dashboard | chilili kobo - Visual IT Asset Management">
-    <meta property="og:description" content="Visualize system information with intuitive charts and tree views.">
+    <meta property="og:title" content="Ohnuki-san Dashboard (Consolidated into Ohnuki-san Hub) | chilili kobo">
+    <meta property="og:description" content="Ohnuki-san Dashboard's aggregation and charting features are now built directly into Ohnuki-san Hub.">
     <meta property="og:url" content="https://chililikobo.github.io/en/ohnuki-san-dashboard.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-ohnuki-san-dashboard-en.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ohnuki-san Dashboard | chilili kobo - Visual IT Asset Management">
-    <meta name="twitter:description" content="Visualize system information with intuitive charts and tree views.">
+    <meta name="twitter:title" content="Ohnuki-san Dashboard (Consolidated into Ohnuki-san Hub) | chilili kobo">
+    <meta name="twitter:description" content="Ohnuki-san Dashboard's aggregation and charting features are now built directly into Ohnuki-san Hub.">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-ohnuki-san-dashboard-en.png">
     <meta name="twitter:site" content="@chililikobo">
 
@@ -42,357 +41,119 @@
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/ohnuki-san-dashboard-icon256.png" alt="Ohnuki-san Dashboard" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Ohnuki-san <span class="text-accent">Dashboard</span></h1>
+    <!-- 1. Migration Hero -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+            <div class="mb-3">
+                <span class="badge-pro">Consolidated into Ohnuki-san Hub</span>
             </div>
 
-            <p class="lead text-white-50 mb-3">Transform data from collection to insights. Visual analytics utility for IT asset management.</p>
-
-            <!-- Feature Pills -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 Ready</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-pie-chart text-accent me-1"></i>Interactive Charts & Tree Views</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-shield-check text-success me-1"></i>100% Local & Free</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>Featured on Softpedia</span>
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/ohnuki-san-dashboard-icon256.png" alt="Ohnuki-san Dashboard" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Ohnuki-san <span class="text-accent">Dashboard</span></h1>
             </div>
 
-            <div class="d-inline-block">
-                <a href="/en/ohnuki-san-hub.html" class="buy-button mb-2">
-                    <i class="bi bi-stars me-1"></i> Get Ohnuki-san Hub (Unified)
-                </a>
-                <p class="small text-white-50 mt-1 mb-2">*Dashboard analytics are now built directly into Ohnuki-san Hub (Free plan available)</p>
-                <a href="#how-to-use" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-question-circle me-1"></i>Legacy Usage & Overview ↓
-                </a>
+            <p class="hero-v2-lead mb-4">Ohnuki-san Lite, Plus, and Dashboard are now unified into a single app: <strong>Ohnuki-san Hub</strong>.</p>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="/en/ohnuki-san-hub.html" class="btn-v2-primary">
+                        <i class="bi bi-arrow-right-circle"></i>Go to Ohnuki-san Hub
+                    </a>
+                    <a href="/en/ohnuki-san-hub.html#pro-plans" class="btn-v2-secondary">
+                        Compare Free &amp; Pro Plans
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">Multi-PC aggregation and visualization are now built right into Ohnuki-san Hub (no separate viewer needed)</p>
             </div>
         </div>
     </header>
 
-    <!-- Integration Notice Banner for Ohnuki-san Hub -->
-    <div class="container mb-4">
-        <div class="card-custom border-accent bg-accent-soft p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-0">
-            <div>
-                <div class="d-flex align-items-center gap-2 mb-1">
-                    <span class="badge bg-danger">NEW UNIFIED EDITION</span>
-                    <strong class="text-white">The Ohnuki-san series is now unified into "Ohnuki-san Hub"</strong>
+    <main>
+        <!-- 2. Evolution 3-Card Grid -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Migration Guide</div>
+                    <h2 class="v2-section-title">From 3 legacy tools to Ohnuki-san Hub</h2>
                 </div>
-                <p class="small text-white-75 mb-0">
-                    Lite (now Free), Plus (now Pro), and Dashboard have been consolidated into <strong>Ohnuki-san Hub</strong>. Please use Ohnuki-san Hub for new deployments (note: legacy Lite / Plus files are not compatible with Hub).
-                </p>
-            </div>
-            <a href="/en/ohnuki-san-hub.html" class="buy-button text-nowrap flex-shrink-0">
-                <i class="bi bi-arrow-right-circle me-1"></i> Go to Ohnuki-san Hub
-            </a>
-        </div>
-    </div>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
-
-                <!-- Prerequisite Callout -->
-                <section class="mb-5">
-                    <div class="card-custom border-accent bg-accent-soft p-4">
-                        <h2 class="h5 fw-bold text-accent mb-2">
-                            <i class="bi bi-info-circle-fill me-2"></i>Ohnuki-san Lite or Ohnuki-san Plus is Required
-                        </h2>
-                        <p class="small text-white-75 mb-0">
-                            Ohnuki-san Dashboard is a dedicated visual analyzer designed to ingest and parse report folders exported by <strong>Ohnuki-san Lite or Ohnuki-san Plus</strong>. Because this dashboard does not extract device information directly on its own, please generate your diagnosis reports with either tool first.
-                        </p>
-                        <div class="mt-3 pt-3 border-top border-secondary d-flex gap-2 flex-wrap">
-                            <a href="/en/ohnuki-san-plus.html" class="btn btn-sm btn-outline-danger fw-bold">
-                                <i class="bi bi-stars me-1"></i> Ohnuki-san Plus (Recommended Pro)
-                            </a>
-                            <a href="/en/ohnuki-san-lite.html" class="btn btn-sm btn-outline-secondary text-white fw-bold">
-                                <i class="bi bi-box-seam me-1"></i> Ohnuki-san Lite (Free)
-                            </a>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-box-seam"></i></div>
+                            <h3>Lite → Hub Free</h3>
+                            <p>Basic PC specs and offline HTML report generation continue in the free plan with no registration.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 1. Product Description -->
-                <section class="mb-5">
-                    <h2 class="section-title">Product Description</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">"Turning massive reports into instant graphical insights."</p>
-                    <p class="text-white-75 mb-4">Ohnuki-san Dashboard aggregates diagnostic reports collected across multiple workstations, offering an intuitive birds-eye view of your IT fleet's hardware configurations and OS distribution. Simply select a folder containing diagnostic reports, and Dashboard automatically analyzes and graphs version proportions, CPU/RAM configurations, and installed applications.</p>
-
-                    <!-- Feature Grid -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-pie-chart text-accent me-2"></i>Intuitive Visual Insights</h3>
-                            <p class="small text-white-75 mb-0">Understand hardware distributions and OS build breakdowns at a glance with interactive pie charts and tree views.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-folder-check text-accent me-2"></i>Batch Folder Ingestion</h3>
-                            <p class="small text-white-75 mb-0">Select any directory containing multiple reports to process, aggregate, and visualize everything in one step.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-shield-lock text-accent me-2"></i>100% Local & Secure</h3>
-                            <p class="small text-white-75 mb-0">Zero cloud upload or external network dependencies. All data aggregation is performed entirely locally on your machine.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-lightning text-accent me-2"></i>Lightweight & Portable</h3>
-                            <p class="small text-white-75 mb-0">No complex database setups, Docker containers, or web servers required. Runs instantly from a single standalone binary.</p>
+                    <div class="col-md-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-stars"></i></div>
+                            <h3>Plus → Hub Pro</h3>
+                            <p>Deep HW/OS/AD/PnP audits and 30-day offline slave mode, backed by a 24-hour free trial.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 2. Visualized Metrics -->
-                <section class="mb-5">
-                    <h2 class="section-title">Key Visualized Metrics</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-windows text-accent me-2"></i>OS Version & Build Breakdown</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-memory text-accent me-2"></i>RAM Capacity Distribution</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-cpu text-accent me-2"></i>CPU Models & Generation Ratios</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-box-seam text-accent me-2"></i>Core Software Adoption</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-shield-check text-accent me-2"></i>Windows Defender Status</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-hdd text-accent me-2"></i>Storage Free Space Trends</div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 3. Primary Use Cases -->
-                <section class="mb-5">
-                    <h2 class="section-title">Primary Use Cases</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-check-all text-accent me-2"></i>Auditing newly kitted batch PC deployments across multiple locations</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-diagram-3 text-accent me-2"></i>Planning fiscal year hardware refreshes and aggregating fleet capacity</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-exclamation-triangle text-accent me-2"></i>Detecting end-of-life OS builds or memory-constrained PCs needing upgrades</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-file-earmark-bar-graph text-accent me-2"></i>Generating executive-level IT infrastructure overview summaries</div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 4. Screenshots -->
-                <section class="mb-5">
-                    <h2 class="section-title">Screenshots</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>Click any image to enlarge.</p>
-
-                    <div class="row g-4">
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/dashboard-main.png" alt="Main Dashboard Screen" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
+                    <div class="col-md-4">
+                        <div class="bento-card" style="border-color: rgba(192, 50, 33, 0.45);">
+                            <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                                <div class="bento-icon mb-0"><i class="bi bi-pie-chart"></i></div>
+                                <span class="badge-pro">Current Page</span>
                             </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-speedometer2 me-1"></i>Main Dashboard</h4>
-                                <p class="text-white-50 small mb-0">Visually verify aggregated statuses and device distributions via intuitive graphs.</p>
-                            </div>
+                            <h3>Dashboard → Built-in Console</h3>
+                            <p>Multi-PC aggregation, charts, and Excel/CSV exports are now built directly into Ohnuki-san Hub.</p>
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <!-- 5. How to Use -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">How to Use</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold">Prepare Data</h4>
-                                <p class="small mb-0 text-white-50">Generate reports across target PCs using Ohnuki-san Lite or Plus.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold">Select Folder</h4>
-                                <p class="small mb-0 text-white-50">Launch Dashboard and point it to the folder containing the reports.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold">Visual Analysis</h4>
-                                <p class="small mb-0 text-white-50">Review automated charts and tree breakdowns to grasp system health.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="small text-white-50 text-center mt-3 mb-0">
-                        <i class="bi bi-magic me-1 text-accent"></i> Zero servers or SQL databases required. Just point to a folder and get instant insights.
-                    </p>
-                </section>
-
-                <!-- 6. FAQ -->
-                <section class="mb-5">
-                    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
-
-                        <div class="accordion-item bg-transparent border-secondary">
-                            <h3 class="accordion-header" id="faqHeading1">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Can Ohnuki-san Dashboard collect PC specs by itself?
-                                </button>
-                            </h3>
-                            <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    No. Ohnuki-san Dashboard is a visualization viewer. To collect PC hardware, serials, and system configuration data, please use Ohnuki-san Lite (Free) or Ohnuki-san Plus on target computers.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item bg-transparent border-secondary">
-                            <h3 class="accordion-header" id="faqHeading2">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Is it free for commercial and enterprise use?
-                                </button>
-                            </h3>
-                            <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    Yes, Ohnuki-san Dashboard is completely free for both commercial and personal use. Feel free to use it for company asset registers and staging audits.
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="accordion-item bg-transparent border-secondary">
-                            <h3 class="accordion-header" id="faqHeading3">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Is data uploaded to the internet or external servers?
-                                </button>
-                            </h3>
-                            <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    No. All report parsing and chart rendering happen completely offline on your local computer. No hardware serials or configuration data are ever transmitted externally.
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </section>
-
-                <!-- 7. Bottom CTA -->
-                <section class="mb-5">
-                    <div class="card-custom text-center p-4 border-accent bg-accent-soft">
-                        <h2 class="h4 fw-bold text-white mb-2">All-in-One Harvesting & Analytics: Ohnuki-san Hub</h2>
-                        <p class="small text-white-50 mb-4">Zero installation, free plan included. Collect inventory reports and visualize fleet charts in one unified app.</p>
-                        <div class="d-flex justify-content-center gap-3 flex-wrap">
-                            <a href="/en/ohnuki-san-hub.html" class="buy-button">
-                                <i class="bi bi-stars me-1"></i> Explore Ohnuki-san Hub
-                            </a>
-                            <a href="/en/ohnuki-san-hub.html#pro-plans" class="btn btn-outline-danger fw-bold d-inline-flex align-items-center justify-content-center px-4 py-2">
-                                <i class="bi bi-lightning-charge me-2"></i> View Hub Free / Pro Plans
-                            </a>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- 8. Changelog -->
-                <section class="mb-5">
-                    <h2 class="section-title">Changelog</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.4.18.0</span> <span class="text-white-50 small">2026.04.18</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Initial release of Ohnuki-san Dashboard. Supports batch folder parsing and interactive visual charts.
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-            </div>
-
-            <!-- Right Column Sidebar -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- Download Card -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <div class="mb-4 p-3 border border-accent rounded text-center bg-accent-soft">
-                            <p class="small text-white-50 mb-1">Unified Free Plan</p>
-                            <p class="h4 fw-bold mb-2">Ohnuki-san Hub</p>
-                            <div class="d-grid gap-2">
-                                <a href="/en/ohnuki-san-hub.html" class="buy-button">
-                                    <i class="bi bi-stars me-1"></i> Go to Hub Page
-                                </a>
-                                <a href="https://github.com/chililikobo/OhnukisanHub/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary text-white btn-sm fw-bold">
-                                    <i class="bi bi-github me-1"></i> Get Hub on GitHub
-                                </a>
-                            </div>
-                        </div>
-                        <div class="small text-white-50 mb-3">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> No registration required</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Zero advertisements</p>
-                            <p class="mb-2"><i class="bi bi-check2-circle me-1 text-accent"></i> Free plan is 100% free for personal & commercial use</p>
-                            <p class="mb-0" style="font-size: 0.78rem;">
-                                *Downloads of the standalone legacy Dashboard have ended. Please use Ohnuki-san Hub instead.
-                            </p>
-                        </div>
-
-                        <!-- External Badges -->
-                        <div class="border-top border-secondary pt-4 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">Trusted & Featured On</p>
-                            <div class="badge-row">
-                                <div class="badge-item badge-bg-white">
-                                    <a href="https://www.softpedia.com/get/PORTABLE-SOFTWARE/System/Ohnuki-san-Dashboard.shtml" target="_blank" rel="noopener">
-                                        <img src="https://www.softpedia.com/_img/softpedia_100_free.webp" alt="100% FREE Softpedia">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://alternativeto.net/software/ohnuki-san-dashboard/about/" target="_blank" rel="noopener">
-                                        <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se528837.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Unified Edition Guide -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">All-in-One Harvesting & Charts</h3>
-                        <p class="small text-white-50 mb-3">With Ohnuki-san Hub, you no longer need separate tools for scanning and visualization.</p>
-                        <div class="d-grid gap-2">
-                            <a href="/en/ohnuki-san-hub.html" class="btn btn-outline-danger btn-sm fw-bold">
-                                <i class="bi bi-stars me-1"></i> Explore Ohnuki-san Hub
-                            </a>
-                            <a href="/en/ohnuki-san-hub.html#pro-plans" class="btn btn-outline-secondary text-white btn-sm fw-bold">
-                                <i class="bi bi-tag me-1"></i> Compare Free vs. Pro Plans
-                            </a>
-                        </div>
-                    </div>
-
-                    <!-- System Requirements -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-4 text-accent">Requirements</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 / 11</td></tr>
-                                <tr><th>Arch</th><td>64-bit (x64)</td></tr>
-                                <tr><th>Runtime</th><td>None required (Standalone)</td></tr>
-                                <tr><th>Input</th><td>Lite / Plus Report Folder</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> Portable. Runs as a single executable without installation.
-                        </p>
-                    </div>
-
-                    <!-- Legal links (Terms of Service, etc.) at the bottom of the sidebar are automatically generated by common.js -->
-
+                <!-- 3. Incompatibility Note -->
+                <div class="pricing-reassurance mt-4">
+                    <span><i class="bi bi-info-circle"></i>Legacy Lite / Plus output files are not compatible with Ohnuki-san Hub. Please use Hub for all new audits.</span>
                 </div>
             </div>
-        </div>
-    </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. Minimal FAQ (2 items) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <h2 class="h5 fw-bold text-white mb-3">Migration FAQ</h2>
+                <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading1">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                Can Ohnuki-san Hub import legacy Lite / Plus report files?
+                            </button>
+                        </h3>
+                        <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                No. Because the report format was redesigned, legacy files are not compatible. Please re-collect inventory data using a collector generated by Ohnuki-san Hub.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                Is it still free? What happened to Plus and Dashboard features?
+                            </button>
+                        </h3>
+                        <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes. Ohnuki-san Hub includes a Free plan for Lite users, a 24-hour free trial and Pro plans for Plus-level audits, and built-in multi-PC aggregation replacing the standalone Dashboard app.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

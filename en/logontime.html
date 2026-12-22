@@ -7,24 +7,23 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-4B8PSQRQ7X');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LogonTime | chilili kobo - Windows Logon Log Analyzer</title>
-    <meta name="description" content="Analyzes Windows event logs to calculate and display user logon/logoff durations. An ultra-fast, lightweight command-line tool perfect for timecard support and working hour evidence.">
+    <title>LogonTime - Windows Event Log Sign-In Duration Analyzer CLI | chilili kobo</title>
+    <meta name="description" content="Analyzes Windows event logs to calculate and display user logon/logoff durations. An ultra-fast Native AOT CLI tool with CSV/JSON export for timesheet support and working hour evidence.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="chilili kobo">
-    <meta property="og:title" content="LogonTime | chilili kobo - Logon Log Analyzer">
+    <meta property="og:title" content="LogonTime - Windows Event Log Sign-In Duration Analyzer CLI | chilili kobo">
     <meta property="og:description" content="Instantly analyze event logs. An ultra-fast command-line tool that runs with zero external runtime dependencies.">
     <meta property="og:url" content="https://chililikobo.github.io/en/logontime.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-logontime-en.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="LogonTime | chilili kobo - Logon Log Analyzer">
+    <meta name="twitter:title" content="LogonTime - Windows Event Log Sign-In Duration Analyzer CLI | chilili kobo">
     <meta name="twitter:description" content="Analyzes Windows event logs to automatically calculate PC usage duration. Ideal for assisting with timecard data entry.">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-logontime-en.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -41,340 +40,441 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LogonTime",
+          "operatingSystem": "Windows 10 (1607+), Windows 11, Windows Server 2012+ (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.6.13.0",
+          "inLanguage": "en",
+          "description": "Ultra-fast command-line tool that parses Windows System event logs to extract user logon/logoff times and calculate total active duration.",
+          "featureList": [
+            "Flexible day range argument (defaults to the past 30 days)",
+            "Color-coded console output plus --csv and --json export flags",
+            "Automatic English and Japanese locale switching (i18n)",
+            "Runs with standard user privileges—no admin elevation required",
+            "Single standalone .NET 10 Native AOT executable with zero registry footprint"
+          ],
+          "url": "https://chililikobo.github.io/en/logontime.html",
+          "downloadUrl": "https://github.com/chililikobo/LogonTime/releases/latest",
+          "image": "https://chililikobo.github.io/img/logontime-main-en.png",
+          "author": {
+            "@type": "Organization",
+            "name": "chilili kobo",
+            "url": "https://chililikobo.github.io/en/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "100% freeware for personal and commercial use."
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are administrator privileges (UAC elevation) required?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. In standard Windows client editions, regular standard user permissions can read the System event log entries needed to extract your own logon history."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I integrate this with corporate attendance systems?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Using LogonTime.exe --csv > attendance.csv lets you redirect output directly to a CSV file for Excel parsing or integration with corporate timekeeping systems."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is it free for commercial and enterprise use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, LogonTime is completely free for both commercial and personal use."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/logontime-icon256.png" alt="LogonTime" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">Logon<span class="text-accent">Time</span></h1>
+    <!-- Slim Sticky CTA Bar -->
+    <div class="sticky-cta-bar" aria-label="Quick actions">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/logontime-icon256.png" alt="LogonTime" class="sticky-cta-icon">
+                <span class="sticky-cta-title">LogonTime</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">Instantly analyze event logs. An ultra-fast command-line tool to automatically calculate PC active duration.</p>
-
-            <!-- Feature Pills -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 / Server</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-lightning-charge text-accent me-1"></i>.NET 10 Native AOT (Ultra-Fast)</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>Portable & No Registry Footprint</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-check2-all text-success me-1"></i>100% Free (Personal & Commercial)</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-github me-1"></i> Download Free on GitHub
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>Free Download
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">*No installation required. Runs as a standalone app.</p>
-                <a href="#how-to-use" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-terminal me-1"></i>Command Arguments & Usage Guide ↓
+                <a href="#how-to-use" class="btn-v2-secondary">
+                    <i class="bi bi-terminal"></i>Usage
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Hero + 2-Tab Showcase + Trust Bar -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/logontime-icon256.png" alt="LogonTime" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">Logon<span class="text-accent">Time</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3">Instantly analyze Windows event logs and calculate PC active duration from the command line.</p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-lightning-charge"></i>.NET 10 Native AOT</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-usb-drive"></i>Single EXE · Zero Registry</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>100% Free</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download Free on GitHub
+                    </a>
+                    <a href="#how-to-use" class="btn-v2-secondary">
+                        Command Usage <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">No installation or admin rights needed · CSV &amp; JSON export</p>
+            </div>
+
+            <!-- Interactive 2-Tab Showcase -->
+            <div class="showcase-wrap">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-output" data-bs-toggle="pill" data-bs-target="#pane-output" type="button" role="tab" aria-controls="pane-output" aria-selected="true">Console Output</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-help" data-bs-toggle="pill" data-bs-target="#pane-help" type="button" role="tab" aria-controls="pane-help" aria-selected="false">CLI Help (--help)</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-output" role="tabpanel" aria-labelledby="tab-output">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/logontime-main-en.png" alt="LogonTime Console Output" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-terminal-fill me-2 text-secondary"></i>Execution Result (Standard Output)</h4>
+                            <p>Logon/logoff actions and calculated durations are color-coded for quick review.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-help" role="tabpanel" aria-labelledby="tab-help">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/logontime-help-en.png" alt="LogonTime Help Screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-question-circle-fill me-2 text-secondary"></i>Help Screen (--help)</h4>
+                            <p>Lists all available arguments and options including CSV and JSON export flags.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured On</span>
+                <a href="https://www.softpedia.com/get/System/System-Info/LogonTime.shtml" target="_blank" rel="noopener noreferrer" class="trust-badge-link trust-badge-light">
+                    <img src="https://www.softpedia.com/_img/softpedia_100_free.webp" alt="100% FREE Softpedia">
+                </a>
+                <a href="https://alternativeto.net/software/logontime/about/" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/util/se524450.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2117287.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="MadonoMori">
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. Core Features Bento Grid -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title">Turn hidden logs into reliable evidence</h2>
+                    <p class="v2-section-desc">Accurate, objective records for daily timesheet checks or remote work audit trails.</p>
+                </div>
 
-                <!-- 1. Product Description -->
-                <section class="mb-5">
-                    <h2 class="section-title">Product Overview</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">"Turn hidden logs into reliable evidence."</p>
-                    <p class="text-white-75 mb-4">LogonTime is an ultra-fast, lightweight command-line tool that parses Windows "System" event logs to extract user logon/logoff times and automatically calculate total active duration. It serves as an accurate, objective record for daily timesheet verification or remote work audit trails.</p>
-
-                    <!-- Feature Grid -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-calendar-range text-accent me-2"></i>Flexible Time Range</h3>
-                            <p class="small text-white-75 mb-0">Specify how many days of logs to inspect using command arguments (defaults to the past 30 days).</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-file-earmark-code text-accent me-2"></i>CSV & JSON Export</h3>
-                            <p class="small text-white-75 mb-0">Beyond standard color-coded console output, easily export data via <code>--csv</code> or <code>--json</code> for script automation.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-translate text-accent me-2"></i>Multilingual Support (i18n)</h3>
-                            <p class="small text-white-75 mb-0">Automatically switches output messages between English and Japanese according to your system locale.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-lightning text-accent me-2"></i>.NET 10 Native AOT</h3>
-                            <p class="small text-white-75 mb-0">Zero .NET runtime installation required. Operating as a single standalone executable with near-instant execution.</p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-calendar-range"></i></div>
+                            <h3>Flexible Time Range</h3>
+                            <p>Specify how many days of logs to inspect via arguments (defaults to the past 30 days).</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 2. Analyzed Metrics -->
-                <section class="mb-5">
-                    <h2 class="section-title">Analyzed Metrics & Capabilities</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-box-arrow-in-right text-accent me-2"></i>Logon Start Times</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-box-arrow-right text-accent me-2"></i>Logoff / Shutdown Times</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-clock-history text-accent me-2"></i>Active Session Duration</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-person text-accent me-2"></i>Logged-in Username</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-calendar3 text-accent me-2"></i>Daily Log Aggregation</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-file-earmark-spreadsheet text-accent me-2"></i>CSV / JSON Data Output</div>
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-file-earmark-code"></i></div>
+                            <h3>CSV &amp; JSON Export</h3>
+                            <p>Color-coded console output plus <code>--csv</code> and <code>--json</code> export for spreadsheets and scripts.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 3. Primary Use Cases -->
-                <section class="mb-5">
-                    <h2 class="section-title">Primary Use Cases</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-laptop text-accent me-2"></i>Objective working hours evidence during remote work and telecommuting</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-pencil-square text-accent me-2"></i>Verifying boot and shutdown times when filling monthly timesheets or correcting timecards</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-terminal text-accent me-2"></i>Automating monthly attendance log collection to CSV via PowerShell scheduled tasks</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-shield-lock text-accent me-2"></i>Auditing unexpected after-hours or late-night workstation utilization</div>
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-translate"></i></div>
+                            <h3>Multilingual Support (i18n)</h3>
+                            <p>Automatically switches output messages between English and Japanese based on your system locale.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 4. Screenshots -->
-                <section class="mb-5">
-                    <h2 class="section-title">Screenshots</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>Click any image to enlarge.</p>
-
-                    <div class="row g-4">
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/logontime-main-en.png" alt="LogonTime Console Output" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-terminal-fill me-1"></i>Execution Result (Standard Output)</h4>
-                                <p class="text-white-50 small mb-0">Logon/logoff actions and calculated durations are color-coded for quick review.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/logontime-help-en.png" alt="LogonTime Help Screen" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-question-circle-fill me-1"></i>Help Screen (--help)</h4>
-                                <p class="text-white-50 small mb-0">Lists all available arguments and options including CSV and JSON export preferences.</p>
-                            </div>
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-lightning"></i></div>
+                            <h3>.NET 10 Native AOT</h3>
+                            <p>Zero runtime required. Runs as a single standalone EXE with near-instant startup and pipe support.</p>
                         </div>
                     </div>
-                </section>
+                </div>
+            </div>
+        </section>
 
-                <!-- 5. How to Use -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">How to Use</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold">Simple Run</h4>
-                                <p class="small mb-0 text-white-50">Double-click LogonTime.exe to view the past 30 days of logs (window pauses automatically).</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold">Custom Period</h4>
-                                <p class="small mb-0 text-white-50">Specify the number of days as a command argument, such as <code>LogonTime.exe 14</code>.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold">Data Export</h4>
-                                <p class="small mb-0 text-white-50">Append <code>--csv</code> or <code>--json</code> to redirect outputs into scripts or spreadsheet files.</p>
-                            </div>
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. How to Use (3 Steps + CLI Examples) -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">How to Use &amp; Examples</h2>
+                </div>
+
+                <div class="row g-3 g-md-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Simple Run</h3>
+                            <p class="small text-white-50 mb-0">Double-click <code>LogonTime.exe</code> to view the past 30 days of logs (window pauses automatically).</p>
                         </div>
                     </div>
-                    <p class="small text-white-50 text-center mt-3 mb-0">
-                        <i class="bi bi-magic me-1 text-accent"></i> Seamlessly integrates into shell scripts and pipe redirection without hanging.
-                    </p>
-                </section>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Custom Period</h3>
+                            <p class="small text-white-50 mb-0">Pass the number of days as an argument, such as <code>LogonTime.exe 14</code>.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Data Export</h3>
+                            <p class="small text-white-50 mb-0">Append <code>--csv</code> or <code>--json</code> to redirect output into scripts or spreadsheets.</p>
+                        </div>
+                    </div>
+                </div>
 
-                <!-- 6. FAQ -->
-                <section class="mb-5">
-                    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+                <div class="cli-panel">
+                    <h3 class="h6 fw-bold text-white mb-2">Common Examples</h3>
+                    <pre class="mb-0"><code># Show the past 30 days of logon/logoff history (default)
+LogonTime.exe
 
-                        <div class="accordion-item bg-transparent border-secondary">
+# Limit analysis to the past 14 days
+LogonTime.exe 14
+
+# Export as CSV for Excel or attendance tracking
+LogonTime.exe --csv &gt; attendance.csv
+
+# Export as JSON for PowerShell or script automation
+LogonTime.exe --json &gt; log.json
+
+# View help and all available flags
+LogonTime.exe --help</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. Free Download CTA Card (Pattern C) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="free-cta-card">
+                    <div>
+                        <span class="free-cta-badge mb-2">FREE</span>
+                        <h2 class="h4 fw-bold text-white mb-1">100% Free for Personal &amp; Commercial Use</h2>
+                        <p class="small text-white-50 mb-0">Single executable, zero installation, zero registry. Download the latest release from GitHub.</p>
+                    </div>
+                    <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download Free on GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 5. Compact Bottom Area (Specs + FAQ + Changelog) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <!-- System Requirements -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Requirements</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item">
+                            <div class="spec-label">OS</div>
+                            <div class="spec-value">Windows 10 (1607+) / 11</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Server</div>
+                            <div class="spec-value">Windows Server 2012+</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Arch</div>
+                            <div class="spec-value">64-bit (x64)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Runtime</div>
+                            <div class="spec-value">None<br><span class="small fw-normal text-white-50">.NET 10 Native AOT</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Format</div>
+                            <div class="spec-value">Single Executable (.exe)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Frequently Asked Questions (FAQ)</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading1">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Are administrator privileges (UAC elevation) required?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                    Are administrator privileges (UAC elevation) required?
                                 </button>
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     No. In standard Windows client editions, regular standard user permissions can read the System event log entries needed to extract your own logon history.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading2">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Can I integrate this with corporate attendance systems?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                    Can I integrate this with corporate attendance systems?
                                 </button>
                             </h3>
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    Yes. Using <code>LogonTime.exe --csv > attendance.csv</code> lets you redirect the output directly to a CSV file for automated parsing in Excel or integration with corporate timekeeping systems.
+                                <div class="accordion-body">
+                                    Yes. Using <code>LogonTime.exe --csv &gt; attendance.csv</code> lets you redirect the output directly to a CSV file for automated parsing in Excel or integration with corporate timekeeping systems.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading3">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Is it free for commercial and enterprise use?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                    Is it free for commercial and enterprise use?
                                 </button>
                             </h3>
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     Yes, LogonTime is completely free for both commercial and personal use. Feel free to use it across company PCs for telecommuting verification.
                                 </div>
                             </div>
                         </div>
 
                     </div>
-                </section>
+                </div>
 
-                <!-- 7. Bottom CTA -->
-                <section class="mb-5">
-                    <div class="card-custom text-center p-4 border-accent bg-accent-soft">
-                        <h2 class="h4 fw-bold text-white mb-2">Analyze PC Usage Duration Instantly</h2>
-                        <p class="small text-white-50 mb-4">Single executable, Native AOT ultra-fast speed. Download from GitHub today.</p>
-                        <div class="d-flex justify-content-center gap-3 flex-wrap">
-                            <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> Download on GitHub
-                            </a>
+                <!-- Changelog (Latest 1 + Older Collapsed) -->
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">Changelog</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.6.13.0</span>
+                            <span class="text-white-50 small">Jun 13, 2026</span>
                         </div>
-                    </div>
-                </section>
+                        <p class="small text-white-75 mb-2">
+                            Migrated to .NET 10.0 / Native AOT, added CSV/JSON export options, and implemented multilingual (EN/JA) support.
+                        </p>
 
-                <!-- 8. Changelog -->
-                <section class="mb-5">
-                    <h2 class="section-title">Changelog</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.6.13.0</span> <span class="text-white-50 small">Jun 13, 2026</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Migrated to .NET 10.0 / Native AOT, added CSV/JSON export options, and implemented multilingual (EN/JA) support.
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>View older releases (4)
+                                    </button>
                                 </div>
-                            </li>
-
-                            <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v24.3.5.0</span> <span class="text-white-50 small">Mar 5, 2024</span>
-                                            <div class="mt-1 ps-1 text-white-75 small">Added support for English OS environments.</div>
-                                        </li>
-
-                                        <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v23.10.31.1</span> <span class="text-white-50 small">Oct 31, 2023</span>
-                                            <div class="mt-1 ps-1 text-white-75 small">Fixed a bug when the username was unidentified.</div>
-                                        </li>
-
-                                        <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v22.6.12.0</span> <span class="text-white-50 small">Jun 12, 2022</span>
-                                            <div class="mt-1 ps-1 text-white-75 small">Optimized binary footprint and processing speed.</div>
-                                        </li>
-
-                                        <li class="changelog-item mt-3">
-                                            <span class="badge bg-secondary me-2">v22.5.27.1</span> <span class="text-white-50 small">May 27, 2022</span>
-                                            <div class="mt-1 ps-1 text-white-75 small">Initial release.</div>
-                                        </li>
-
-                        </ul>
-
-                    </div>
-                </section>
-            </div>
-
-            <!-- Right Column Sidebar -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- Download Card -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <div class="mb-4 p-3 border border-accent rounded text-center">
-                            <p class="small text-white-50 mb-1">Standard Edition</p>
-                            <p class="h3 fw-bold mb-2">FREE</p>
-                            <a href="https://github.com/chililikobo/LogonTime/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> Get on GitHub
-                            </a>
-                        </div>
-
-                        <div class="small text-white-50 mb-4">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Freeware (Personal & Commercial)</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Redistribution Prohibited</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> 100% Free for commercial use</p>
-                        </div>
-
-                        <!-- External Badges -->
-                        <div class="border-top border-secondary pt-4 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">Trusted & Featured On</p>
-                            <div class="badge-row">
-                                <div class="badge-item badge-bg-white">
-                                    <a href="https://www.softpedia.com/get/System/System-Info/LogonTime.shtml" target="_blank" rel="noopener">
-                                        <img src="https://www.softpedia.com/_img/softpedia_100_free.webp" alt="100% FREE Softpedia">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://alternativeto.net/software/logontime/about/" target="_blank" rel="noopener">
-                                        <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se524450.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2117287.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="MadonoMori">
-                                    </a>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v24.3.5.0</span> <span class="text-white-50 small">Mar 5, 2024</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Added support for English OS environments.</div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v23.10.31.1</span> <span class="text-white-50 small">Oct 31, 2023</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Fixed a bug when the username was unidentified.</div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v22.6.12.0</span> <span class="text-white-50 small">Jun 12, 2022</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Optimized binary footprint and processing speed.</div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
+                                                <span class="badge bg-secondary me-2">v22.5.27.1</span> <span class="text-white-50 small">May 27, 2022</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Initial release.</div>
+                                            </li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
-                    <!-- System Requirements -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-4 text-accent">Requirements</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 (1607+) / 11</td></tr>
-                                <tr><th>Server</th><td>Windows Server 2012+</td></tr>
-                                <tr><th>Arch</th><td>64-bit (x64)</td></tr>
-                                <tr><th>Runtime</th><td>None (.NET 10 Native AOT)</td></tr>
-                                <tr><th>Format</th><td>Single Executable (.exe)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> Truly portable. Runs directly from USB drives without installation.
-                        </p>
-                    </div>
-
-                    <!-- Legal links (Terms of Service, etc.) at the bottom of the sidebar are automatically generated by common.js -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 

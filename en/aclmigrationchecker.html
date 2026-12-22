@@ -7,24 +7,23 @@
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
-
         gtag('config', 'G-4B8PSQRQ7X');
     </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ACL Migration Checker | chilili kobo</title>
-    <meta name="description" content="A dedicated verification tool to detect access control list (ACL) differences between source and destination during data migrations. Portable and zero-install.">
+    <title>ACL Migration Checker - Portable File Server ACL Diff Verifier | chilili kobo</title>
+    <meta name="description" content="A dedicated portable verification tool to detect access control list (ACL) differences between source and destination during file server migrations. Workgroup/AD support, offline .json.gz snapshots, and Excel-ready CSV export.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="chilili kobo">
-    <meta property="og:title" content="ACL Migration Checker | chilili kobo">
+    <meta property="og:title" content="ACL Migration Checker - Portable File Server ACL Diff Verifier | chilili kobo">
     <meta property="og:description" content="Automatically verify access control list (ACL) differences during file server migrations. A portable checker tool requiring no runtime.">
     <meta property="og:url" content="https://chililikobo.github.io/en/aclmigrationchecker.html">
     <meta property="og:image" content="https://chililikobo.github.io/img/og-aclmigrationchecker-en.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ACL Migration Checker | chilili kobo">
+    <meta name="twitter:title" content="ACL Migration Checker - Portable File Server ACL Diff Verifier | chilili kobo">
     <meta name="twitter:description" content="Automatically verify access control list (ACL) differences during file server migrations. A portable checker tool requiring no runtime.">
     <meta name="twitter:image" content="https://chililikobo.github.io/img/og-aclmigrationchecker-en.png">
     <meta name="twitter:site" content="@chililikobo">
@@ -41,355 +40,473 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="/css/common.css">
     <link rel="stylesheet" href="/css/product.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "ACL Migration Checker",
+          "operatingSystem": "Windows 10, Windows 11, Windows Server 2016-2025 (x64)",
+          "applicationCategory": "UtilitiesApplication",
+          "softwareVersion": "26.11.23.0",
+          "inLanguage": "en",
+          "description": "Portable auditing utility that verifies whether access control lists (ACLs) match between source and destination storage during file server and NAS migrations.",
+          "featureList": [
+            "High-speed scanning and compact .json.gz snapshots for fully offline comparison",
+            "Active Directory & Workgroup support (Deny rules, deep paths >260 chars, junctions)",
+            "Three synchronized views (Tree View, Diff List, Error Log) with side-by-side ACL pane",
+            "Excel-ready CSV export for audit evidence",
+            "Live Light/Dark theme and English/Japanese UI switch without restart",
+            "Zero installation, zero registry, NativeAOT self-contained (free for personal & commercial use)"
+          ],
+          "url": "https://chililikobo.github.io/en/aclmigrationchecker.html",
+          "downloadUrl": "https://github.com/chililikobo/AclMigrationChecker/releases/latest",
+          "image": "https://chililikobo.github.io/img/aclchecker-main-en.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "chilili kobo",
+            "url": "https://chililikobo.github.io/en/",
+            "logo": "https://chililikobo.github.io/img/ferret_logo600.png"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "100% freeware for personal and commercial use."
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can I compare environments without direct network connectivity?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Scanning and comparing are separate operations. You can save scan results as .json.gz on an air-gapped source server, copy it via USB drive to an admin laptop, and compare completely offline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is it free for commercial and enterprise use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, ACL Migration Checker is 100% free for both personal and corporate use."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it handle large directories quickly? Does it need Administrator privileges?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Rebuilt in v26.11.23.0 for major speed improvements. It starts as a Standard User, and clicking Restart as Admin in the header unlocks ultra-fast scan mode on local NTFS drives."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are .json.gz snapshots from v1 (26.7.31.2) compatible with v26.11.23.0?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Snapshot files saved in v26.11.23.0 or later use a redesigned format and are not compatible with files from 26.7.31.2. Please re-scan with v26.11.23.0 or newer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is it safe if Windows SmartScreen warns on launch? What files must stay together?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, completely safe. Click More info -> Run anyway. It makes zero external requests and scored 0/66 on VirusTotal. Keep AclMigrationChecker.exe together with its bundled DLLs (av_libglesv2.dll, libHarfBuzzSharp.dll, libSkiaSharp.dll) in the same folder."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
-<body class="product-page">
+<body class="product-page product-v2">
 
     <div id="header-placeholder"></div>
 
-    <header class="hero-product text-center">
-        <div class="container">
-
-            <div class="d-flex justify-content-center align-items-center mb-3">
-                <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="hero-product-icon me-4 mb-0">
-                <h1 class="display-4 fw-bold mb-0">ACL Migration <span class="text-accent">Checker</span></h1>
+    <!-- Slim Sticky CTA Bar -->
+    <div class="sticky-cta-bar" aria-label="Quick actions">
+        <div class="container v2-container d-flex align-items-center justify-content-between gap-2">
+            <div class="d-flex align-items-center gap-2">
+                <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="sticky-cta-icon">
+                <span class="sticky-cta-title">ACL Migration Checker</span>
             </div>
-
-            <p class="lead text-white-50 mb-3">Automatically verify access control list (ACL) differences during file server migrations. Portable tool carried on any USB drive.</p>
-
-            <!-- Feature Pills -->
-            <div class="d-flex justify-content-center align-items-center gap-2 gap-sm-3 mb-4 flex-wrap small text-white-50">
-                <span><i class="bi bi-windows text-accent me-1"></i>Windows 10 / 11 / Server</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-usb-drive text-accent me-1"></i>Portable & No Registry Footprint</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-check2-all text-success me-1"></i>100% Free (Commercial & Personal)</span>
-                <span class="d-none d-sm-inline text-secondary">|</span>
-                <span><i class="bi bi-award text-warning me-1"></i>Featured on Softpedia & AlternativeTo</span>
-            </div>
-
-            <div class="d-inline-block">
-                <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button mb-2">
-                    <i class="bi bi-github me-1"></i> Download Free on GitHub
+            <div class="d-flex align-items-center gap-2">
+                <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <i class="bi bi-download"></i>Free Download
                 </a>
-                <p class="small text-white-50 mt-1 mb-2">*No installation required. Runs directly from USB or local drive.</p>
-                <a href="#how-to-use" class="d-inline-block text-accent small text-decoration-none">
-                    <i class="bi bi-question-circle me-1"></i>How to Use & Comparison Steps ↓
+                <a href="#how-to-use" class="btn-v2-secondary">
+                    <i class="bi bi-question-circle"></i>How to Use
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Hero + 2-Tab Showcase + Trust Bar -->
+    <header class="hero-v2 text-center">
+        <div class="container v2-container">
+
+            <div class="d-flex justify-content-center align-items-center gap-3 mb-3">
+                <img src="/img/aclmigrationchecker-icon256.png" alt="ACL Migration Checker" class="hero-v2-icon">
+                <h1 class="hero-v2-title mb-0">ACL Migration <span class="text-accent">Checker</span></h1>
+            </div>
+
+            <p class="hero-v2-lead mb-3">Automatically verify access control list (ACL) differences during file server migrations—portable on any USB drive.</p>
+
+            <div class="hero-meta-pills mb-4">
+                <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-usb-drive"></i>Portable · Zero Registry</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-arrow-left-right"></i>Workgroup / AD · Offline Diff</span>
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                <span><i class="bi bi-gift"></i>100% Free</span>
+            </div>
+
+            <div class="hero-cta-group">
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
+                    <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download Free on GitHub
+                    </a>
+                    <a href="#how-to-use" class="btn-v2-secondary">
+                        How to Use <i class="bi bi-arrow-down-short"></i>
+                    </a>
+                </div>
+                <p class="hero-reassurance mb-0">No installation or runtime required (NativeAOT) · Zero telemetry</p>
+            </div>
+
+            <!-- Interactive 2-Tab Showcase -->
+            <div class="showcase-wrap">
+                <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="tab-tree" data-bs-toggle="pill" data-bs-target="#pane-tree" type="button" role="tab" aria-controls="pane-tree" aria-selected="true">Tree View &amp; Side-by-Side ACL</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-diff" data-bs-toggle="pill" data-bs-target="#pane-diff" type="button" role="tab" aria-controls="pane-diff" aria-selected="false">Diff List &amp; CSV Export</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content showcase-stage" id="showcaseTabContent">
+                    <div class="tab-pane fade show active" id="pane-tree" role="tabpanel" aria-labelledby="tab-tree">
+                        <div class="screenshot-container" onclick="openGallery(0)">
+                            <img src="/img/aclchecker-main-en.jpg" alt="ACL Migration Checker Tree View Screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-diagram-3 me-2 text-secondary"></i>Tree View &amp; Side-by-Side ACL Details</h4>
+                            <p>Filter synchronized trees to diffs only, jump with Prev/Next, and compare exact permissions side by side.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-diff" role="tabpanel" aria-labelledby="tab-diff">
+                        <div class="screenshot-container" onclick="openGallery(1)">
+                            <img src="/img/aclchecker-compare-en.jpg" alt="ACL Migration Checker Diff List Screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-list-check me-2 text-secondary"></i>Diff List, Filtering &amp; CSV Export</h4>
+                            <p>Filter by Match, Mismatch, Missing, or Extra, search paths, open folders, and export Excel-ready CSV.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="trust-bar">
+                <span class="trust-bar-label">Featured &amp; Verified</span>
+                <a href="https://www.softpedia.com/get/System/File-Management/ACL-Migration-Checker.shtml" target="_blank" rel="noopener noreferrer" class="trust-badge-link trust-badge-light">
+                    <img src="https://www.softpedia.com/_img/softpedia_100_clean.webp" alt="100% CLEAN Softpedia">
+                </a>
+                <a href="https://alternativeto.net/software/acl-migration-checker/about/" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
+                </a>
+                <a href="https://www.vector.co.jp/soft/winnt/util/se524483.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
+                </a>
+                <a href="https://forest.watch.impress.co.jp/docs/digest/2141531.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
+                    <img src="/img/goforest.gif" alt="MadonoMori">
+                </a>
+                <a href="https://www.virustotal.com/gui/file/259c4969452a7a6a678503a4a6f70699fd3c760062c8086a830131b92e6d5944" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
         </div>
     </header>
 
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8">
+    <main>
+        <!-- 2. Core Features Bento Grid -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Features</div>
+                    <h2 class="v2-section-title">High-speed, high-precision ACL verification</h2>
+                    <p class="v2-section-desc">Built for reliable storage migrations across both Active Directory and Workgroup environments.</p>
+                </div>
 
-                <!-- 1. Product Description -->
-                <section class="mb-5">
-                    <h2 class="section-title">Product Overview</h2>
-
-                    <p class="lead fw-bold text-accent mb-3">"High-speed, high-precision access rights verification for reliable data migration."</p>
-                    <p class="text-white-75 mb-4">ACL Migration Checker is a dedicated auditing utility that verifies whether access control lists (ACLs) match accurately between source and destination storage during file server and NAS migrations. It provides robust verification not only in Active Directory environments but also in Workgroup scenarios where migrating SIDs is difficult and permissions must be reconfigured.</p>
-
-                    <!-- Feature Grid -->
-                    <div class="row g-4">
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-lightning-charge text-accent me-2"></i>High-Speed Scanning &amp; Snapshots</h3>
-                            <p class="small text-white-75 mb-0">Rapidly scans local drives and network shares using the optimal mode displayed on a 4-tier header speed badge (ultra-fast on local NTFS as Admin). Saves compact <code>.json.gz</code> snapshots for offline comparison.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-arrow-left-right text-accent me-2"></i>Flexible Comparison (Workgroup &amp; AD)</h3>
-                            <p class="small text-white-75 mb-0">Accurately detects permission differences (including Deny rules) even when hostnames, IPs, or top-level folder names change—including Workgroup local account matching, deep paths (&gt;260 chars), and junctions.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-layout-split text-accent me-2"></i>Three Views &amp; Side-by-Side ACL Details</h3>
-                            <p class="small text-white-75 mb-0">Switch between synchronized Tree View (diff filter &amp; Prev/Next jump), Diff List (status filters, search, Open Folder), and Error Log, while comparing exact permissions side by side in the bottom pane.</p>
-                        </div>
-                        <div class="col-md-6">
-                            <h3 class="h6 fw-bold text-white"><i class="bi bi-palette text-accent me-2"></i>Themes, Live Language Switch &amp; CSV Export</h3>
-                            <p class="small text-white-75 mb-0">Switch Light/Dark themes and English/Japanese live from the header without restarting. Export diff results and error logs as Excel-ready CSV files for audit evidence.</p>
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-lightning-charge"></i></div>
+                            <h3>Fast Scanning &amp; Snapshots</h3>
+                            <p>4-tier speed badge shows optimal scan mode. Save compact <code>.json.gz</code> snapshots for offline comparison.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 2. Key Verification Capabilities -->
-                <section class="mb-5">
-                    <h2 class="section-title">Key Verification Capabilities</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-shield-lock text-accent me-2"></i>Rights Mismatches &amp; Gaps</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-shield-exclamation text-accent me-2"></i>Deny Rule Discrepancies</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-person-check text-accent me-2"></i>Workgroup / AD Account Matching</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-folder-x text-accent me-2"></i>Missing in Destination</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-folder-plus text-accent me-2"></i>Extra Items in Destination</div>
-                            <div class="col-6 col-md-4 text-white-75"><i class="bi bi-exclamation-triangle text-accent me-2"></i>Skipped / Access-Denied Logs</div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-arrow-left-right"></i></div>
+                            <h3>Workgroup &amp; AD Diff Detection</h3>
+                            <p>Detects mismatches (including Deny rules, paths &gt;260 chars, junctions) even when hostnames or roots change.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 3. Primary Use Cases -->
-                <section class="mb-5">
-                    <h2 class="section-title">Primary Use Cases</h2>
-                    <div class="card-custom py-3">
-                        <div class="row g-3">
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-hdd-network text-accent me-2"></i>Auditing file server (NAS / Windows Server) migration completion</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-people text-accent me-2"></i>Checking share permissions during Active Directory domain consolidations</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-arrow-repeat text-accent me-2"></i>Verifying re-applied rights in Workgroup environments where SIDs cannot migrate</div>
-                            <div class="col-12 col-md-6 text-white-75"><i class="bi bi-journal-check text-accent me-2"></i>Generating CSV evidence reports for enterprise IT compliance audits</div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-layout-split"></i></div>
+                            <h3>3 Views &amp; Side-by-Side ACL</h3>
+                            <p>Switch between synchronized Tree View, Diff List, and Error Log while inspecting exact ACL entries below.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 4. Screenshots -->
-                <section class="mb-5">
-                    <h2 class="section-title">Screenshots</h2>
-                    <p class="small text-white-50 mb-4"><i class="bi bi-hand-index-thumb me-1"></i>Click any image to enlarge (use Left / Right arrow keys to navigate).</p>
-
-                    <div class="row g-4">
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(0)">
-                                <img src="/img/aclchecker-main-en.jpg" alt="ACL Migration Checker Tree View Screen" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-diagram-3 me-1"></i>Tree View &amp; Side-by-Side ACL Details</h4>
-                                <p class="text-white-50 small mb-0">Filter synchronized source/destination trees to diffs only, jump with Prev/Next, and compare exact permissions side by side below.</p>
-                            </div>
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-                            <div class="screenshot-container shadow" onclick="openGallery(1)">
-                                <img src="/img/aclchecker-compare-en.jpg" alt="ACL Migration Checker Diff List Screen" class="screenshot-img">
-                                <div class="screenshot-overlay">
-                                    <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                        <i class="bi bi-zoom-in me-1"></i>Click to Enlarge
-                                    </span>
-                                </div>
-                            </div>
-                            <div class="screenshot-description">
-                                <h4 class="h6 fw-bold text-accent"><i class="bi bi-list-check me-1"></i>Diff List, Filtering &amp; CSV Export</h4>
-                                <p class="text-white-50 small mb-0">Filter by Match, Mismatch, Missing, or Extra status, search by path or name, copy paths or open folders, and export to Excel-ready CSV.</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-file-earmark-spreadsheet"></i></div>
+                            <h3>Excel-Ready CSV Export</h3>
+                            <p>Export diff results and skipped error logs as CSV files ready for compliance audits and sign-offs.</p>
                         </div>
                     </div>
-                </section>
 
-                <!-- 5. How to Use -->
-                <section class="mb-5" id="how-to-use">
-                    <h2 class="section-title">How to Use</h2>
-                    <div class="card-custom text-center">
-                        <div class="row g-4">
-                            <div class="col-md-4">
-                                <div class="h3 text-accent mb-2">01</div>
-                                <h4 class="h6 fw-bold">Scan or Load Source</h4>
-                                <p class="small mb-0 text-white-50">Enter or drop a folder or share path (\\server\share) into Source Data and click Scan. Save as .json.gz for offline use.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">02</div>
-                                <h4 class="h6 fw-bold">Specify Destination &amp; Compare</h4>
-                                <p class="small mb-0 text-white-50">Enter the destination path (or load a saved .json.gz snapshot) into Destination Data and click Run Comparison.</p>
-                            </div>
-                            <div class="col-md-4 border-start border-secondary">
-                                <div class="h3 text-accent mb-2">03</div>
-                                <h4 class="h6 fw-bold">Review &amp; Export CSV</h4>
-                                <p class="small mb-0 text-white-50">Switch between Tree View, Diff List, and Error Log to inspect discrepancies and export results as CSV.</p>
-                            </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-palette"></i></div>
+                            <h3>Live Theme &amp; Language Switch</h3>
+                            <p>Toggle Light/Dark themes and English/Japanese from the header immediately with no restart required.</p>
                         </div>
                     </div>
-                    <p class="small text-white-50 text-center mt-3 mb-0">
-                        <i class="bi bi-magic me-1 text-accent"></i> Offline comparison ready: Carry .json.gz snapshots between isolated servers with no direct network route required.
-                    </p>
-                </section>
 
-                <!-- 6. FAQ -->
-                <section class="mb-5">
-                    <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
-                    <div class="accordion accordion-flush card-custom p-0 overflow-hidden" id="faqAccordion">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-usb-drive"></i></div>
+                            <h3>USB Portable &amp; Zero Registry</h3>
+                            <p>Starts as Standard User with on-demand Admin elevation. No installation or registry footprint.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 3. How to Use (3 Steps) -->
+        <section class="v2-section" id="how-to-use">
+            <div class="container v2-container">
+                <div class="text-center mb-5">
+                    <div class="v2-section-eyebrow">Workflow</div>
+                    <h2 class="v2-section-title">How to Use (3 Steps)</h2>
+                    <p class="v2-section-desc">Carry <code>.json.gz</code> snapshots between air-gapped servers with no direct network route required.</p>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">01</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Scan or Load Source</h3>
+                            <p class="small text-white-50 mb-0">Enter or drop a folder or share path (<code>\\server\share</code>) and click Scan. Save as <code>.json.gz</code> for offline use.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">02</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Specify Destination &amp; Compare</h3>
+                            <p class="small text-white-50 mb-0">Enter the destination path (or load a saved <code>.json.gz</code> snapshot) and click Run Comparison.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="step-card">
+                            <div class="step-num">03</div>
+                            <h3 class="h6 fw-bold text-white mb-2">Review &amp; Export CSV</h3>
+                            <p class="small text-white-50 mb-0">Inspect discrepancies in Tree View, Diff List, or Error Log and export Excel-ready CSV evidence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 4. Free Download CTA Card (Pattern C) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+                <div class="free-cta-card">
+                    <div>
+                        <span class="free-cta-badge mb-2">FREE</span>
+                        <h2 class="h4 fw-bold text-white mb-1">100% Free for Personal &amp; Enterprise Use</h2>
+                        <p class="small text-white-50 mb-0">Zero installation, zero registry. Download the latest release from GitHub.</p>
+                    </div>
+                    <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                        <i class="bi bi-github"></i>Download Free on GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="container v2-container"><div class="v2-divider"><img src="/img/chilili_logo_rough.svg" alt="" aria-hidden="true"></div></div>
+
+        <!-- 5. Compact Bottom Area (Specs + FAQ + Changelog) -->
+        <section class="v2-section">
+            <div class="container v2-container">
+
+                <!-- System Requirements -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Requirements</h2>
+                    <div class="spec-strip">
+                        <div class="spec-item">
+                            <div class="spec-label">OS</div>
+                            <div class="spec-value">Windows 10 / 11 (x64)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Server</div>
+                            <div class="spec-value">Windows Server<br><span class="small fw-normal text-white-50">2016 - 2025 (x64)</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Runtime</div>
+                            <div class="spec-value">None<br><span class="small fw-normal text-white-50">NativeAOT Self-Contained</span></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Portable Note</div>
+                            <div class="spec-value small fw-normal text-white-75">Keep EXE with bundled DLLs (<code>av_libglesv2.dll</code>, <code>libHarfBuzzSharp.dll</code>, <code>libSkiaSharp.dll</code>)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div class="mb-5">
+                    <h2 class="h5 fw-bold text-white mb-3">Frequently Asked Questions (FAQ)</h2>
+                    <div class="accordion accordion-flush v2-accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading1">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Can I compare environments without direct network connectivity?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                    Can I compare environments without direct network connectivity?
                                 </button>
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     Yes. Scanning and comparing are separate operations. You can save scan results on an air-gapped source server, copy the <code>.json.gz</code> file via a USB drive to an admin laptop, and perform the comparison completely offline.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading2">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Is it free for commercial and enterprise use?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+                                    Is it free for commercial and enterprise use?
                                 </button>
                             </h3>
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     Yes, ACL Migration Checker is 100% free for both personal and corporate use. It is widely utilized by system integrators and IT departments during corporate storage migration projects.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading3">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Can it handle large directories quickly? Does it need Administrator privileges?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                    Can it handle large directories quickly? Does it need Administrator privileges?
                                 </button>
                             </h3>
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    Yes. The scanning and comparison engine was rebuilt in v26.11.23.0 for major speed improvements across both local drives and network shares. It starts as a Standard User by default, and clicking <strong>Restart as Admin</strong> in the header preserves your paths and UI language while unlocking ultra-fast scan mode on local NTFS drives.
+                                <div class="accordion-body">
+                                    Yes. The scanning and comparison engine was rebuilt in v26.11.23.0 for major speed improvements across both local drives and network shares. It starts as a Standard User by default, and clicking <strong class="text-white">Restart as Admin</strong> in the header preserves your paths and UI language while unlocking ultra-fast scan mode on local NTFS drives.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading4">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Are .json.gz snapshots from v1 (26.7.31.2) compatible with v26.11.23.0?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                    Are .json.gz snapshots from v1 (26.7.31.2) compatible with v26.11.23.0?
                                 </button>
                             </h3>
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
+                                <div class="accordion-body">
                                     No. Snapshot files saved in <code>v26.11.23.0</code> or later use a redesigned format and are not compatible with files from <code>26.7.31.2</code> (older files are safely rejected with an error message). Please re-scan with v26.11.23.0 or newer.
                                 </div>
                             </div>
                         </div>
 
-                        <div class="accordion-item bg-transparent border-secondary">
+                        <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading5">
-                                <button class="accordion-button collapsed bg-transparent text-white fw-bold shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
-                                    <i class="bi bi-question-circle text-accent me-2"></i>Is it safe if Windows SmartScreen warns on launch? What files must stay together?
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                    Is it safe if Windows SmartScreen warns on launch? What files must stay together?
                                 </button>
                             </h3>
                             <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body text-white-75 small pt-0 pb-3">
-                                    Yes, it is completely safe. Because this free indie utility does not carry an EV code-signing certificate, Windows SmartScreen may appear on first launch—click <strong>More info</strong> → <strong>Run anyway</strong> to start. The app makes zero external network requests and scored 0/66 detections on VirusTotal (<a href="https://www.virustotal.com/gui/file/259c4969452a7a6a678503a4a6f70699fd3c760062c8086a830131b92e6d5944" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View Scan Report (0/66)</a>).<br>
+                                <div class="accordion-body">
+                                    Yes, it is completely safe. Because this free indie utility does not carry an EV code-signing certificate, Windows SmartScreen may appear on first launch—click <strong class="text-white">More info</strong> → <strong class="text-white">Run anyway</strong> to start. The app makes zero external network requests and scored 0/66 detections on VirusTotal (<a href="https://www.virustotal.com/gui/file/259c4969452a7a6a678503a4a6f70699fd3c760062c8086a830131b92e6d5944" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View Scan Report (0/66)</a>).<br>
                                     For portable use, keep <code>AclMigrationChecker.exe</code> together with its bundled native DLLs (<code>av_libglesv2.dll</code>, <code>libHarfBuzzSharp.dll</code>, <code>libSkiaSharp.dll</code>) in the same folder.
                                 </div>
                             </div>
                         </div>
 
                     </div>
-                </section>
+                </div>
 
-                <!-- 7. Bottom CTA -->
-                <section class="mb-5">
-                    <div class="card-custom text-center p-4 border-accent bg-accent-soft">
-                        <h2 class="h4 fw-bold text-white mb-2">Ensure 100% Access Rights Consistency</h2>
-                        <p class="small text-white-50 mb-4">No installation required, completely free. Download from GitHub today.</p>
-                        <div class="d-flex justify-content-center gap-3 flex-wrap">
-                            <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> Download on GitHub
-                            </a>
+                <!-- Changelog (Latest 1 + Older Collapsed) -->
+                <div>
+                    <h2 class="h5 fw-bold text-white mb-3">Changelog</h2>
+                    <div class="changelog-summary-bar">
+                        <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
+                            <span class="badge-pro">Latest</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.23.0</span>
+                            <span class="text-white-50 small">Nov 23, 2026</span>
                         </div>
-                    </div>
-                </section>
+                        <p class="small text-white-75 mb-2">
+                            Rebuilt scanning and comparison engine with 4-tier speed badge, enhanced Workgroup / Deny / long-path / junction checks, Light/Dark themes, live EN/JA switch, Error Log view, and Excel-ready CSV export. <strong class="text-warning">[BREAKING] <code>.json.gz</code> format is not compatible with <code>26.7.31.2</code>.</strong>
+                        </p>
 
-                <!-- 8. Changelog -->
-                <section class="mb-5">
-                    <h2 class="section-title">Changelog</h2>
-                    <div class="card-custom">
-                        <ul class="changelog-list mb-0">
-                            <li class="changelog-item">
-                                <span class="badge bg-accent me-2">v26.11.23.0</span> <span class="text-white-50 small">Nov 23, 2026</span>
-                                <div class="mt-2 ps-1 text-white-75 small">
-                                    <ul class="mb-0 ps-3">
-                                        <li>Rebuilt scanning and comparison for major speed improvements across local drives and network shares (including ultra-fast local NTFS mode as Admin)</li>
-                                        <li>Added a 4-tier scan speed indicator badge (Turbo / Fast / Medium / Slow) in the header</li>
-                                        <li>Improved comparison accuracy across differing hosts, top folders, Workgroup environments, Deny rules, deep paths (&gt;260 chars), and junctions/symlinks</li>
-                                        <li>Redesigned UI with Light/Dark themes, live Japanese/English switch, Error Log view, and standard-user startup with on-demand Restart as Admin</li>
-                                        <li>Added Tree View diff filters (Diffs Only / Folders Only), Prev/Next navigation, Open Folder, right-click menu, and Excel-ready CSV export</li>
-                                        <li><strong class="text-warning">[BREAKING]</strong> Updated <code>.json.gz</code> snapshot format (not compatible with files from <code>26.7.31.2</code>)</li>
-                                    </ul>
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>View older releases (1)
+                                    </button>
                                 </div>
-                            </li>
-                            <li class="changelog-item mt-3">
-                                <span class="badge bg-secondary me-2">v26.7.31.2</span> <span class="text-white-50 small">Jul 31, 2026</span>
-                                <div class="mt-1 ps-1 text-white-75 small">
-                                    Initial launch. Includes ACL scanning &amp; saving, diff comparison engine, and CSV export.
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-            </div>
-
-            <!-- Right Column Sidebar -->
-            <div class="col-lg-4">
-                <div class="sticky-sidebar">
-
-                    <!-- Download Card -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-3 text-accent">Download</h3>
-                        <div class="mb-4 p-3 border border-accent rounded text-center">
-                            <p class="small text-white-50 mb-1">Standard Edition</p>
-                            <p class="h3 fw-bold mb-2">FREE</p>
-                            <a href="https://github.com/chililikobo/AclMigrationChecker/releases/latest" target="_blank" rel="noopener noreferrer" class="buy-button">
-                                <i class="bi bi-github me-1"></i> Get on GitHub
-                            </a>
-                        </div>
-
-                        <div class="small text-white-50 mb-4">
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Freeware (Personal &amp; Commercial)</p>
-                            <p class="mb-1"><i class="bi bi-check2-circle me-1 text-accent"></i> Redistribution Prohibited</p>
-                            <p class="mb-0"><i class="bi bi-check2-circle me-1 text-accent"></i> Commercial Use Allowed</p>
-                        </div>
-
-                        <!-- External Badges -->
-                        <div class="border-top border-secondary pt-4 text-center">
-                            <p class="small text-white-50 mb-3 badge-title">Trusted &amp; Featured On</p>
-                            <div class="badge-row">
-                                <div class="badge-item badge-bg-white">
-                                    <a href="https://www.softpedia.com/get/System/File-Management/ACL-Migration-Checker.shtml" target="_blank" rel="noopener">
-                                        <img src="https://www.softpedia.com/_img/softpedia_100_clean.webp" alt="100% CLEAN Softpedia">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://alternativeto.net/software/acl-migration-checker/about/" target="_blank" rel="noopener">
-                                        <img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="AlternativeTo">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://www.vector.co.jp/soft/winnt/util/se524483.html" target="_blank" rel="noopener">
-                                        <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
-                                    </a>
-                                </div>
-                                <div class="badge-item">
-                                    <a href="https://forest.watch.impress.co.jp/docs/digest/2141531.html" target="_blank" rel="noopener">
-                                        <img src="/img/goforest.gif" alt="MadonoMori">
-                                    </a>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.7.31.2</span> <span class="text-white-50 small">Jul 31, 2026</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Initial launch. Includes ACL scanning &amp; saving, diff comparison engine, and CSV export.
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-
-                    <!-- System Requirements -->
-                    <div class="card-custom mb-4">
-                        <h3 class="h5 fw-bold mb-4 text-accent">Requirements</h3>
-                        <table class="table table-sm table-dark spec-table mb-0">
-                            <tbody>
-                                <tr><th>OS</th><td>Windows 10 / 11 (x64)</td></tr>
-                                <tr><th>Server</th><td>Windows Server 2016 - 2025 (x64)</td></tr>
-                                <tr><th>Runtime</th><td>None required (NativeAOT)</td></tr>
-                            </tbody>
-                        </table>
-                        <p class="small text-white-50 mt-3 mb-0">
-                            <i class="bi bi-info-circle me-1"></i> Truly portable with no installation or registry footprint. Keep the .exe with its bundled DLLs (<code>av_libglesv2.dll</code>, <code>libHarfBuzzSharp.dll</code>, <code>libSkiaSharp.dll</code>) in the same folder.
-                        </p>
-                    </div>
-
-                    <!-- Legal links (Terms of Service, etc.) at the bottom of the sidebar are automatically generated by common.js -->
-
                 </div>
+
             </div>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <div id="footer-placeholder"></div>
 
