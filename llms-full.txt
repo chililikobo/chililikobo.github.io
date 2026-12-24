@@ -56,7 +56,7 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 
 ---
 
-## 3. Ohnuki-san Hub (v26.12.18.0)
+## 3. Ohnuki-san Hub (v26.12.24.0)
 - **URL (JP)**: https://chililikobo.github.io/ohnuki-san-hub.html
 - **URL (EN)**: https://chililikobo.github.io/en/ohnuki-san-hub.html
 - **Download**: https://github.com/chililikobo/OhnukisanHub/releases/latest
