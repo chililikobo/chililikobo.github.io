@@ -50,7 +50,7 @@
           "name": "Ohnuki-san Hub",
           "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)",
           "applicationCategory": "BusinessApplication",
-          "softwareVersion": "26.12.24.0",
+          "softwareVersion": "26.12.24.1",
           "inLanguage": "ja",
           "description": "Ohnuki-sanシリーズのFree（旧Lite）・Pro（旧Plus）・Dashboardを1本に統合。オフライン対応のポータブルPC調査ツール作成から、複数台HTMLレポートの集計・無制限Excel用CSV出力まで完結するWindows IT資産管理コンソール。",
           "featureList": [
@@ -133,7 +133,7 @@
               "name": ".NET のインストールは必要ですか？SmartScreen 警告が出た場合は？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Native AOTビルドのため.NETランタイムやレジストリ変更は不要です。SmartScreen表示時は「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/67）を確認済みです。"
+                "text": "Native AOTビルドのため.NETランタイムやレジストリ変更は不要です。SmartScreen表示時は「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/65）を確認済みです。"
               }
             }
           ]
@@ -281,8 +281,8 @@
             <div class="trust-bar">
                 <span class="trust-bar-label">Verified Security</span>
                 <span class="trust-vt-pill"><i class="bi bi-wifi-off"></i>スキャナー外部送信ゼロ</span>
-                <a href="https://www.virustotal.com/gui/file/8550e8c3a71674a1f0b6eae4b45428a9f7294e4fbf71061814ea2b6ae86ddf13?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
+                <a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/65)
                 </a>
             </div>
         </div>
@@ -666,7 +666,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です。SmartScreen 表示時は<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/8550e8c3a71674a1f0b6eae4b45428a9f7294e4fbf71061814ea2b6ae86ddf13?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/67)</a>）。
+                                    Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です。SmartScreen 表示時は<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/65)</a>）。
                                 </div>
                             </div>
                         </div>
@@ -679,23 +679,27 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.24.0</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.24.1</span>
                             <span class="text-white-50 small">2026.12.24</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            調査ツール書き出し処理（ZIP・フォルダ／USB）を一時ファイル（.tmp）不使用の直接書き出しへ改善し、同一内容の OhnukiSan.exe が既にある場合は不要な上書きをスキップするよう最適化（内蔵スキャナー v26.12.24.0 同梱）。
+                            セキュリティソフトによる誤検知リスクの低減と運用簡素化のため、調査完了後の OhnukiSan.exe 本体自己削除オプションを廃止し、ワンショット自動削除を ohnuki-pro.dat の自動削除のみに一本化（既存 .dat 互換維持、内蔵スキャナー v26.12.24.1 同梱）。
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（4件）
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（5件）
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.24.0</span> <span class="text-white-50 small">2026.12.24</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">調査ツール書き出し処理（ZIP・フォルダ／USB）を一時ファイル（.tmp）不使用の直接書き出しへ改善し、同一内容の OhnukiSan.exe が既にある場合は不要な上書きをスキップするよう最適化（内蔵スキャナー v26.12.24.0 同梱）。</div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.12.18.0</span> <span class="text-white-50 small">2026.12.18</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">OneDrive Web 上で HTML レポートが真っ白になる不具合を修正（内蔵スキャナー v26.12.18.0 同梱）し、埋め込み JSON のエスケープ処理を強化。</div>

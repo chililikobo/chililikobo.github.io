@@ -50,7 +50,7 @@
           "name": "Ohnuki-san Hub",
           "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)",
           "applicationCategory": "BusinessApplication",
-          "softwareVersion": "26.12.24.0",
+          "softwareVersion": "26.12.24.1",
           "inLanguage": "en",
           "description": "Unifies Ohnuki-san Free (formerly Lite), Pro (formerly Plus), and Dashboard into one offline-ready Windows IT asset management console for portable scanner export and unlimited CSV fleet analytics.",
           "featureList": [
@@ -133,7 +133,7 @@
               "name": "Is .NET required? What about Windows SmartScreen prompts?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No runtime or registry changes required (Native AOT). Click More info then Run anyway on SmartScreen prompts. VirusTotal reports 0/67 detections."
+                "text": "No runtime or registry changes required (Native AOT). Click More info then Run anyway on SmartScreen prompts. VirusTotal reports 0/65 detections."
               }
             }
           ]
@@ -281,8 +281,8 @@
             <div class="trust-bar">
                 <span class="trust-bar-label">Verified Security</span>
                 <span class="trust-vt-pill"><i class="bi bi-wifi-off"></i>Zero Scanner Uploads</span>
-                <a href="https://www.virustotal.com/gui/file/8550e8c3a71674a1f0b6eae4b45428a9f7294e4fbf71061814ea2b6ae86ddf13?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
+                <a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/65)
                 </a>
             </div>
         </div>
@@ -666,7 +666,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    No runtime or registry changes are required (Native AOT). On SmartScreen prompts, click <strong class="text-white">"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/8550e8c3a71674a1f0b6eae4b45428a9f7294e4fbf71061814ea2b6ae86ddf13?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/67)</a>).
+                                    No runtime or registry changes are required (Native AOT). On SmartScreen prompts, click <strong class="text-white">"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/65)</a>).
                                 </div>
                             </div>
                         </div>
@@ -679,23 +679,27 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.24.0</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.24.1</span>
                             <span class="text-white-50 small">2026.12.24</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Improved scanner deployment (ZIP and folder/USB export) to write directly without temporary .tmp files and skip rewriting OhnukiSan.exe when an identical file already exists (bundles OhnukiSan.exe v26.12.24.0).
+                            Removed the post-scan OhnukiSan.exe self-deletion option to reduce antivirus false-positive triggers and simplify one-shot operation; one-shot auto-deletion now focuses solely on ohnuki-pro.dat while keeping backward compatibility with existing .dat files (bundles OhnukiSan.exe v26.12.24.1).
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>View previous releases (4)
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (5)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.24.0</span> <span class="text-white-50 small">2026.12.24</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Improved scanner deployment (ZIP and folder/USB export) to write directly without temporary .tmp files and skip rewriting OhnukiSan.exe when an identical file already exists (bundles OhnukiSan.exe v26.12.24.0).</div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.12.18.0</span> <span class="text-white-50 small">2026.12.18</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">Fixed an issue where HTML reports rendered blank on OneDrive Web (bundles OhnukiSan.exe v26.12.18.0) and hardened embedded JSON escaping.</div>
