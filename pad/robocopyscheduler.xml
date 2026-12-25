@@ -21,9 +21,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Robocopy Scheduler</Program_Name>
-    <Program_Version>26.12.8.0</Program_Version>
+    <Program_Version>26.12.26.0</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>8</Program_Release_Day>
+    <Program_Release_Day>26</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Cost_Other_CP />
@@ -33,7 +33,7 @@
     <Program_Install_Support>No Install Support</Program_Install_Support>
     <Program_OS_Support>Win10,Win11,WinServer</Program_OS_Support>
     <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean,Spanish,German,French,Portuguese,Italian,Russian,Turkish,Indonesian,Vietnamese,Thai,Polish</Program_Language>
-    <Program_Change_Info>Added 16-language UI support with automatic OS language detection and instant switching, folder path safety validations for Mirror (/MIR) mode, /DCOPY:DAT in Full Copy preset, normal Task Scheduler auto-start priority (5), and improved sleep/resume schedule handling and data recovery.</Program_Change_Info>
+    <Program_Change_Info>Added zero-overhead real-time status bar progress (elapsed time, previous run duration, processed count, transferred size, MB/s), file/folder completion summaries (status bar, Logs tab, Slack / ntfy.sh with duration), one-shot Dry Run (/L) button, and easy detailed log output (/UNILOG, /UNILOG+, /LOG, /LOG+) with Open Log button and safety validations.</Program_Change_Info>
     <Program_Specific_Category>Utilities</Program_Specific_Category>
     <Program_Category_Class>System Utilities::Backup &amp; Restore</Program_Category_Class>
     <Program_System_Requirements>Windows 10, Windows 11, or Windows Server 2016/2019/2022/2025 (64-bit)</Program_System_Requirements>
@@ -57,24 +57,24 @@
       <Char_Desc_45>GUI scheduler for Windows Robocopy tasks.</Char_Desc_45>
       <Char_Desc_80>Intuitive GUI frontend and scheduler for Windows standard Robocopy tasks.</Char_Desc_80>
       <Char_Desc_250>Robocopy Scheduler is an intuitive GUI frontend and scheduling tool for Windows Robocopy. Easily configure advanced backup options like mirror or update, and run automated background tasks without memorizing complex command line arguments.</Char_Desc_250>
-      <Char_Desc_450>Robocopy Scheduler is an intuitive GUI frontend and schedule manager designed to automate Windows Robocopy tasks. Easily configure backup modes like mirror (/MIR) or safe add (/E), multi-threading, SMB compression, and permission options. Supports flexible scheduling (including Cron), sleep prevention, CSV log exports, and notifications via Slack or ntfy.sh. Portable standalone app with no external runtime required.</Char_Desc_450>
+      <Char_Desc_450>Robocopy Scheduler is an intuitive GUI frontend and scheduler for Windows Robocopy. Configure mirror (/MIR), safe add (/E), SMB compression, one-shot Dry Run (/L), and detailed log output (/UNILOG, /LOG). Features flexible Cron scheduling, sleep prevention, real-time progress with file/folder summaries, CSV export, and Slack/ntfy.sh alerts. Standalone portable app with no runtime required.</Char_Desc_450>
       <Char_Desc_2000>
-        Automate and simplify Windows standard Robocopy tasks without complex commands.
+        Automate and simplify Windows Robocopy tasks without complex commands.
 
-        Robocopy Scheduler is an intuitive GUI frontend and scheduling management tool designed to automate and simplify Windows standard "Robocopy" command tasks. Without remembering complex command-line arguments, you can easily configure advanced file transfer settings and run automated background backups.
+        Robocopy Scheduler is an intuitive GUI frontend and schedule manager for Windows "Robocopy" command tasks. Configure advanced file transfers easily and run automated background backups.
 
         Key Features:
-        - Intuitive GUI &amp; Advanced Options: Easily configure backup modes such as Mirror (/MIR), Safe Add (/E), or Update (/E /XO), multi-threading, SMB compression (/COMPRESS), and bypassing access denial (/ZB).
-        - Flexible Automated Scheduling: Supports Daily, Hourly, Weekly, Monthly, and Custom (Cron) schedule expressions.
-        - Sleep Prevention &amp; Tray Residency: Blocks system sleep while waiting for schedules and supports background startup on Windows boot.
-        - Log Management &amp; CSV Export: Displays execution history and error details in real-time with CSV export capability.
-        - Multi-Channel Notifications: Automatically sends backup results to Slack Webhooks or ntfy.sh.
-        - Multilingual UI (16 Languages): Supports English, Japanese, Chinese (Simplified &amp; Traditional), Korean, Spanish, German, French, Portuguese (Brazil), Italian, Russian, Turkish, Indonesian, Vietnamese, Thai, and Polish with OS auto-detection and instant switching.
-        - Lightweight &amp; Portable: Built with .NET 10 (Native AOT) as a standalone portable application with no external runtime requirements.
+        - Intuitive GUI &amp; Options: Configure Mirror (/MIR), Safe Add (/E), Update (/E /XO), multi-threading, SMB compression (/COMPRESS), /ZB, one-shot Dry Run (/L), and detailed logs (/UNILOG, /UNILOG+, /LOG, /LOG+) with an Open Log button.
+        - Flexible Scheduling: Daily, Hourly, Weekly, Monthly, and Custom (Cron) schedules.
+        - Sleep Prevention &amp; Tray: Blocks system sleep while waiting and supports auto-start on boot.
+        - Live Progress &amp; CSV Logs: Shows elapsed time, previous duration, processed count, size, and MB/s without slowing copies, plus file/folder summaries and CSV export.
+        - Notifications: Sends results, file/folder summaries, and duration to Slack Webhooks or ntfy.sh.
+        - Multilingual UI (16 Languages): English, Japanese, Chinese (S/T), Korean, Spanish, German, French, Portuguese (BR), Italian, Russian, Turkish, Indonesian, Vietnamese, Thai, and Polish with OS auto-detect and live switching.
+        - Lightweight &amp; Portable: Built with .NET 10 (Native AOT); no external runtime required.
 
         Editions:
-        - Free Edition: Fully free for personal use and unmanaged devices. In corporate environments, manual execution is available (includes a 14-day free trial for Pro features).
-        - Pro Edition: Unlocks automated scheduled execution in corporate environments (e.g., domain-joined PCs or Entra ID).
+        - Free Edition: Free for personal/unmanaged PCs. Corporate PCs get manual runs plus a 14-day Pro trial.
+        - Pro Edition: Unlocks automated schedules on corporate/domain-joined and Entra ID PCs.
       </Char_Desc_2000>
     </English>
   </Program_Descriptions>

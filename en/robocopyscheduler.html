@@ -50,19 +50,20 @@
           "name": "Robocopy Scheduler",
           "operatingSystem": "Windows 10, Windows 11, Windows Server 2016–2025 (x64)",
           "applicationCategory": "UtilitiesApplication",
-          "softwareVersion": "26.12.8.0",
+          "softwareVersion": "26.12.26.0",
           "inLanguage": "en",
-          "description": "Intuitive GUI frontend and scheduler for Windows Robocopy. Automate mirror syncs and scheduled backups with Slack/ntfy notifications, sleep prevention, live logs, and path safety checks.",
+          "description": "Intuitive GUI frontend and scheduler for Windows Robocopy. Automate mirror syncs and scheduled backups with Dry Run (/L), real-time progress, detailed logs, Slack/ntfy notifications, sleep prevention, and path safety checks.",
           "featureList": [
-            "One-click GUI presets for /MIR, /E, /E /XO, /COMPRESS, /ZB, and /DCOPY:DAT",
+            "One-click GUI presets for /MIR, /E, /E /XO, /COMPRESS, /ZB, /DCOPY:DAT, and one-shot Dry Run (/L)",
             "Flexible scheduling: hourly, daily, weekly, monthly, and custom Cron expressions",
             "Automatic sleep prevention while waiting for backups and system tray residence",
-            "Real-time execution/error logs, CSV export, and Slack Webhook / ntfy.sh notifications",
+            "Real-time status bar progress (elapsed time, previous duration, count, size, MB/s) with zero copy-speed impact",
+            "File/folder completion summaries, detailed log file output (/UNILOG, /LOG) with Open Log button, CSV export, and Slack Webhook / ntfy.sh notifications",
             "Path safety validation preventing infinite loops and parent folder deletion in /MIR mode",
             "16 UI languages, .NET 10 Native AOT, zero-install portable executable"
           ],
           "url": "https://chililikobo.github.io/en/robocopyscheduler.html",
-          "downloadUrl": "https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip",
+          "downloadUrl": "https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip",
           "image": "https://chililikobo.github.io/img/robocopyscheduler-main-en.png",
           "author": {
             "@type": "Organization",
@@ -85,7 +86,7 @@
               "name": "Windows SmartScreen shows 'Windows protected your PC' on launch. Is it safe?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Because it does not hold an EV code signing certificate, Windows may show a prompt on first launch. Click More info then Run anyway. VirusTotal reports 0/66 detections."
+                "text": "Yes. Because it does not hold an EV code signing certificate, Windows may show a prompt on first launch. Click More info then Run anyway. VirusTotal reports 0/67 detections."
               }
             },
             {
@@ -154,7 +155,7 @@
                 <span class="sticky-cta-title">Robocopy Scheduler</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>Free Download
                 </a>
                 <a href="#pro-plans" class="btn-v2-secondary">
@@ -187,7 +188,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>Download Free (ZIP)
                     </a>
                     <a href="#pro-plans" class="btn-v2-secondary">
@@ -286,8 +287,8 @@
                 <a href="https://www.vector.co.jp/soft/winnt/util/se524416.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
+                <a href="https://www.virustotal.com/gui/file/06247ddd0310574c9bbfc63c027472acea4d14663c1cf15a69c4f2be59427596" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
                 </a>
             </div>
         </div>
@@ -307,8 +308,8 @@
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-sliders"></i></div>
-                            <h3>GUI Presets &amp; Flags</h3>
-                            <p>Toggle <code>/MIR</code>, <code>/E</code>, <code>/XO</code>, SMB compression, <code>/ZB</code>, and <code>/DCOPY:DAT</code> in one click.</p>
+                            <h3>GUI Presets &amp; Dry Run</h3>
+                            <p>Toggle <code>/MIR</code>, <code>/E</code>, <code>/XO</code>, SMB compression, <code>/ZB</code>, and one-shot Dry Run (<code>/L</code>) in one click.</p>
                         </div>
                     </div>
 
@@ -331,8 +332,8 @@
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-bell"></i></div>
-                            <h3>Slack / ntfy &amp; CSV Logs</h3>
-                            <p>Sends completion and error alerts via Slack Webhook or ntfy.sh with live logs and CSV export.</p>
+                            <h3>Live Progress, Logs &amp; Alerts</h3>
+                            <p>Tracks live progress and file/folder summaries with detailed log output (<code>/UNILOG</code>, <code>/LOG</code>), CSV export, and Slack/ntfy alerts.</p>
                         </div>
                     </div>
 
@@ -384,7 +385,7 @@
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">Save &amp; Automate</h3>
-                            <p class="small text-white-50 mb-0">Enable the schedule and save—backups run quietly in the background.</p>
+                            <p class="small text-white-50 mb-0">Verify safely with Dry Run (/L), then enable the schedule and save—backups run quietly in the background.</p>
                         </div>
                     </div>
                 </div>
@@ -420,7 +421,7 @@
                                 <li><i class="bi bi-info-circle text-warning"></i><span>14-day full trial on corporate PCs</span></li>
                             </ul>
 
-                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
                                 <i class="bi bi-download"></i>Download Free (ZIP)
                             </a>
                         </div>
@@ -517,7 +518,7 @@
                             </h3>
                             <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes. Because it does not hold an EV code signing certificate, Windows may show a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/66)</a>).
+                                    Yes. Because it does not hold an EV code signing certificate, Windows may show a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/06247ddd0310574c9bbfc63c027472acea4d14663c1cf15a69c4f2be59427596" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/67)</a>).
                                 </div>
                             </div>
                         </div>
@@ -608,23 +609,27 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.8.0</span>
-                            <span class="text-white-50 small">2026.12.08</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.26.0</span>
+                            <span class="text-white-50 small">2026.12.26</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Added 16-language UI support (OS auto-detect &amp; live switching), folder path safety checks against infinite loops and parent deletion in <code>/MIR</code> mode, <code>/DCOPY:DAT</code>, normal Task Scheduler priority, and sleep/resume &amp; config recovery improvements.
+                            Added zero-overhead real-time status bar progress (elapsed time, previous run duration, processed count, transferred size, MB/s), file/folder completion summaries (status bar, Logs tab, Slack / ntfy.sh with duration), one-shot Dry Run (<code>/L</code>) button, and easy detailed log output (<code>/UNILOG</code>, <code>/UNILOG+</code>, <code>/LOG</code>, <code>/LOG+</code>) with Open Log button and safety validations.
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>View previous releases (4)
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (5)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.8.0</span> <span class="text-white-50 small">2026.12.08</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Added 16-language UI support (OS auto-detect &amp; live switching), folder path safety checks against infinite loops and parent deletion in <code>/MIR</code> mode, <code>/DCOPY:DAT</code>, normal Task Scheduler priority, and sleep/resume &amp; config recovery improvements.</div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">Added 14-day enterprise free trial, Discard Settings button, exit confirmation dialog, license info display, and <code>/LOG</code> optimizations.</div>

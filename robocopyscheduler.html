@@ -50,19 +50,20 @@
           "name": "Robocopy Scheduler",
           "operatingSystem": "Windows 10, Windows 11, Windows Server 2016–2025 (x64)",
           "applicationCategory": "UtilitiesApplication",
-          "softwareVersion": "26.12.8.0",
+          "softwareVersion": "26.12.26.0",
           "inLanguage": "ja",
-          "description": "Windows標準のRobocopyをコマンドラインの複雑さなしにGUI設定・スケジュール自動化できるバックアップ管理ツール。Slack/ntfy通知、スリープ防止、ログCSV出力、パス安全検証を搭載。",
+          "description": "Windows標準のRobocopyをコマンドラインの複雑さなしにGUI設定・スケジュール自動化できるバックアップ管理ツール。ドライラン(/L)、リアルタイム進捗・詳細ログ、Slack/ntfy通知、スリープ防止、パス安全検証を搭載。",
           "featureList": [
-            "完全同期（/MIR）・安全追加（/E）・最新化（/E /XO）・SMB圧縮（/COMPRESS）・/ZB 等のワンクリックGUI設定",
+            "完全同期（/MIR）・安全追加（/E）・最新化（/E /XO）・SMB圧縮（/COMPRESS）・/ZB・ワンショット「ドライラン（/L）」等のGUI設定",
             "毎時・毎日・毎週・毎月・Cron式に対応した柔軟な自動スケジュール実行",
             "待機中のPCスリープ防止機能とタスクトレイ常駐・自動起動",
-            "Slack Webhook / ntfy.sh への完了・エラー自動通知とログCSVエクスポート",
+            "コピー速度に影響を与えないリアルタイム進捗表示（経過時間・前回所要時間・件数・転送量・MB/s）",
+            "ファイル/フォルダ完了サマリー、詳細ログ出力（/UNILOG・/LOG／「ログを開く」ボタン）、CSV出力、Slack / ntfy.sh 通知",
             "無限ループコピーや親フォルダ消失を防ぐパス安全検証",
             "全16言語UI・.NET 10 Native AOT・インストール不要の完全ポータブル"
           ],
           "url": "https://chililikobo.github.io/robocopyscheduler.html",
-          "downloadUrl": "https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip",
+          "downloadUrl": "https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip",
           "image": "https://chililikobo.github.io/img/robocopyscheduler-main.png",
           "author": {
             "@type": "Organization",
@@ -85,7 +86,7 @@
               "name": "起動時に「WindowsによってPCが保護されました」（SmartScreen）と表示されますが安全ですか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "はい、安全です。EVコードサイン証明書を保持していないため初回起動時に警告が出る場合があります。「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/66）を確認済みです。"
+                "text": "はい、安全です。EVコードサイン証明書を保持していないため初回起動時に警告が出る場合があります。「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/67）を確認済みです。"
               }
             },
             {
@@ -154,7 +155,7 @@
                 <span class="sticky-cta-title">Robocopy Scheduler</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>無料ダウンロード
                 </a>
                 <a href="#pro-plans" class="btn-v2-secondary">
@@ -187,7 +188,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                     </a>
                     <a href="#pro-plans" class="btn-v2-secondary">
@@ -286,8 +287,8 @@
                 <a href="https://www.vector.co.jp/soft/winnt/util/se524416.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
+                <a href="https://www.virustotal.com/gui/file/06247ddd0310574c9bbfc63c027472acea4d14663c1cf15a69c4f2be59427596" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
                 </a>
             </div>
         </div>
@@ -307,8 +308,8 @@
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-sliders"></i></div>
-                            <h3>直感的GUI＆高度オプション</h3>
-                            <p><code>/MIR</code>・<code>/E</code>・<code>/XO</code>・SMB圧縮・<code>/ZB</code>・<code>/DCOPY:DAT</code> をワンクリックで設定できます。</p>
+                            <h3>直感的GUI＆ドライラン</h3>
+                            <p><code>/MIR</code>・<code>/E</code>・<code>/XO</code>・SMB圧縮・<code>/ZB</code> や事前確認用のワンショット「ドライラン (<code>/L</code>)」をGUIで設定できます。</p>
                         </div>
                     </div>
 
@@ -331,8 +332,8 @@
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-bell"></i></div>
-                            <h3>Slack / ntfy 通知＆CSV</h3>
-                            <p>完了・エラー結果をSlackやntfy.shへ自動通知。ログのリアルタイム表示とCSV出力も完備。</p>
+                            <h3>進捗・詳細ログ＆通知</h3>
+                            <p>リアルタイム進捗とファイル/フォルダ完了サマリーを表示。詳細ログ出力（<code>/UNILOG</code>等）・CSV・Slack/ntfy通知を完備。</p>
                         </div>
                     </div>
 
@@ -384,7 +385,7 @@
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">保存して自動実行</h3>
-                            <p class="small text-white-50 mb-0">スケジュールを有効にして保存すれば、バックグラウンドで自動バックアップされます。</p>
+                            <p class="small text-white-50 mb-0">「ドライラン (/L)」で事前確認し、スケジュールを有効にして保存すればバックグラウンドで自動バックアップされます。</p>
                         </div>
                     </div>
                 </div>
@@ -420,7 +421,7 @@
                                 <li><i class="bi bi-info-circle text-warning"></i><span>企業PCの自動実行は14日間無料試用可</span></li>
                             </ul>
 
-                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler261280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                            <a href="https://github.com/chililikobo/RobocopyScheduler/releases/latest/download/RobocopyScheduler.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
                                 <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                             </a>
                         </div>
@@ -517,7 +518,7 @@
                             </h3>
                             <div id="faq-c1" class="accordion-collapse collapse" aria-labelledby="faq-h1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    はい、安全です。高額なEVコードサイン証明書を保持していないため初回起動時に警告が出る場合があります。<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/ac8292a6fe648ff1bdecc43b731afe9e7fd241d49078681e7c2feb4fab22e172" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotalスキャンレポートを見る (0/66)</a>）。
+                                    はい、安全です。高額なEVコードサイン証明書を保持していないため初回起動時に警告が出る場合があります。<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/06247ddd0310574c9bbfc63c027472acea4d14663c1cf15a69c4f2be59427596" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotalスキャンレポートを見る (0/67)</a>）。
                                 </div>
                             </div>
                         </div>
@@ -608,23 +609,27 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.8.0</span>
-                            <span class="text-white-50 small">2026.12.08</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.26.0</span>
+                            <span class="text-white-50 small">2026.12.26</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            全16言語の多言語UI表示に対応（OS言語自動判別・即時切替）。無限ループ・親フォルダ消失を防ぐパス安全検証、<code>/DCOPY:DAT</code>、タスクスケジューラ優先度改善、スリープ復帰判定と設定破損自動退避を強化。
+                            コピー速度に影響を与えないリアルタイム進捗表示（経過時間・前回所要時間・処理済み件数・転送量・転送速度 MB/s）、ファイル/フォルダ完了サマリー（ステータスバー・ログ詳細欄・Slack / ntfy.sh 通知）、ワンショット「ドライラン (<code>/L</code>)」ボタン、プリセット／カスタム共通の詳細ログ出力設定（<code>/UNILOG</code>, <code>/UNILOG+</code>, <code>/LOG</code>, <code>/LOG+</code>／「ログを開く」ボタン・安全検証付き）を追加。
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（4件）
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（5件）
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.8.0</span> <span class="text-white-50 small">2026.12.08</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">全16言語の多言語UI表示に対応（OS言語自動判別・即時切替）。無限ループ・親フォルダ消失を防ぐパス安全検証、<code>/DCOPY:DAT</code>、タスクスケジューラ優先度改善、スリープ復帰判定と設定破損自動退避を強化。</div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">企業環境向け14日間無料トライアル、「設定を破棄」ボタン、終了確認ダイアログ・終了ボタン、ライセンス情報表示、<code>/LOG</code> 最適化を追加。</div>

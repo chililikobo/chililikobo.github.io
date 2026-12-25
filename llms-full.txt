@@ -3,7 +3,7 @@
 Official Website: https://chililikobo.github.io/ (JP) | https://chililikobo.github.io/en/ (EN)  
 GitHub: https://github.com/chililikobo  
 Contact: chilili.kobo@gmail.com  
-Last Updated: 2026-12-21
+Last Updated: 2026-12-26
 
 All tools are built by chilili kobo, focusing on zero-install portability, zero registry footprint, fast native startup (.NET 10 Native AOT), and transparent security (VirusTotal scan reports published on product pages).
 
@@ -81,7 +81,7 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 
 ---
 
-## 4. Robocopy Scheduler (v26.12.8.0)
+## 4. Robocopy Scheduler (v26.12.26.0)
 - **URL (JP)**: https://chililikobo.github.io/robocopyscheduler.html
 - **URL (EN)**: https://chililikobo.github.io/en/robocopyscheduler.html
 - **Download**: https://github.com/chililikobo/RobocopyScheduler/releases/latest
@@ -89,10 +89,11 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 - **Category**: Backup / File Sync / Robocopy GUI Automation
 - **Problem Solved**: Eliminates complex Robocopy batch scripting and Windows Task Scheduler management with an intuitive GUI, built-in safety validations, live logs, sleep prevention, and chat/mobile notifications.
 - **Key Features**:
-  - One-click presets for Mirror (`/MIR`), Safe Copy (`/E`), Update-only (`/E /XO`), SMB Compression (`/COMPRESS`), Backup Mode (`/ZB`), `/DCOPY:DAT`
+  - One-click presets for Mirror (`/MIR`), Safe Copy (`/E`), Update-only (`/E /XO`), SMB Compression (`/COMPRESS`), Backup Mode (`/ZB`), `/DCOPY:DAT`, and one-shot Dry Run (`/L`)
   - Flexible schedules: hourly, daily, weekly, monthly, or custom Cron expressions with start date & expiration
   - Sleep prevention while waiting for scheduled backups & system tray residence
-  - Real-time execution/error logs (exit code 8+ error detection), CSV export, Slack Webhook & ntfy.sh notifications
+  - Zero-overhead real-time status bar progress (elapsed time, previous run duration, processed count, transferred size, MB/s)
+  - File/folder completion summaries (status bar, Logs tab, Slack Webhook & ntfy.sh notifications with duration), detailed log file output (`/UNILOG`, `/UNILOG+`, `/LOG`, `/LOG+`) with Open Log button, and CSV export
   - Path safety validation against infinite-loop copies and parent-folder deletion in `/MIR` mode
   - 16 UI languages; .NET 10 Native AOT portable
 - **Requirements**: Windows 10 / 11 / Windows Server 2016–2025 (x64)
@@ -101,7 +102,7 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
   - Pro Edition: Unlimited scheduled automation for corporate/commercial environments (up to 3 devices/license). Monthly $4 USD, Yearly $39 USD (1-month free trial on subscriptions), Lifetime $69 USD (one-time).
   - Buy: [Subscriptions](https://chililikobo.gumroad.com/l/phbykc) | [Lifetime](https://chililikobo.gumroad.com/l/ptkjs)
 - **External Listings**: Vector, Impress MadonoMori (窓の杜)
-- **Security**: VirusTotal Clean (0/66)
+- **Security**: VirusTotal Clean (0/67)
 
 ---
 
