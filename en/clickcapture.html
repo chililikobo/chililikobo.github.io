@@ -50,19 +50,21 @@
           "name": "ClickCapture",
           "operatingSystem": "Windows 11, Windows Server 2025 (x64)",
           "applicationCategory": "UtilitiesApplication",
-          "softwareVersion": "26.11.7.0",
+          "softwareVersion": "26.12.26.0",
           "inLanguage": "en",
           "description": "A zero-install, portable alternative to Windows Problem Steps Recorder (PSR). Automatically captures screenshots on left-click to streamline setup logs and documentation.",
           "featureList": [
             "Left-click synced active-window or full-screen sequential screenshot capture",
             "Ctrl+drag rectangular area capture with red frame or dot indicator",
             "Smart duplicate image skipping when the screen is unchanged",
-            "Instant F9/F8 hotkey toggle and auto clipboard transfer",
+            "Recent capture thumbnail previews (double-click to open, right-click to copy)",
+            "Customizable save folder with reset to default Capture folder and magnetic window snapping",
+            "Instant restart-free switching across 19 UI languages, F9/F8 hotkey toggle, and auto clipboard transfer",
             "Streamlined 2-minute AI documentation workflow",
-            "19 UI languages, USB portable, zero installation, zero registry footprint"
+            "USB portable, zero installation, zero registry footprint"
           ],
           "url": "https://chililikobo.github.io/en/clickcapture.html",
-          "downloadUrl": "https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip",
+          "downloadUrl": "https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip",
           "image": "https://chililikobo.github.io/img/clickcapture-main-en.png",
           "author": {
             "@type": "Organization",
@@ -101,7 +103,7 @@
               "name": "Windows SmartScreen shows 'Windows protected your PC' on launch. Is it safe?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Because it is an indie utility without an EV code signing certificate, Windows may show a prompt on first launch. Click More info then Run anyway. VirusTotal reports 0/67 detections."
+                "text": "Yes. Because it is an indie utility without an EV code signing certificate, Windows may show a prompt on first launch. Click More info then Run anyway. VirusTotal reports 0/64 detections."
               }
             },
             {
@@ -154,7 +156,7 @@
                 <span class="sticky-cta-title">ClickCapture</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>Free Download
                 </a>
                 <a href="#pro-plans" class="btn-v2-secondary">
@@ -187,7 +189,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>Download Free (ZIP)
                     </a>
                     <a href="#pro-plans" class="btn-v2-secondary">
@@ -241,7 +243,7 @@
                         </div>
                         <div class="screenshot-description">
                             <h4><i class="bi bi-window me-2 text-secondary"></i>Main Window</h4>
-                            <p>Toggle capturing and choose your target capture area from a clean interface.</p>
+                            <p>Toggle capturing, choose your target area, and browse recent thumbnail previews (double-click to open, right-click to copy) with magnetic edge snapping.</p>
                         </div>
                     </div>
 
@@ -271,7 +273,7 @@
                         </div>
                         <div class="screenshot-description">
                             <h4><i class="bi bi-gear me-2 text-secondary"></i>Advanced Settings</h4>
-                            <p>Configure save formats, duplicate skipping, hotkeys, and 19 UI languages.</p>
+                            <p>Customize the save folder, formats, duplicate skipping, hotkeys, and switch across 19 UI languages instantly without restarting.</p>
                         </div>
                     </div>
                 </div>
@@ -295,8 +297,8 @@
                 <a href="https://forest.watch.impress.co.jp/docs/digest/2114216.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="/img/goforest.gif" alt="Impress MadonoMori">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/5d48ee097a0187272fbc9559465bda9a2dc6f24519f93f32474714a53ea3b854" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
+                <a href="https://www.virustotal.com/gui/file/c136fee0d1c4ae0502dcd8901dee2238bf737423faa8035c1b5cbc2618cc3fed" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/64)
                 </a>
             </div>
         </div>
@@ -357,7 +359,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-usb-drive"></i></div>
                             <h3>19 Languages &amp; Portable</h3>
-                            <p>Runs directly from a USB drive with zero installation and supports 19 UI languages out of the box.</p>
+                            <p>Zero-install USB utility with instant restart-free switching across 19 languages and customizable save folders.</p>
                         </div>
                     </div>
                 </div>
@@ -393,7 +395,7 @@
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">Auto-Save &amp; AI</h3>
-                            <p class="small text-white-50 mb-0">Images save by date in <code>Capture/</code>—drop them into your AI assistant to build guides in minutes.</p>
+                            <p class="small text-white-50 mb-0">Images save by date in <code>Capture/</code> (or your custom folder). Review recent thumbnails and drop them into AI to build guides.</p>
                         </div>
                     </div>
                 </div>
@@ -429,7 +431,7 @@
                                 <li><i class="bi bi-info-circle text-warning"></i><span>20 captures/session trial on corporate PCs</span></li>
                             </ul>
 
-                            <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                            <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
                                 <i class="bi bi-download"></i>Download Free (ZIP)
                             </a>
                         </div>
@@ -569,7 +571,7 @@
                             </h3>
                             <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes. Because ClickCapture is an indie utility without an EV code signing certificate, Windows may show a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to start (<a href="https://www.virustotal.com/gui/file/5d48ee097a0187272fbc9559465bda9a2dc6f24519f93f32474714a53ea3b854" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/67)</a>).
+                                    Yes. Because ClickCapture is an indie utility without an EV code signing certificate, Windows may show a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to start (<a href="https://www.virustotal.com/gui/file/c136fee0d1c4ae0502dcd8901dee2238bf737423faa8035c1b5cbc2618cc3fed" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/64)</a>).
                                 </div>
                             </div>
                         </div>
@@ -640,23 +642,29 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.7.0</span>
-                            <span class="text-white-50 small">2026.11.07</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.26.0</span>
+                            <span class="text-white-50 small">2026.12.26</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Improved license authentication and background verification (extended offline grace period, license seat protection, security enhancements), plus enhanced capture stability across display environments.
+                            Added instant UI language switching without restarting, customizable capture save folder (with reset to default <code>Capture</code> folder), recent capture thumbnail previews (double-click to open, right-click to copy), magnetic window snapping to screen edges and corners, and minor UI/capture stability fixes.
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>View previous releases (10)
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (11)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Improved license authentication and background verification (extended offline grace period, license seat protection, security enhancements), plus enhanced capture stability across display environments.
+                                                </div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.11.3.0</span> <span class="text-white-50 small">2026.11.03</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">

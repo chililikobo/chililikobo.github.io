@@ -21,9 +21,9 @@
 	</Company_Info>
 	<Program_Info>
 		<Program_Name>ClickCapture</Program_Name>
-		<Program_Version>26.11.7.0</Program_Version>
-		<Program_Release_Month>11</Program_Release_Month>
-		<Program_Release_Day>7</Program_Release_Day>
+		<Program_Version>26.12.26.0</Program_Version>
+		<Program_Release_Month>12</Program_Release_Month>
+		<Program_Release_Day>26</Program_Release_Day>
 		<Program_Release_Year>2026</Program_Release_Year>
 		<Program_Cost_Dollars>0</Program_Cost_Dollars>
 		<Program_Cost_Other_CP />
@@ -33,7 +33,7 @@
 		<Program_Install_Support>No Install Support</Program_Install_Support>
 		<Program_OS_Support>Win11,WinServer</Program_OS_Support>
     <Program_Language>Arabic,Chinese (Simplified),Chinese (Traditional),Dutch,English,French,German,Hindi,Indonesian,Italian,Japanese,Korean,Polish,Portuguese (Brazilian),Russian,Spanish,Thai,Turkish,Vietnamese</Program_Language>
-    <Program_Change_Info>Improved license authentication and background verification, enhanced capture stability and overall performance</Program_Change_Info>
+    <Program_Change_Info>Added instant restart-free UI language switching, customizable capture save folder, recent capture thumbnail previews, magnetic window snapping, and stability fixes</Program_Change_Info>
     <Program_Specific_Category>Utilities</Program_Specific_Category>
 		<Program_Category_Class>Graphic Apps::Screen Capture</Program_Category_Class>
 		<Program_System_Requirements>Windows 11 or Windows Server 2025 (64-bit)</Program_System_Requirements>
@@ -57,7 +57,7 @@
 			<Char_Desc_45>Automated screenshot saver synced to clicks.</Char_Desc_45>
 			<Char_Desc_80>Auto-captures and saves screenshots in sync with your left-click operations.</Char_Desc_80>
 			<Char_Desc_250>ClickCapture is a background utility that automatically captures screenshots in sync with your mouse's left-click actions. Record your entire workflow as images without conscious effort. Smart filtering prevents saving duplicate identical images.</Char_Desc_250>
-      <Char_Desc_450>ClickCapture is a background utility that automatically captures and saves screenshots in sync with your left-click operations. Ideal for creating operation manuals, it features Smart Duplicate Filtering to prevent saving unchanged screens. It requires no installation, runs quietly, and can be toggled via a customizable hotkey (default is F9, F8 also available). Fully functional for personal use, with a 20-capture free trial for enterprise domains.</Char_Desc_450>
+      <Char_Desc_450>ClickCapture is a background utility that automatically captures and saves screenshots in sync with your left-click operations. Ideal for creating operation manuals, it features Smart Duplicate Filtering to prevent saving unchanged screens. It requires no installation, runs quietly, and toggles via a customizable hotkey (F9 default, F8 available). Fully functional for personal use, with a 20-capture free trial for enterprise domains.</Char_Desc_450>
       <Char_Desc_2000>
         Everything you need, captured just by clicking.
 
@@ -66,8 +66,11 @@
         Key Features:
         - Click-Synced Capture: Automatically saves the target window or entire screen as an image every time you click.
         - Smart Duplicate Filtering: Intelligently skips saving if the screen remains unchanged, preventing your folders from overflowing with identical images.
+        - Recent Thumbnail Previews: Double-click a thumbnail to open it in the default viewer, or right-click to copy it to the clipboard.
+        - Custom Save Folder &amp; Window Snapping: Choose any capture save folder (with reset to default) and snap the window magnetically to screen edges and corners.
         - Auto Clipboard Transfer: Copies the captured image directly to your clipboard for instant pasting.
-        - Instant ON/OFF via Hotkey: If you no longer need to capture during your work, simply press the assigned hotkey (default is "F9", "F8" is also available) to instantly toggle the capture feature ON or OFF.
+        - Instant ON/OFF via Hotkey: Press the assigned hotkey (default "F9", or "F8") to toggle capture ON or OFF.
+        - Instant 19-Language UI: Switch languages immediately without restarting the application.
         - Lightweight &amp; Portable: Requires no installation and no runtimes. Runs as a single, standalone executable in the system tray.
 
 				Main Use Cases:

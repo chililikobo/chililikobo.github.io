@@ -50,19 +50,21 @@
           "name": "ClickCapture",
           "operatingSystem": "Windows 11, Windows Server 2025 (x64)",
           "applicationCategory": "UtilitiesApplication",
-          "softwareVersion": "26.11.7.0",
+          "softwareVersion": "26.12.26.0",
           "inLanguage": "ja",
           "description": "インストール不要で使えるWindows PSR（ステップ記録ツール）代替ユーティリティ。マウスの左クリックに連動して画面キャプチャを自動保存し、セットアップ手順や作業記録を効率化します。",
           "featureList": [
             "マウスの左クリックに連動したアクティブウィンドウ／全画面の自動連番キャプチャ",
             "Ctrlキー＋ドラッグによる任意の矩形範囲キャプチャ",
             "画面変化がないクリックを自動で省く重複画像スキップ機能",
-            "ホットキー（F9 / F8）による即座のON/OFF切替とクリップボード自動転送",
+            "直近のキャプチャ履歴サムネイル（ダブルクリックで既定ビューワー起動・右クリックでコピー）",
+            "保存先フォルダーの任意変更（既定Captureへのリセット対応）と画面端・四隅マグネット吸着",
+            "再起動不要の全19言語即時切替・ホットキー（F9 / F8）切替・クリップボード自動転送",
             "AIアシスタント連携による2分間の手順書自動生成ワークフローに最適",
-            "全19言語UI対応・USBポータブル・インストール不要・レジストリ不使用"
+            "USBポータブル・インストール不要・レジストリ不使用"
           ],
           "url": "https://chililikobo.github.io/clickcapture.html",
-          "downloadUrl": "https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip",
+          "downloadUrl": "https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip",
           "image": "https://chililikobo.github.io/img/clickcapture-main.png",
           "author": {
             "@type": "Organization",
@@ -101,7 +103,7 @@
               "name": "起動時に「WindowsによってPCが保護されました」（SmartScreen）と表示されますが安全ですか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "はい、安全です。高額なEVコードサイン証明書を組み込んでいないため警告が出る場合があります。「詳細情報」→「実行」で起動できます。VirusTotalで検知ゼロ（0/67）を確認済みです。"
+                "text": "はい、安全です。高額なEVコードサイン証明書を組み込んでいないため警告が出る場合があります。「詳細情報」→「実行」で起動できます。VirusTotalで検知ゼロ（0/64）を確認済みです。"
               }
             },
             {
@@ -154,7 +156,7 @@
                 <span class="sticky-cta-title">ClickCapture</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>無料ダウンロード
                 </a>
                 <a href="#pro-plans" class="btn-v2-secondary">
@@ -187,7 +189,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                     </a>
                     <a href="#pro-plans" class="btn-v2-secondary">
@@ -241,7 +243,7 @@
                         </div>
                         <div class="screenshot-description">
                             <h4><i class="bi bi-window me-2 text-secondary"></i>メインウィンドウ</h4>
-                            <p>キャプチャのON/OFFや対象エリアの選択をシンプルに操作できます。</p>
+                            <p>ON/OFFや対象エリアの選択、直近の履歴サムネイル確認（ダブルクリック起動・右クリックコピー）に対応。画面の端や四隅に吸着できます。</p>
                         </div>
                     </div>
 
@@ -271,7 +273,7 @@
                         </div>
                         <div class="screenshot-description">
                             <h4><i class="bi bi-gear me-2 text-secondary"></i>詳細設定</h4>
-                            <p>保存形式、重複スキップ条件、ホットキー、全19言語の表示切替に対応しています。</p>
+                            <p>保存先フォルダーの任意変更、保存形式、重複スキップ条件、ホットキー、再起動不要の全19言語即時切替に対応しています。</p>
                         </div>
                     </div>
                 </div>
@@ -295,8 +297,8 @@
                 <a href="https://forest.watch.impress.co.jp/docs/digest/2114216.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="/img/goforest.gif" alt="窓の杜">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/5d48ee097a0187272fbc9559465bda9a2dc6f24519f93f32474714a53ea3b854" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
+                <a href="https://www.virustotal.com/gui/file/c136fee0d1c4ae0502dcd8901dee2238bf737423faa8035c1b5cbc2618cc3fed" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/64)
                 </a>
             </div>
         </div>
@@ -357,7 +359,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-usb-drive"></i></div>
                             <h3>全19言語＆USBポータブル</h3>
-                            <p>インストール不要でUSBメモリから即起動。世界19言語に対応し、どんなPC現場でもすぐ使えます。</p>
+                            <p>インストール不要でUSBから即起動。再起動不要の19言語即時切替や保存先フォルダーの任意変更に対応。</p>
                         </div>
                     </div>
                 </div>
@@ -393,7 +395,7 @@
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">自動保存・AI連携</h3>
-                            <p class="small text-white-50 mb-0"><code>Capture</code>フォルダに日付別の連番で蓄積。そのままAIに渡して手順書を自動生成できます。</p>
+                            <p class="small text-white-50 mb-0">既定の<code>Capture</code>フォルダ（設定で任意変更可）へ日付連番で保存。履歴サムネイルで素早く確認し、AIで手順書化できます。</p>
                         </div>
                     </div>
                 </div>
@@ -429,7 +431,7 @@
                                 <li><i class="bi bi-info-circle text-warning"></i><span>企業PCは1回20枚まで無料試用可</span></li>
                             </ul>
 
-                            <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture261170.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                            <a href="https://github.com/chililikobo/ClickCapture/releases/latest/download/ClickCapture.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
                                 <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                             </a>
                         </div>
@@ -569,7 +571,7 @@
                             </h3>
                             <div id="faq-c3" class="accordion-collapse collapse" aria-labelledby="faq-h3" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    はい、安全です。インディー開発によるソフトウェアであり高額なEVコードサイン証明書を組み込んでいないため、初回起動時に警告画面が表示される場合があります。<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/5d48ee097a0187272fbc9559465bda9a2dc6f24519f93f32474714a53ea3b854" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotalスキャンレポートを見る (0/67)</a>）。
+                                    はい、安全です。インディー開発によるソフトウェアであり高額なEVコードサイン証明書を組み込んでいないため、初回起動時に警告画面が表示される場合があります。<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/c136fee0d1c4ae0502dcd8901dee2238bf737423faa8035c1b5cbc2618cc3fed" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotalスキャンレポートを見る (0/64)</a>）。
                                 </div>
                             </div>
                         </div>
@@ -640,23 +642,29 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.7.0</span>
-                            <span class="text-white-50 small">2026.11.07</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.26.0</span>
+                            <span class="text-white-50 small">2026.12.26</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            ライセンス認証およびバックグラウンド検証処理を改善（オフライン猶予期間延長、移行時のライセンス枠保護、セキュリティ強化）し、各種環境での動作安定性を向上。
+                            再起動不要のUI言語即時切替、キャプチャ保存先フォルダーの任意変更（既定の<code>Capture</code>へのリセット対応）、直近のキャプチャ履歴サムネイル（ダブルクリックで既定ビューワー起動・右クリックでコピー）、画面端・四隅へのマグネット吸着機能を追加し、UI表示・キャプチャ処理の不具合修正と安定性を向上。
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（10件）
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（11件）
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.7.0</span> <span class="text-white-50 small">2026.11.07</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    ライセンス認証およびバックグラウンド検証処理を改善（オフライン猶予期間延長、移行時のライセンス枠保護、セキュリティ強化）し、各種環境での動作安定性を向上。
+                                                </div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.11.3.0</span> <span class="text-white-50 small">2026.11.03</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">

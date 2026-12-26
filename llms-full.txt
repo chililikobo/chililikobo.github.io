@@ -9,7 +9,7 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 
 ---
 
-## 1. ClickCapture (v26.11.7.0)
+## 1. ClickCapture (v26.12.26.0)
 - **URL (JP)**: https://chililikobo.github.io/clickcapture.html
 - **URL (EN)**: https://chililikobo.github.io/en/clickcapture.html
 - **Download**: https://github.com/chililikobo/ClickCapture/releases/latest
@@ -20,16 +20,18 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
   - Left-click synced active-window or full-screen sequential capture
   - Ctrl+drag rectangular area capture (red frame / dot indicator)
   - Smart duplicate skipping when screen is unchanged
+  - Recent capture thumbnail previews (double-click to open in default viewer, right-click to copy to clipboard)
+  - Customizable capture save folder (with reset to default `Capture` folder) & magnetic window snapping to screen edges/corners
   - Hotkey ON/OFF toggle (`F9` default / `F8`) & clipboard auto-transfer
   - Ideal for 2-minute AI documentation workflows (feed images into ChatGPT/Claude/Gemini)
-  - 19 UI languages; USB portable; zero installation
+  - Instant restart-free switching across 19 UI languages; USB portable; zero installation
 - **Requirements**: Windows 11 / Windows Server 2025 (x64), Administrator privileges (required for global mouse hooks)
 - **Pricing & Licensing**:
   - Free Edition: 100% free & unlimited for personal use. Corporate/domain-joined PCs include a 20-capture free trial per session.
   - Pro Edition: Identical features, unlimited corporate/commercial use (up to 3 devices/license; 4+ concurrent locks automatically). Monthly $4 USD, Yearly $39 USD (1-month free trial on subscriptions), Lifetime $69 USD (one-time).
   - Buy: [Subscriptions](https://chililikobo.gumroad.com/l/ascvm) | [Lifetime](https://chililikobo.gumroad.com/l/jmial)
 - **External Listings**: Softpedia (100% CLEAN), Product Hunt, AlternativeTo, Vector, Impress MadonoMori (窓の杜)
-- **Security**: VirusTotal Clean (0/67)
+- **Security**: VirusTotal Clean (0/64)
 
 ---
 
