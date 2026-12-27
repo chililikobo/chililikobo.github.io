@@ -48,6 +48,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // --- 8. ホーム画面 製品カテゴリフィルター ---
     initProductFilter();
+
+    // --- 9. GA4 ダウンロード & Gumroad クリック計測 ---
+    initAnalyticsTracking();
 });
 
 // --- ヘッダーのリンクを英語対応にする ---
@@ -575,9 +578,192 @@ function initProductFilter() {
     });
 }
 
+// ==========================================
+// GA4 ダウンロード & Gumroad クリック計測
+// ==========================================
+const GITHUB_REPO_PRODUCTS = {
+    'clickcapture': 'ClickCapture',
+    'pinsharpico': 'PinSharp ICO',
+    'ohnukisanhub': 'Ohnuki-san Hub',
+    'robocopyscheduler': 'Robocopy Scheduler',
+    'simplestats': 'Simple Stats',
+    'aclmigrationchecker': 'ACL Migration Checker',
+    'logontime': 'LogonTime',
+    'definitelyworking': 'DefinitelyWorking'
+};
+
+const GUMROAD_PRODUCTS = {
+    'ascvm': { product: 'ClickCapture', defaultPlan: 'subscription' },
+    'jmial': { product: 'ClickCapture', defaultPlan: 'lifetime' },
+    'rskilq': { product: 'Ohnuki-san Hub', defaultPlan: 'subscription' },
+    'eriiyv': { product: 'Ohnuki-san Hub', defaultPlan: 'lifetime' },
+    'phbykc': { product: 'Robocopy Scheduler', defaultPlan: 'subscription' },
+    'ptkjs': { product: 'Robocopy Scheduler', defaultPlan: 'lifetime' },
+    'vefjk': { product: 'PinSharp ICO', defaultPlan: 'lifetime' }
+};
+
+function getPageLanguage() {
+    if (window.location.pathname.includes('/en/') || (document.documentElement.lang || '').toLowerCase().startsWith('en')) {
+        return 'en';
+    }
+    return 'ja';
+}
+
+function getCtaLocation(anchor) {
+    if (anchor.dataset && anchor.dataset.ctaLocation) {
+        return anchor.dataset.ctaLocation;
+    }
+    if (anchor.closest('.sticky-cta-bar')) return 'sticky_bar';
+    if (anchor.closest('.pricing-card')) return 'pricing_card';
+    if (anchor.closest('.free-cta-card')) return 'free_cta_card';
+    if (anchor.closest('.home-product-card')) return 'home_card';
+    if (anchor.closest('.hero-cta-group, .hero-v2, .hero-section')) return 'hero';
+    if (anchor.closest('#header-placeholder, nav.navbar')) return 'header';
+    if (anchor.closest('#footer-placeholder, footer')) return 'footer';
+    return 'other';
+}
+
+function detectFallbackProductName(anchor) {
+    const homeCard = anchor.closest('.home-product-card');
+    if (homeCard) {
+        const titleEl = homeCard.querySelector('.home-product-title');
+        if (titleEl) {
+            const name = titleEl.textContent.trim();
+            if (name) return name;
+        }
+    }
+
+    const ldScripts = document.querySelectorAll('script[type="application/ld+json"]');
+    for (let i = 0; i < ldScripts.length; i++) {
+        try {
+            const data = JSON.parse(ldScripts[i].textContent);
+            const items = Array.isArray(data && data['@graph']) ? data['@graph'] : [data];
+            for (let j = 0; j < items.length; j++) {
+                const item = items[j];
+                if (item && item['@type'] === 'SoftwareApplication' && typeof item.name === 'string') {
+                    const name = item.name.trim();
+                    if (name && name !== '[TOOL_NAME]') return name;
+                }
+            }
+        } catch (_) {}
+    }
+
+    const fallbackEl = document.querySelector('.sticky-cta-title') || document.querySelector('h1.hero-v2-title');
+    if (fallbackEl) {
+        const name = fallbackEl.textContent.replace(/\s+/g, ' ').trim();
+        if (name && name !== '[TOOL_NAME]') return name;
+    }
+
+    return '';
+}
+
+function detectFallbackPlanType(anchor) {
+    const card = anchor.closest('.pricing-card');
+    const text = card ? card.textContent : (anchor.textContent || '');
+    if (/月額|monthly|\/\s*mo/i.test(text)) return 'monthly';
+    if (/年額|yearly|\/\s*yr|\/\s*年/i.test(text)) return 'yearly';
+    return 'lifetime';
+}
+
+function sendGaEvent(eventName, params) {
+    if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params);
+    }
+}
+
+function initAnalyticsTracking() {
+    if (window._analyticsTrackingBound) return;
+    window._analyticsTrackingBound = true;
+
+    document.addEventListener('click', function (e) {
+        const anchor = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!anchor) return;
+
+        const rawHref = (anchor.getAttribute('href') || '').trim();
+        if (!rawHref || rawHref.startsWith('#') || /^javascript:/i.test(rawHref)) return;
+
+        let url;
+        try {
+            url = new URL(anchor.href, window.location.href);
+        } catch (_) {
+            return;
+        }
+
+        const host = url.hostname.toLowerCase();
+
+        // Gumroad クリック計測
+        if (host === 'gumroad.com' || host.endsWith('.gumroad.com')) {
+            const match = url.pathname.match(/^\/l\/([^/?#]+)/i);
+            const gumroadCode = match ? match[1] : '';
+            const mapped = gumroadCode ? GUMROAD_PRODUCTS[gumroadCode.toLowerCase()] : null;
+            const productName = (anchor.dataset && anchor.dataset.productName)
+                || (mapped && mapped.product)
+                || detectFallbackProductName(anchor)
+                || gumroadCode
+                || 'unknown';
+
+            let planType;
+            if (anchor.dataset && anchor.dataset.planType) {
+                planType = anchor.dataset.planType;
+            } else if (url.searchParams.get('yearly') === 'true') {
+                planType = 'yearly';
+            } else if (url.searchParams.get('monthly') === 'true') {
+                planType = 'monthly';
+            } else if (mapped && mapped.defaultPlan) {
+                planType = mapped.defaultPlan;
+            } else {
+                planType = detectFallbackPlanType(anchor);
+            }
+
+            sendGaEvent('gumroad_click', {
+                product_name: productName,
+                plan_type: planType,
+                gumroad_id: gumroadCode || 'unknown',
+                cta_location: getCtaLocation(anchor),
+                page_lang: getPageLanguage(),
+                link_url: url.href
+            });
+            return;
+        }
+
+        // GitHub Releases ダウンロードクリック計測
+        if (host === 'github.com') {
+            const ghMatch = url.pathname.match(/^\/chililikobo\/([^/]+)\/releases(?:\/(.*))?$/i);
+            if (!ghMatch) return;
+
+            const repoName = ghMatch[1];
+            const restPath = ghMatch[2] || '';
+            const isDirectDownload = /(?:^|\/)download\/[^/]+$/i.test(restPath) || /\.(zip|exe|msi|7z|tar\.gz)$/i.test(url.pathname);
+            const isDownloadButton = anchor.classList.contains('btn-v2-primary')
+                || anchor.classList.contains('btn-v2-secondary')
+                || anchor.classList.contains('home-btn-dl')
+                || (anchor.dataset && anchor.dataset.gaEvent === 'download_click');
+
+            if (!isDirectDownload && !isDownloadButton) return;
+
+            const fileName = isDirectDownload
+                ? decodeURIComponent(url.pathname.split('/').pop() || '')
+                : 'releases_latest';
+            const productName = (anchor.dataset && anchor.dataset.productName)
+                || GITHUB_REPO_PRODUCTS[repoName.toLowerCase()]
+                || detectFallbackProductName(anchor)
+                || repoName;
+
+            sendGaEvent('download_click', {
+                product_name: productName,
+                cta_location: getCtaLocation(anchor),
+                file_name: fileName,
+                page_lang: getPageLanguage(),
+                link_url: url.href
+            });
+        }
+    });
+}
+
 // グローバルスコープへの明示的な登録（HTMLのインライン onclick からの確実な呼び出しを担保）
 window.openGallery = openGallery;
 window.galleryNav = galleryNav;
 window.showImage = showImage;
 window.copyToClipboard = copyToClipboard;
 window.initSidebarLegalLinks = initSidebarLegalLinks;
+window.initAnalyticsTracking = initAnalyticsTracking;
