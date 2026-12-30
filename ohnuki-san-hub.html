@@ -50,7 +50,7 @@
           "name": "Ohnuki-san Hub",
           "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)",
           "applicationCategory": "BusinessApplication",
-          "softwareVersion": "26.12.24.1",
+          "softwareVersion": "26.12.30.0",
           "inLanguage": "ja",
           "description": "Ohnuki-sanシリーズのFree（旧Lite）・Pro（旧Plus）・Dashboardを1本に統合。オフライン対応のポータブルPC調査ツール作成から、複数台HTMLレポートの集計・無制限Excel用CSV出力まで完結するWindows IT資産管理コンソール。",
           "featureList": [
@@ -133,7 +133,7 @@
               "name": ".NET のインストールは必要ですか？SmartScreen 警告が出た場合は？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Native AOTビルドのため.NETランタイムやレジストリ変更は不要です。SmartScreen表示時は「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/65）を確認済みです。"
+                "text": "Native AOTビルドのため.NETランタイムやレジストリ変更は不要です。SmartScreen表示時は「詳細情報」→「実行」で起動でき、VirusTotalで検知ゼロ（0/67）を確認済みです。"
               }
             }
           ]
@@ -284,8 +284,8 @@
                     <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
                 </a>
                 <span class="trust-vt-pill"><i class="bi bi-wifi-off"></i>スキャナー外部送信ゼロ</span>
-                <a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/65)
+                <a href="https://www.virustotal.com/gui/file/26d99b60b945445c40b72f95d440d57bad06bbef45052422dce89973f6ccc5c4?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
                 </a>
             </div>
         </div>
@@ -669,7 +669,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です。SmartScreen 表示時は<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/65)</a>）。
+                                    Native AOT ビルドのため .NET ランタイムのインストールやレジストリ変更は不要です。SmartScreen 表示時は<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます（<a href="https://www.virustotal.com/gui/file/26d99b60b945445c40b72f95d440d57bad06bbef45052422dce89973f6ccc5c4?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/67)</a>）。
                                 </div>
                             </div>
                         </div>
@@ -682,23 +682,27 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.24.1</span>
-                            <span class="text-white-50 small">2026.12.24</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.30.0</span>
+                            <span class="text-white-50 small">2026.12.30</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            セキュリティソフトによる誤検知リスクの低減と運用簡素化のため、調査完了後の OhnukiSan.exe 本体自己削除オプションを廃止し、ワンショット自動削除を ohnuki-pro.dat の自動削除のみに一本化（既存 .dat 互換維持、内蔵スキャナー v26.12.24.1 同梱）。
+                            セキュリティソフト誤検知対策を大幅強化（取得項目・展開方式・既存ライセンス互換性は100%維持、内蔵スキャナー v26.12.30.0 同梱）。診断完了後のレポート表示を [Enter] キー対話プロンプト方式へ変更（<code>--open</code> / <code>-n</code>・<code>--no-open</code> 対応）、Wi-Fi 取得での <code>netsh.exe</code> 廃止と <code>wlanapi.dll</code> 直接化、プロセス・ディスク・ログ取得の低権限化、Native AOT 最適化によるスキャナー約22%軽量化、PEバージョン情報改善および Deflate 圧縮ストリーム内蔵方式（メモリ上解凍・一時ファイル不使用）への変更を実施。
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（5件）
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（6件）
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.24.1</span> <span class="text-white-50 small">2026.12.24</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">セキュリティソフトによる誤検知リスクの低減と運用簡素化のため、調査完了後の OhnukiSan.exe 本体自己削除オプションを廃止し、ワンショット自動削除を ohnuki-pro.dat の自動削除のみに一本化（既存 .dat 互換維持、内蔵スキャナー v26.12.24.1 同梱）。</div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.12.24.0</span> <span class="text-white-50 small">2026.12.24</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">調査ツール書き出し処理（ZIP・フォルダ／USB）を一時ファイル（.tmp）不使用の直接書き出しへ改善し、同一内容の OhnukiSan.exe が既にある場合は不要な上書きをスキップするよう最適化（内蔵スキャナー v26.12.24.0 同梱）。</div>

@@ -129,9 +129,9 @@
                 </a>
             </div>
 
-            <a href="/en/clickcapture.html" class="hero-news-pill">
+            <a href="/en/ohnuki-san-hub.html" class="hero-news-pill">
                 <span class="hero-news-badge">NEW</span>
-                <span>2026.12.26 · ClickCapture v26.12.26.0 Released</span>
+                <span>2026.12.30 · Ohnuki-san Hub v26.12.30.0 Released</span>
                 <i class="bi bi-arrow-right-short"></i>
             </a>
         </div>
@@ -371,6 +371,20 @@
                     <!-- Latest 3 -->
                     <div class="accordion-item">
                         <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-34">
+                                <span class="home-info-date">2026.12.30</span> Ohnuki-san Hub v26.12.30.0 Update
+                            </button>
+                        </h3>
+                        <div id="info-item-34" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                            <div class="accordion-body">
+                                Bundled OhnukiSan.exe v26.12.30.0 with major antivirus false-positive reductions while preserving 100% data parity, deployment formats, and license compatibility. Replaced automatic post-scan browser launch with a localized [Enter] key prompt (added <code>--open</code> and <code>-n</code> / <code>--no-open</code>), removed <code>netsh.exe</code> subprocess calls in favor of direct <code>wlanapi.dll</code> queries, lowered process/disk/event-log privilege access, trimmed <code>OhnukiSan.exe</code> by ~22% via Native AOT optimization, embedded native PE <code>VERSIONINFO</code> metadata, and stored the bundled scanner as an in-memory Deflate stream (zero temp files).
+                                <div class="mt-2"><a href="/en/ohnuki-san-hub.html" class="text-accent text-decoration-none fw-semibold">View Ohnuki-san Hub →</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-33">
                                 <span class="home-info-date">2026.12.26</span> ClickCapture v26.12.26.0 Update
                             </button>
@@ -397,29 +411,28 @@
                         </div>
                     </div>
 
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-31">
-                                <span class="home-info-date">2026.12.24</span> Ohnuki-san Hub v26.12.24.1 Update
-                            </button>
-                        </h3>
-                        <div id="info-item-31" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                            <div class="accordion-body">
-                                Bundled OhnukiSan.exe v26.12.24.1. Removed the post-scan OhnukiSan.exe self-deletion option to reduce antivirus false-positive triggers and simplify one-shot operation; one-shot auto-deletion now deletes ohnuki-pro.dat only (existing .dat files remain compatible).
-                                <div class="mt-2"><a href="/en/ohnuki-san-hub.html" class="text-accent text-decoration-none fw-semibold">View Ohnuki-san Hub →</a></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Older Announcements (30 items collapsed) -->
+                    <!-- Older Announcements (31 items collapsed) -->
                     <div class="accordion-item">
                         <h3 class="accordion-header" id="olderInfoHeading">
                             <button id="olderInfoBtn" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderInfoCollapse" aria-expanded="false" aria-controls="olderInfoCollapse">
-                                <i class="bi bi-clock-history me-2"></i>View Older Announcements (30)
+                                <i class="bi bi-clock-history me-2"></i>View Older Announcements (31)
                             </button>
                         </h3>
                         <div id="olderInfoCollapse" class="accordion-collapse collapse" aria-labelledby="olderInfoHeading">
                             <div class="accordion accordion-flush" id="olderInfoAccordion">
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-31">
+                                            <span class="home-info-date">2026.12.24</span> Ohnuki-san Hub v26.12.24.1 Update
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-31" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            Bundled OhnukiSan.exe v26.12.24.1. Removed the post-scan OhnukiSan.exe self-deletion option to reduce antivirus false-positive triggers and simplify one-shot operation; one-shot auto-deletion now deletes ohnuki-pro.dat only (existing .dat files remain compatible).
+                                        </div>
+                                    </div>
+                                </div>
 
                                 <div class="accordion-item">
                                     <h3 class="accordion-header">

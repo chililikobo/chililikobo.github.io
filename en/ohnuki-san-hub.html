@@ -50,7 +50,7 @@
           "name": "Ohnuki-san Hub",
           "operatingSystem": "Windows 10, Windows 11, Windows Server (x64)",
           "applicationCategory": "BusinessApplication",
-          "softwareVersion": "26.12.24.1",
+          "softwareVersion": "26.12.30.0",
           "inLanguage": "en",
           "description": "Unifies Ohnuki-san Free (formerly Lite), Pro (formerly Plus), and Dashboard into one offline-ready Windows IT asset management console for portable scanner export and unlimited CSV fleet analytics.",
           "featureList": [
@@ -133,7 +133,7 @@
               "name": "Is .NET required? What about Windows SmartScreen prompts?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No runtime or registry changes required (Native AOT). Click More info then Run anyway on SmartScreen prompts. VirusTotal reports 0/65 detections."
+                "text": "No runtime or registry changes required (Native AOT). Click More info then Run anyway on SmartScreen prompts. VirusTotal reports 0/67 detections."
               }
             }
           ]
@@ -284,8 +284,8 @@
                     <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
                 </a>
                 <span class="trust-vt-pill"><i class="bi bi-wifi-off"></i>Zero Scanner Uploads</span>
-                <a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/65)
+                <a href="https://www.virustotal.com/gui/file/26d99b60b945445c40b72f95d440d57bad06bbef45052422dce89973f6ccc5c4?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
                 </a>
             </div>
         </div>
@@ -669,7 +669,7 @@
                             </h3>
                             <div id="faq-c5" class="accordion-collapse collapse" aria-labelledby="faq-h5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    No runtime or registry changes are required (Native AOT). On SmartScreen prompts, click <strong class="text-white">"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/761e1fbde0afc82d734a90fe12588c68acc2a4aecfe92ed5c4a066f4d3bd4b83?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/65)</a>).
+                                    No runtime or registry changes are required (Native AOT). On SmartScreen prompts, click <strong class="text-white">"More info" → "Run anyway"</strong> (<a href="https://www.virustotal.com/gui/file/26d99b60b945445c40b72f95d440d57bad06bbef45052422dce89973f6ccc5c4?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/67)</a>).
                                 </div>
                             </div>
                         </div>
@@ -682,23 +682,27 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.24.1</span>
-                            <span class="text-white-50 small">2026.12.24</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.30.0</span>
+                            <span class="text-white-50 small">2026.12.30</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Removed the post-scan OhnukiSan.exe self-deletion option to reduce antivirus false-positive triggers and simplify one-shot operation; one-shot auto-deletion now focuses solely on ohnuki-pro.dat while keeping backward compatibility with existing .dat files (bundles OhnukiSan.exe v26.12.24.1).
+                            Implemented major antivirus false-positive reductions while preserving 100% data parity, deployment formats, and license compatibility (bundles OhnukiSan.exe v26.12.30.0). Replaced automatic post-scan browser launch with a localized [Enter] key prompt (added <code>--open</code> and <code>-n</code> / <code>--no-open</code> flags), removed <code>netsh.exe</code> subprocess calls in favor of direct <code>wlanapi.dll</code> queries, lowered process/disk/event-log privilege access, trimmed <code>OhnukiSan.exe</code> by ~22% via Native AOT optimization, embedded native PE <code>VERSIONINFO</code> metadata, and stored the bundled scanner as an in-memory Deflate stream (zero temp files).
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>View previous releases (5)
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (6)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.24.1</span> <span class="text-white-50 small">2026.12.24</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">Removed the post-scan OhnukiSan.exe self-deletion option to reduce antivirus false-positive triggers and simplify one-shot operation; one-shot auto-deletion now focuses solely on ohnuki-pro.dat while keeping backward compatibility with existing .dat files (bundles OhnukiSan.exe v26.12.24.1).</div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.12.24.0</span> <span class="text-white-50 small">2026.12.24</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">Improved scanner deployment (ZIP and folder/USB export) to write directly without temporary .tmp files and skip rewriting OhnukiSan.exe when an identical file already exists (bundles OhnukiSan.exe v26.12.24.0).</div>
