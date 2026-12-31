@@ -50,7 +50,7 @@
           "name": "PinSharp ICO",
           "operatingSystem": "Windows 10, Windows 11 (x64)",
           "applicationCategory": "MultimediaApplication",
-          "softwareVersion": "26.12.31.0",
+          "softwareVersion": "27.1.1.0",
           "inLanguage": "en",
           "description": "An ultra-crisp Windows icon builder engineered for 256px to 16px downscaling. Drag and drop or paste (Ctrl+V) images to generate multi-size ICO files, per-size images in the original format, or Web Favicon & PWA kits. Portable .NET 10 Native AOT executable with zero installation required.",
           "featureList": [
@@ -58,7 +58,7 @@
             "Drag-and-drop and portable Ctrl+V clipboard paste with instant auto-save without Save dialogs",
             "All 11 standard Windows icon sizes (16–256px), ICO, Same Format (per-size), and 10-file Web Favicon & PWA Kit with HTML tag copy",
             "Preview Studio with 3 backgrounds, pixel-accurate hover comparison loupe, per-size image switching/replacement, and shareable comparison card copy",
-            "Pro: JPEG, BMP, and WebP input, multi-file and recursive folder batch conversion, and Square/Rounded/Circle shape masks",
+            "Pro: JPEG, BMP, and WebP input, multi-file and recursive folder batch conversion with post-editing & batch re-export, non-destructive completed .ico re-editing, and Square/Rounded/Circle shape masks",
             "Pro: Local headless CLI automation, 16 UI languages, portable .NET 10 Native AOT"
           ],
           "url": "https://chililikobo.github.io/en/pinsharpico.html",
@@ -157,7 +157,7 @@
               "name": "Windows SmartScreen shows 'Windows protected your PC' on launch. Is it safe?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. As an indie-distributed binary without an EV code signing certificate, Windows may show a SmartScreen warning on first run. Click More info then Run anyway. VirusTotal reports 0/67 detections."
+                "text": "Yes. As an indie-distributed binary without an EV code signing certificate, Windows may show a SmartScreen warning on first run. Click More info then Run anyway. VirusTotal reports 0/66 detections."
               }
             }
           ]
@@ -310,8 +310,8 @@
                 <a href="https://www.vector.co.jp/soft/winnt/art/se529945.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/139ed3fbbf44e2c14e024d1effb1a6cdab5398df1b40d265bc709828634ba7a5" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
+                <a href="https://www.virustotal.com/gui/file/51829d45e02adc4e0e3faba18c6e0957b7384b6aaf3843b8fbf669402b1fcc03" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
         </div>
@@ -356,7 +356,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-file-earmark-image"></i></div>
                             <h3>Multi-Format &amp; Batch <span class="badge-pro">Pro</span></h3>
-                            <p>Adds JPEG, BMP, and WebP input plus batch conversion for multiple files and nested folders.</p>
+                            <p>Adds JPEG, BMP, and WebP input, post-batch editing/re-export, and non-destructive .ico re-editing.</p>
                         </div>
                     </div>
 
@@ -416,7 +416,7 @@
                                 <div class="step-card">
                                     <div class="step-num">02</div>
                                     <h3 class="h6 fw-bold text-white mb-2">Drop or Paste Images</h3>
-                                    <p class="small text-white-50 mb-0">Drop images/folders (Pro) or press <code>Ctrl+V</code>. Choose <code>ICO</code>, <code>Same Format</code>, or <code>Web Favicon Kit</code>.</p>
+                                    <p class="small text-white-50 mb-0">Drop images, existing .ico files (Pro), or folders (Pro), or press <code>Ctrl+V</code>. Choose <code>ICO</code>, <code>Same Format</code>, or <code>Web Favicon Kit</code>.</p>
                                 </div>
                             </div>
                             <div class="col-md-4">
@@ -566,7 +566,8 @@ PinSharpICO.exe --lang en</code></pre>
                             <p class="small fw-bold text-white mb-2">Everything in Free, plus:</p>
                             <ul class="pricing-list">
                                 <li><i class="bi bi-check2-circle text-accent"></i><span><strong>JPEG, BMP &amp; WebP</strong> input support</span></li>
-                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Multi-file &amp; recursive folder</strong> batch conversion</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Multi-file &amp; recursive folder</strong> batch conversion (with gallery &amp; batch re-export)</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Non-destructive completed <code>.ico</code> re-editing</strong> (size swap &amp; PNG/Favicon extract)</span></li>
                                 <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Rounded &amp; Circle</strong> anti-aliased shape masks</span></li>
                                 <li><i class="bi bi-check2-circle text-accent"></i><span>Custom output folder (<code>icons/</code> or any path) &amp; auto-numbering</span></li>
                                 <li><i class="bi bi-check2-circle text-accent"></i><span><strong>Headless CLI</strong> for local script automation</span></li>
@@ -777,7 +778,7 @@ PinSharpICO.exe --lang en</code></pre>
                             </h3>
                             <div id="faq-c8" class="accordion-collapse collapse" aria-labelledby="faq-h8" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes. Because this is an indie-developed binary without an EV code signing certificate, SmartScreen may display a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/139ed3fbbf44e2c14e024d1effb1a6cdab5398df1b40d265bc709828634ba7a5" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/67)</a>).
+                                    Yes. Because this is an indie-developed binary without an EV code signing certificate, SmartScreen may display a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/51829d45e02adc4e0e3faba18c6e0957b7384b6aaf3843b8fbf669402b1fcc03" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/66)</a>).
                                 </div>
                             </div>
                         </div>
@@ -791,23 +792,29 @@ PinSharpICO.exe --lang en</code></pre>
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.31.0</span>
-                            <span class="text-white-50 small">2026.12.31</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v27.1.1.0</span>
+                            <span class="text-white-50 small">2027.01.01</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Added Web Favicon &amp; PWA Kit mode (10 files + one-click HTML tag copy, CLI <code>-f favicon</code>), upgraded Preview Studio (3 background modes, pixel-accurate hover loupe, global Compare toggle <code>C</code>, shareable comparison Card copy), per-size image switching &amp; custom replacement, portable <code>Ctrl+V</code> clipboard paste (saved to <code>clipboard/</code>), plus UI readability and stability fixes (Free &amp; Pro).
+                            Added full post-conversion editing &amp; batch re-export for multi-file/folder conversions (navigator, thumbnail gallery popover, apply-to-all sync, LRU cache) and non-destructive completed <code>.ico</code> re-editing (embedded frame protection, size swap/add/remove, PNG/Favicon extraction, safe numbered saves) for Pro. Expanded the fixed window to <code>500 × 624</code> with clearer <code>customized (saved)</code> labels, updated 16-language localization, <code>settings.json</code> protection, and file-write retry stability fixes.
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>View previous releases (6)
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (7)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.31.0</span> <span class="text-white-50 small">2026.12.31</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Added Web Favicon &amp; PWA Kit mode (10 files + one-click HTML tag copy, CLI <code>-f favicon</code>), upgraded Preview Studio (3 background modes, pixel-accurate hover loupe, global Compare toggle <code>C</code>, shareable comparison Card copy), per-size image switching &amp; custom replacement, portable <code>Ctrl+V</code> clipboard paste (saved to <code>clipboard/</code>), plus UI readability and stability fixes (Free &amp; Pro).
+                                                </div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.12.20.0</span> <span class="text-white-50 small">2026.12.20</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">

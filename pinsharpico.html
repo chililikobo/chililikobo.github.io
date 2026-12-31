@@ -50,7 +50,7 @@
           "name": "PinSharp ICO",
           "operatingSystem": "Windows 10, Windows 11 (x64)",
           "applicationCategory": "MultimediaApplication",
-          "softwareVersion": "26.12.31.0",
+          "softwareVersion": "27.1.1.0",
           "inLanguage": "ja",
           "description": "16×16でもディテールを研ぎ澄ます高鮮鋭Windowsアイコンビルダー。ドラッグ＆ドロップやCtrl+V貼り付けでマルチサイズICO、元形式のサイズ別画像、Web用Favicon & PWA一式を全自動生成。インストール不要のポータブル（.NET 10 Native AOT）。",
           "featureList": [
@@ -58,7 +58,7 @@
             "ドラッグ＆ドロップ＆ポータブルなCtrl+Vクリップボード貼り付けで保存ダイアログ不要の自動保存",
             "Windows標準全11サイズ（16〜256px）対応・ICO／元拡張子（サイズ別）／Web用Favicon & PWA一式（全10ファイル＋HTMLタグコピー）出力",
             "プレビュースタジオ：3背景切替・ドット等倍ホバー比較ルーペ・サイズ別画像切替／個別差し替え・比較画像コピー",
-            "Pro版：PNGに加えJPEG/BMP/WebP対応・複数ファイル＆フォルダ再帰一括変換・形状マスク（四角・角丸・円形）",
+            "Pro版：PNGに加えJPEG/BMP/WebP対応・複数＆フォルダ一括変換（一覧切替・一括再出力）・完成済みICOの非破壊再編集・形状マスク（四角・角丸・円形）",
             "Pro版：コマンドライン（CLI）自動化対応・全16言語UI・完全ポータブル（Native AOT）"
           ],
           "url": "https://chililikobo.github.io/pinsharpico.html",
@@ -157,7 +157,7 @@
               "name": "起動時に「WindowsによってPCが保護されました」（SmartScreen）と表示されます。",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "個人開発の配布ファイルのため初回起動時に警告が出る場合があります。「詳細情報」→「実行」で起動できます。VirusTotalで検知ゼロ（0/67）を確認済みです。"
+                "text": "個人開発の配布ファイルのため初回起動時に警告が出る場合があります。「詳細情報」→「実行」で起動できます。VirusTotalで検知ゼロ（0/66）を確認済みです。"
               }
             }
           ]
@@ -310,8 +310,8 @@
                 <a href="https://www.vector.co.jp/soft/winnt/art/se529945.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/139ed3fbbf44e2c14e024d1effb1a6cdab5398df1b40d265bc709828634ba7a5" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
+                <a href="https://www.virustotal.com/gui/file/51829d45e02adc4e0e3faba18c6e0957b7384b6aaf3843b8fbf669402b1fcc03" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
         </div>
@@ -356,7 +356,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-file-earmark-image"></i></div>
                             <h3>複数形式＆一括変換 <span class="badge-pro">Pro</span></h3>
-                            <p>PNGに加えJPEG・BMP・WebPに対応。複数画像やフォルダごと（サブフォルダ再帰）まとめて変換できます。</p>
+                            <p>PNGに加えJPEG/BMP/WebP対応。一括変換後の再編集や完成済みICOの非破壊再編集にも対応します。</p>
                         </div>
                     </div>
 
@@ -416,7 +416,7 @@
                                 <div class="step-card">
                                     <div class="step-num">02</div>
                                     <h3 class="h6 fw-bold text-white mb-2">画像をドロップ／貼り付け</h3>
-                                    <p class="small text-white-50 mb-0">画像やフォルダ（Pro）をドロップ、または<code>Ctrl+V</code>で貼り付け。<code>ICO</code>・<code>元の拡張子</code>・<code>Web用Favicon一式</code>から選択。</p>
+                                    <p class="small text-white-50 mb-0">画像・既存.ico（Pro）・フォルダ（Pro）をドロップ、または<code>Ctrl+V</code>で貼り付け。<code>ICO</code>・<code>元の拡張子</code>・<code>Web用Favicon一式</code>から選択。</p>
                                 </div>
                             </div>
                             <div class="col-md-4">
@@ -566,7 +566,8 @@ PinSharpICO.exe --lang en</code></pre>
                             <p class="small fw-bold text-white mb-2">Free版の全機能に加えて：</p>
                             <ul class="pricing-list">
                                 <li><i class="bi bi-check2-circle text-accent"></i><span><strong>JPEG・BMP・WebP</strong> 形式の読み込みに対応</span></li>
-                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>複数ファイル＆フォルダ一括変換</strong>（サブフォルダ再帰）</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>複数ファイル＆フォルダ一括変換</strong>（一覧切替・一括再出力対応）</span></li>
+                                <li><i class="bi bi-check2-circle text-accent"></i><span><strong>完成済み <code>.ico</code> の非破壊再編集</strong>（サイズ差し替え・PNG/Favicon展開）</span></li>
                                 <li><i class="bi bi-check2-circle text-accent"></i><span><strong>角丸（Rounded）・円形（Circle）</strong>の形状マスク切り抜き</span></li>
                                 <li><i class="bi bi-check2-circle text-accent"></i><span>出力先指定（<code>icons/</code>・任意フォルダ）＆同名自動連番</span></li>
                                 <li><i class="bi bi-check2-circle text-accent"></i><span><strong>コマンドライン（CLI）</strong>でのローカル自動化</span></li>
@@ -777,7 +778,7 @@ PinSharpICO.exe --lang en</code></pre>
                             </h3>
                             <div id="faq-c8" class="accordion-collapse collapse" aria-labelledby="faq-h8" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    個人開発による配布ファイルのため、初回起動時にWindows SmartScreenの警告画面が表示される場合があります。画面上の<strong class="text-white">「詳細情報」→「実行」</strong>を選択して起動してください（<a href="https://www.virustotal.com/gui/file/139ed3fbbf44e2c14e024d1effb1a6cdab5398df1b40d265bc709828634ba7a5" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/67)</a>）。
+                                    個人開発による配布ファイルのため、初回起動時にWindows SmartScreenの警告画面が表示される場合があります。画面上の<strong class="text-white">「詳細情報」→「実行」</strong>を選択して起動してください（<a href="https://www.virustotal.com/gui/file/51829d45e02adc4e0e3faba18c6e0957b7384b6aaf3843b8fbf669402b1fcc03" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">VirusTotal スキャンレポートを見る (0/66)</a>）。
                                 </div>
                             </div>
                         </div>
@@ -792,24 +793,30 @@ PinSharpICO.exe --lang en</code></pre>
                         <div class="d-flex align-items-center justify-content-between gap-2 flex-wrap mb-1">
                             <div class="d-flex align-items-center gap-2 flex-wrap">
                                 <span class="badge-pro">Latest</span>
-                                <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.31.0</span>
-                                <span class="text-white-50 small">2026.12.31</span>
+                                <span class="badge bg-dark border border-secondary text-white font-monospace">v27.1.1.0</span>
+                                <span class="text-white-50 small">2027.01.01</span>
                             </div>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Web用Favicon &amp; PWA一式出力（全10ファイル＋HTMLタグワンクリックコピー、CLI <code>-f favicon</code> 対応）、プレビュースタジオ強化（3背景切替・ホバー比較ルーペ・比較トグル <code>C</code>・比較画像コピー）、サイズ別の画像切替・個別差し替え、およびポータブルな <code>Ctrl+V</code> クリップボード貼り付け（<code>clipboard/</code> 保存）を追加。視認性と安定性も改善（Free / Pro共通）。
+                            複数ファイル・フォルダ一括変換後のフル編集＆一括再出力（ナビゲーター／サムネイル一覧・全件適用・LRUキャッシュ）と、既存 <code>.ico</code> の非破壊再編集モード（独自フレーム保護・サイズ差し替え/追加・PNG/Favicon展開・連番安全保存）に対応（Pro）。ウィンドウを <code>500 × 624</code> に拡張し、<code>差し替え保存済</code> 表記・全16言語UI・<code>settings.json</code> 保護・書き出しリトライ等の安定性も強化。
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（6件）
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（7件）
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.31.0</span> <span class="text-white-50 small">2026.12.31</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Web用Favicon &amp; PWA一式出力（全10ファイル＋HTMLタグワンクリックコピー、CLI <code>-f favicon</code> 対応）、プレビュースタジオ強化（3背景切替・ホバー比較ルーペ・比較トグル <code>C</code>・比較画像コピー）、サイズ別の画像切替・個別差し替え、およびポータブルな <code>Ctrl+V</code> クリップボード貼り付け（<code>clipboard/</code> 保存）を追加。視認性と安定性も改善（Free / Pro共通）。
+                                                </div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.12.20.0</span> <span class="text-white-50 small">2026.12.20</span>
                                                 <div class="mt-1 ps-1 text-white-75 small">

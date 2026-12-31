@@ -3,7 +3,7 @@
 Official Website: https://chililikobo.github.io/ (JP) | https://chililikobo.github.io/en/ (EN)  
 GitHub: https://github.com/chililikobo  
 Contact: chilili.kobo@gmail.com  
-Last Updated: 2026-12-31
+Last Updated: 2027-01-01
 
 All tools are built by chilili kobo, focusing on zero-install portability, zero registry footprint, fast native startup (.NET 10 Native AOT), and transparent security (VirusTotal scan reports published on product pages).
 
@@ -35,7 +35,7 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 
 ---
 
-## 2. PinSharp ICO (v26.12.31.0)
+## 2. PinSharp ICO (v27.1.1.0)
 - **URL (JP)**: https://chililikobo.github.io/pinsharpico.html
 - **URL (EN)**: https://chililikobo.github.io/en/pinsharpico.html
 - **Download**: https://github.com/chililikobo/PinSharpICO/releases/latest
@@ -52,10 +52,10 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 - **Requirements**: Windows 10 / 11 (x64), zero installation, zero registry footprint
 - **Pricing & Licensing**:
   - Free Edition: 100% free for personal and commercial use (PNG input, single file at a time, Square shape).
-  - Pro Edition (one-time lifetime license, no subscription): Adds JPEG/BMP/WebP input, multi-file & recursive folder batch conversion, Square/Rounded/Circle shape masks, custom output folders (`icons/` or chosen path) with auto-numbering, and local headless CLI (ephemeral cloud CI/CD runners not supported).
+  - Pro Edition (one-time lifetime license, no subscription): Adds JPEG/BMP/WebP input, multi-file & recursive folder batch conversion (with navigator/gallery post-editing, apply-to-all sync & batch re-export), non-destructive completed `.ico` re-editing (embedded frame protection, size swap/add/remove, PNG/Favicon extraction, safe numbered saves), Square/Rounded/Circle shape masks, custom output folders (`icons/` or chosen path) with auto-numbering, and local headless CLI (ephemeral cloud CI/CD runners not supported).
   - Buy: [Gumroad Lifetime](https://chililikobo.gumroad.com/l/vefjk)
 - **External Listings**: Vector, Impress MadonoMori (窓の杜)
-- **Security**: VirusTotal Clean (0/67)
+- **Security**: VirusTotal Clean (0/66)
 
 ---
 

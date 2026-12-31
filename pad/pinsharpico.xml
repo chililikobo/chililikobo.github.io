@@ -21,10 +21,10 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>PinSharp ICO</Program_Name>
-    <Program_Version>26.12.31.0</Program_Version>
-    <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>31</Program_Release_Day>
-    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Version>27.1.1.0</Program_Version>
+    <Program_Release_Month>01</Program_Release_Month>
+    <Program_Release_Day>01</Program_Release_Day>
+    <Program_Release_Year>2027</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Cost_Other_CP />
     <Program_Cost_Other>Pro Edition: One-time purchase lifetime license via Gumroad</Program_Cost_Other>
@@ -33,7 +33,7 @@
     <Program_Install_Support>No Install Support</Program_Install_Support>
     <Program_OS_Support>Win10,Win11</Program_OS_Support>
     <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean,Spanish,German,French,Portuguese,Italian,Russian,Turkish,Indonesian,Vietnamese,Thai,Polish</Program_Language>
-    <Program_Change_Info>Added Web Favicon &amp; PWA Kit mode (10 files + one-click HTML tag copy, CLI -f favicon), upgraded Preview Studio (3 backgrounds, hover comparison loupe, Compare toggle [C], shareable comparison Card copy), per-size Original/Custom x PinSharp/Standard switching and custom image replacement, portable Ctrl+V clipboard paste (clipboard/ folder), plus UI readability and stability fixes.</Program_Change_Info>
+    <Program_Change_Info>Added full post-conversion multi-image editing &amp; batch re-export (Pro) with navigator, gallery popover, apply-to-all sync, and LRU cache; added non-destructive completed .ico re-editing (Pro) with embedded frame protection, size swap/add/remove, PNG/Favicon extraction, and safe numbered saves; expanded window to 500x624 with updated labels, 16-language localization, settings.json protection, and file-write retry stability fixes.</Program_Change_Info>
     <Program_Specific_Category>Graphics</Program_Specific_Category>
     <Program_Category_Class>Graphic Apps::Converters &amp; Optimizers</Program_Category_Class>
     <Program_System_Requirements>Windows 10/11 (64-bit x64)</Program_System_Requirements>
@@ -56,8 +56,8 @@
     <English>
       <Char_Desc_45>Ultra-sharp Windows icon (.ico) builder.</Char_Desc_45>
       <Char_Desc_80>Ultra-sharp Windows icon builder down to 16x16 with batch &amp; shape masks.</Char_Desc_80>
-      <Char_Desc_250>PinSharp ICO is an ultra-sharp Windows icon builder. Export crisp 16x16 to 256px .ico, per-size images, or Web Favicon &amp; PWA kits. Free: PNG, Preview Studio, Ctrl+V paste. Pro: JPEG/BMP/WebP, batch folders, shape masks, and CLI.</Char_Desc_250>
-      <Char_Desc_450>PinSharp ICO is an ultra-sharp Windows icon builder that keeps micro-downscaled icons crisp. Export 16-256px .ico, per-size images, or 10-file Web Favicon &amp; PWA kits with Preview Studio, per-size switching, and portable Ctrl+V paste. Free supports PNG; Pro adds JPEG/BMP/WebP, batch multi-file &amp; recursive folder conversion, Square/Rounded/Circle masks, output routing, and CLI.</Char_Desc_450>
+      <Char_Desc_250>PinSharp ICO is an ultra-sharp Windows icon builder. Export 16-256px .ico, per-size images, or Web Favicon kits. Free: PNG, Preview Studio, Ctrl+V. Pro: JPEG/BMP/WebP, batch edit/re-export, .ico re-edit, shape masks &amp; CLI.</Char_Desc_250>
+      <Char_Desc_450>PinSharp ICO is an ultra-sharp Windows icon builder for crisp 16-256px .ico, per-size images, and 10-file Web Favicon &amp; PWA kits with Preview Studio and portable Ctrl+V paste. Free supports PNG; Pro adds JPEG/BMP/WebP, batch &amp; folder conversion with gallery editing/re-export, non-destructive .ico re-editing, Square/Rounded/Circle masks, output routing, and CLI.</Char_Desc_450>
       <Char_Desc_2000>PinSharp ICO is an ultra-sharp Windows icon (.ico) builder designed for extreme downscaling clarity from 256px down to 16px.
 
 Standard scaling tools blur edges: white outlines fade into gray, tight dark slits vanish, and details smear at 16x16. PinSharp ICO uses a dedicated edge-preserving engine to keep crisp contrast for fine borders, text, and narrow gaps.
@@ -73,20 +73,20 @@ Drop an image or paste via Ctrl+V (stored in clipboard/, zero %TEMP% or registry
 Supports 16-256px with presets. Export .ico, per-size original images, or 10-file Web Favicon &amp; PWA kits (favicon.ico, PNGs, site.webmanifest, favicon-tags.html + HTML copy; CLI -f favicon).
 
 4. Preview Studio &amp; Per-Size Switching
-Horizontal dock with 3 backgrounds (Dark/Light/Checker), pixel-accurate hover loupe, Compare toggle (C), shareable Card copy, and per-size Original/Custom x PinSharp/Standard switching with direct image drop.
+Horizontal dock with 3 backgrounds (Dark/Light/Checker), hover loupe, Compare toggle (C), Card copy, and per-size Original/Custom x PinSharp/Standard switching with direct image drop.
 
-5. Modern Shape Masks (Pro)
-Clip icons to Rounded corners or Circle masks with anti-aliasing and auto-centering.
+5. Batch Post-Editing &amp; Completed .ico Re-editing (Pro)
+Navigate multi-file/folder batches via gallery popover, apply size settings to all items, and batch re-export. Open existing .ico files non-destructively to protect embedded frames, swap/add/remove sizes, extract PNGs/Favicon kits, and save safely with numbered names.
 
-6. Expanded Formats, Batch &amp; Output Routing (Pro)
-Supports JPEG, BMP, WebP alongside PNG, recursive folder batching, 'icons/' subfolders, custom destinations, and auto-numbering.
+6. Expanded Formats, Shape Masks &amp; Output Routing (Pro)
+Supports JPEG, BMP, WebP alongside PNG, Rounded/Circle masks, 'icons/' subfolders, custom destinations, and auto-numbering.
 
 7. Headless CLI (Pro) &amp; 16 Languages
 Scriptable local CLI, 16 UI languages, and standalone .NET 10 Native AOT portability.
 
 Editions:
 - Free Edition: 100% free for personal &amp; commercial use (PNG input, 1 file at a time, square shape).
-- Pro Edition: One-time lifetime license (JPEG/BMP/WebP, batch &amp; folders, shape masks, CLI).</Char_Desc_2000>
+- Pro Edition: One-time lifetime license (JPEG/BMP/WebP, batch edit/re-export, .ico re-edit, shape masks, CLI).</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>
