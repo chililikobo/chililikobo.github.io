@@ -50,19 +50,19 @@
           "name": "PinSharp ICO",
           "operatingSystem": "Windows 10, Windows 11 (x64)",
           "applicationCategory": "MultimediaApplication",
-          "softwareVersion": "26.12.20.0",
+          "softwareVersion": "26.12.31.0",
           "inLanguage": "en",
-          "description": "An ultra-crisp Windows icon builder engineered for 256px to 16px downscaling. Drag and drop images to generate multi-size ICO files or per-size images in the original format. Portable .NET 10 Native AOT executable with zero installation required.",
+          "description": "An ultra-crisp Windows icon builder engineered for 256px to 16px downscaling. Drag and drop or paste (Ctrl+V) images to generate multi-size ICO files, per-size images in the original format, or Web Favicon & PWA kits. Portable .NET 10 Native AOT executable with zero installation required.",
           "featureList": [
             "Dedicated 256px-to-16px edge-preserving downscaling with stroke-width energy conservation and zero halos",
-            "Drag-and-drop instant auto-save without Save dialogs",
-            "All 11 standard Windows icon sizes (16–256px), ICO and Same Format (per-size) output",
-            "Pro: JPEG, BMP, and WebP input plus multi-file and recursive folder batch conversion",
-            "Pro: Square, Rounded, and Circle anti-aliased shape masks",
+            "Drag-and-drop and portable Ctrl+V clipboard paste with instant auto-save without Save dialogs",
+            "All 11 standard Windows icon sizes (16–256px), ICO, Same Format (per-size), and 10-file Web Favicon & PWA Kit with HTML tag copy",
+            "Preview Studio with 3 backgrounds, pixel-accurate hover comparison loupe, per-size image switching/replacement, and shareable comparison card copy",
+            "Pro: JPEG, BMP, and WebP input, multi-file and recursive folder batch conversion, and Square/Rounded/Circle shape masks",
             "Pro: Local headless CLI automation, 16 UI languages, portable .NET 10 Native AOT"
           ],
           "url": "https://chililikobo.github.io/en/pinsharpico.html",
-          "downloadUrl": "https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO2612200.zip",
+          "downloadUrl": "https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO.zip",
           "image": "https://chililikobo.github.io/img/pinsharpico-main-en.png",
           "author": {
             "@type": "Organization",
@@ -157,7 +157,7 @@
               "name": "Windows SmartScreen shows 'Windows protected your PC' on launch. Is it safe?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. As an indie-distributed binary without an EV code signing certificate, Windows may show a SmartScreen warning on first run. Click More info then Run anyway. VirusTotal reports 0/64 detections."
+                "text": "Yes. As an indie-distributed binary without an EV code signing certificate, Windows may show a SmartScreen warning on first run. Click More info then Run anyway. VirusTotal reports 0/67 detections."
               }
             }
           ]
@@ -178,7 +178,7 @@
                 <span class="sticky-cta-title">PinSharp ICO</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO2612200.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>Free Download
                 </a>
                 <a href="#pro-plans" class="btn-v2-secondary">
@@ -211,7 +211,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO2612200.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>Download Free (ZIP)
                     </a>
                     <a href="#pro-plans" class="btn-v2-secondary">
@@ -221,7 +221,7 @@
                 <p class="hero-reassurance mb-0">Free Edition is 100% free forever · Pro Edition is a one-time lifetime license · <a href="https://github.com/chililikobo/PinSharpICO/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-underline">Release notes on GitHub</a></p>
             </div>
 
-            <!-- Interactive 3-Tab Screenshot Showcase -->
+            <!-- Interactive 4-Tab Screenshot Showcase -->
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
@@ -229,6 +229,9 @@
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-compare" data-bs-toggle="pill" data-bs-target="#pane-compare" type="button" role="tab" aria-controls="pane-compare" aria-selected="false">16px Clarity Comparison</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-compare-sizes" data-bs-toggle="pill" data-bs-target="#pane-compare-sizes" type="button" role="tab" aria-controls="pane-compare-sizes" aria-selected="false">Multi-Size Comparison</button>
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-license" data-bs-toggle="pill" data-bs-target="#pane-license" type="button" role="tab" aria-controls="pane-license" aria-selected="false">License Activation</button>
@@ -266,8 +269,23 @@
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-license" role="tabpanel" aria-labelledby="tab-license">
+                    <div class="tab-pane fade" id="pane-compare-sizes" role="tabpanel" aria-labelledby="tab-compare-sizes">
                         <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/pinsharpico-compare-sizes-en.png" alt="Multi-Size Quality Comparison (16×16 to 40×40px)" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-grid-3x3-gap me-2 text-secondary"></i>Multi-Size Quality Comparison (16×16–40×40px)</h4>
+                            <p>Side-by-side zoomed pixel-accurate and 1:1 actual-size comparison against conventional Bicubic resize (generated with the built-in Comparison Card feature).</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-license" role="tabpanel" aria-labelledby="tab-license">
+                        <div class="screenshot-container" onclick="openGallery(3)">
                             <img src="/img/pinsharpico-license-en.png" alt="License Activation Dialog" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
@@ -292,8 +310,8 @@
                 <a href="https://www.vector.co.jp/soft/winnt/art/se529945.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="https://www.vector.co.jp/images/vector_b01.gif" alt="Vector">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/5324e635e120a6c26a4e398da9b9f15e560f9a286df1e8b91ec39e5265573224" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
-                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/64)
+                <a href="https://www.virustotal.com/gui/file/139ed3fbbf44e2c14e024d1effb1a6cdab5398df1b40d265bc709828634ba7a5" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                    <i class="bi bi-shield-check"></i>VirusTotal Clean (0/67)
                 </a>
             </div>
         </div>
@@ -321,16 +339,16 @@
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-box-arrow-in-down"></i></div>
-                            <h3>Drop &amp; Auto-Save</h3>
-                            <p>Drop an image into the window to convert immediately—no Save dialogs or extra clicks needed.</p>
+                            <h3>Drop or Ctrl+V Auto-Save</h3>
+                            <p>Drop files or paste via <code>Ctrl+V</code> to convert instantly—no <code>%TEMP%</code> or registry writes.</p>
                         </div>
                     </div>
 
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-grid-3x3"></i></div>
-                            <h3>All 11 Windows Sizes</h3>
-                            <p>Supports 16–256px with 3 presets. Export as a multi-size ICO or individual per-size images.</p>
+                            <h3>11 Sizes &amp; Favicon Kit</h3>
+                            <p>Export 16–256px ICO, per-size images, or 10-file Web Favicon &amp; PWA kits with HTML tags.</p>
                         </div>
                     </div>
 
@@ -397,15 +415,15 @@
                             <div class="col-md-4">
                                 <div class="step-card">
                                     <div class="step-num">02</div>
-                                    <h3 class="h6 fw-bold text-white mb-2">Drop Images</h3>
-                                    <p class="small text-white-50 mb-0">Drop an image or folder (Pro) onto the window. Pick sizes, format, or mask if needed.</p>
+                                    <h3 class="h6 fw-bold text-white mb-2">Drop or Paste Images</h3>
+                                    <p class="small text-white-50 mb-0">Drop images/folders (Pro) or press <code>Ctrl+V</code>. Choose <code>ICO</code>, <code>Same Format</code>, or <code>Web Favicon Kit</code>.</p>
                                 </div>
                             </div>
                             <div class="col-md-4">
                                 <div class="step-card">
                                     <div class="step-num">03</div>
-                                    <h3 class="h6 fw-bold text-white mb-2">Auto-Saved</h3>
-                                    <p class="small text-white-50 mb-0">Preview at 1:1 scale while files auto-save (multiple per-size files go into <code>{name}_{ext}/</code>).</p>
+                                    <h3 class="h6 fw-bold text-white mb-2">Inspect &amp; Auto-Save</h3>
+                                    <p class="small text-white-50 mb-0">Compare in Preview Studio (3 backgrounds, hover loupe) and toggle Original/Custom × PinSharp/Standard per size.</p>
                                 </div>
                             </div>
                         </div>
@@ -444,7 +462,7 @@
                                         </tr>
                                         <tr>
                                             <td><code>-f, --format &lt;fmt&gt;</code></td>
-                                            <td class="text-white-75">Output format (<code>ico</code>: ICO [default], <code>same</code>: per-size in original format)</td>
+                                            <td class="text-white-75">Output format (<code>ico</code>: ICO [default], <code>same</code>: per-size in original format, <code>favicon</code>: Web Favicon &amp; PWA kit)</td>
                                         </tr>
                                         <tr>
                                             <td><code>-c, --shape &lt;shape&gt;</code></td>
@@ -488,7 +506,10 @@ PinSharpICO.exe "icon.png" -s 16,32,48,256
 # 7. Export per-size images in the original format
 PinSharpICO.exe "icon.png" -f same -s 16,32,48,256
 
-# 8. Launch the GUI temporarily in English
+# 8. Export Web Favicon & PWA kit (10 files + HTML tags)
+PinSharpICO.exe "logo.png" -f favicon
+
+# 9. Launch the GUI temporarily in English
 PinSharpICO.exe --lang en</code></pre>
                         </div>
                     </div>
@@ -520,13 +541,13 @@ PinSharpICO.exe --lang en</code></pre>
 
                             <ul class="pricing-list">
                                 <li><i class="bi bi-check2 text-white-75"></i><span>Micro-size sharpening engine (all 11 sizes, 16–256px)</span></li>
-                                <li><i class="bi bi-check2 text-white-75"></i><span>PNG input · ICO &amp; Same Format (per-size) output</span></li>
-                                <li><i class="bi bi-check2 text-white-75"></i><span>1:1 live preview &amp; 16-language UI</span></li>
-                                <li><i class="bi bi-check2 text-white-75"></i><span>Single-file conversion (Square, saved next to source)</span></li>
-                                <li><i class="bi bi-check2 text-white-75"></i><span>Auto-saved settings (<code>settings.json</code>) &amp; fully portable</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>PNG input · ICO, Same Format &amp; Web Favicon &amp; PWA kit output</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Preview Studio (3 backgrounds, hover loupe, per-size switching)</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Portable <code>Ctrl+V</code> clipboard paste &amp; 16-language UI</span></li>
+                                <li><i class="bi bi-check2 text-white-75"></i><span>Single-file conversion (Square) &amp; fully portable</span></li>
                             </ul>
 
-                            <a href="https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO2612200.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
+                            <a href="https://github.com/chililikobo/PinSharpICO/releases/latest/download/PinSharpICO.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-secondary w-100">
                                 <i class="bi bi-download"></i>Download Free (ZIP)
                             </a>
                         </div>
@@ -613,7 +634,7 @@ PinSharpICO.exe --lang en</code></pre>
                         </div>
                         <div class="spec-item">
                             <div class="spec-label">Output &amp; Sizes</div>
-                            <div class="spec-value">ICO / Same Format<br><span class="small fw-normal text-white-50">16–256px (11 sizes)</span></div>
+                            <div class="spec-value">ICO / Same Format / Favicon Kit<br><span class="small fw-normal text-white-50">16–256px (11 sizes)</span></div>
                         </div>
                         <div class="spec-item">
                             <div class="spec-label">Languages</div>
@@ -756,7 +777,7 @@ PinSharpICO.exe --lang en</code></pre>
                             </h3>
                             <div id="faq-c8" class="accordion-collapse collapse" aria-labelledby="faq-h8" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes. Because this is an indie-developed binary without an EV code signing certificate, SmartScreen may display a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/5324e635e120a6c26a4e398da9b9f15e560f9a286df1e8b91ec39e5265573224" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/64)</a>).
+                                    Yes. Because this is an indie-developed binary without an EV code signing certificate, SmartScreen may display a prompt on first launch. Click <strong class="text-white">"More info" → "Run anyway"</strong> to launch (<a href="https://www.virustotal.com/gui/file/139ed3fbbf44e2c14e024d1effb1a6cdab5398df1b40d265bc709828634ba7a5" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View VirusTotal Report (0/67)</a>).
                                 </div>
                             </div>
                         </div>
@@ -770,23 +791,29 @@ PinSharpICO.exe --lang en</code></pre>
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.20.0</span>
-                            <span class="text-white-50 small">2026.12.20</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.12.31.0</span>
+                            <span class="text-white-50 small">2026.12.31</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Enhanced 16–32px glyph/stroke fidelity, added 32–64px stroke-width energy preservation and straight-edge tightening, and suppressed color fringing across achromatic/chromatic boundaries (Free &amp; Pro).
+                            Added Web Favicon &amp; PWA Kit mode (10 files + one-click HTML tag copy, CLI <code>-f favicon</code>), upgraded Preview Studio (3 background modes, pixel-accurate hover loupe, global Compare toggle <code>C</code>, shareable comparison Card copy), per-size image switching &amp; custom replacement, portable <code>Ctrl+V</code> clipboard paste (saved to <code>clipboard/</code>), plus UI readability and stability fixes (Free &amp; Pro).
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>View previous releases (5)
+                                        <i class="bi bi-clock-history me-2"></i>View previous releases (6)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.12.20.0</span> <span class="text-white-50 small">2026.12.20</span>
+                                                <div class="mt-1 ps-1 text-white-75 small">
+                                                    Enhanced 16–32px glyph/stroke fidelity, added 32–64px stroke-width energy preservation and straight-edge tightening, and suppressed color fringing across achromatic/chromatic boundaries (Free &amp; Pro).
+                                                </div>
+                                            </li>
                                             <li class="changelog-item">
                                                 <span class="badge bg-secondary me-2">v26.12.2.0</span> <span class="text-white-50 small">2026.12.02</span>
                                                 <div class="mt-2 ps-1 text-white-75 small">

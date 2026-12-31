@@ -21,9 +21,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>PinSharp ICO</Program_Name>
-    <Program_Version>26.12.20.0</Program_Version>
+    <Program_Version>26.12.31.0</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>20</Program_Release_Day>
+    <Program_Release_Day>31</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Cost_Other_CP />
@@ -33,7 +33,7 @@
     <Program_Install_Support>No Install Support</Program_Install_Support>
     <Program_OS_Support>Win10,Win11</Program_OS_Support>
     <Program_Language>English,Japanese,ChineseSimplified,ChineseTraditional,Korean,Spanish,German,French,Portuguese,Italian,Russian,Turkish,Indonesian,Vietnamese,Thai,Polish</Program_Language>
-    <Program_Change_Info>Enhanced typography and thin-stroke rendering at 16px-32px (Free &amp; Pro) for sharper stems, dots, tight gaps, and T-junctions, added 2-cell thin-stroke width energy conservation and straight-edge tightening at 32px-64px, reduced color fringing on anti-aliased two-tone boundaries, and updated internal libraries for improved stability.</Program_Change_Info>
+    <Program_Change_Info>Added Web Favicon &amp; PWA Kit mode (10 files + one-click HTML tag copy, CLI -f favicon), upgraded Preview Studio (3 backgrounds, hover comparison loupe, Compare toggle [C], shareable comparison Card copy), per-size Original/Custom x PinSharp/Standard switching and custom image replacement, portable Ctrl+V clipboard paste (clipboard/ folder), plus UI readability and stability fixes.</Program_Change_Info>
     <Program_Specific_Category>Graphics</Program_Specific_Category>
     <Program_Category_Class>Graphic Apps::Converters &amp; Optimizers</Program_Category_Class>
     <Program_System_Requirements>Windows 10/11 (64-bit x64)</Program_System_Requirements>
@@ -56,40 +56,37 @@
     <English>
       <Char_Desc_45>Ultra-sharp Windows icon (.ico) builder.</Char_Desc_45>
       <Char_Desc_80>Ultra-sharp Windows icon builder down to 16x16 with batch &amp; shape masks.</Char_Desc_80>
-      <Char_Desc_250>PinSharp ICO is an ultra-sharp Windows icon builder. Export crisp 16x16 to 256px .ico files or per-size images in the original format. Free Edition supports PNG. Pro Edition adds JPEG/BMP/WebP, batch folder conversion, shape masks, and CLI.</Char_Desc_250>
-      <Char_Desc_450>PinSharp ICO is an ultra-sharp Windows icon builder that prevents blur and contrast loss in micro-downscaling. Export multi-size ICO files (16 to 256px) or individual per-size images in the original format (Free &amp; Pro). Free Edition supports PNG; Pro Edition adds JPEG/BMP/WebP, batch multi-file &amp; recursive folder conversion, shape masks (Square, Rounded, Circle), output routing, and CLI. Portable Native AOT app.</Char_Desc_450>
+      <Char_Desc_250>PinSharp ICO is an ultra-sharp Windows icon builder. Export crisp 16x16 to 256px .ico, per-size images, or Web Favicon &amp; PWA kits. Free: PNG, Preview Studio, Ctrl+V paste. Pro: JPEG/BMP/WebP, batch folders, shape masks, and CLI.</Char_Desc_250>
+      <Char_Desc_450>PinSharp ICO is an ultra-sharp Windows icon builder that keeps micro-downscaled icons crisp. Export 16-256px .ico, per-size images, or 10-file Web Favicon &amp; PWA kits with Preview Studio, per-size switching, and portable Ctrl+V paste. Free supports PNG; Pro adds JPEG/BMP/WebP, batch multi-file &amp; recursive folder conversion, Square/Rounded/Circle masks, output routing, and CLI.</Char_Desc_450>
       <Char_Desc_2000>PinSharp ICO is an ultra-sharp Windows icon (.ico) builder designed for extreme downscaling clarity from 256px down to 16px.
 
-Standard scaling tools often blur edges: white outlines fade into gray, tight dark slits vanish, and details smear at 16x16 or 24x24. PinSharp ICO tackles this extreme compression through a dedicated edge-preserving engine, keeping crisp contrast for fine borders, text, and narrow gaps.
+Standard scaling tools blur edges: white outlines fade into gray, tight dark slits vanish, and details smear at 16x16. PinSharp ICO uses a dedicated edge-preserving engine to keep crisp contrast for fine borders, text, and narrow gaps.
 
 Key Features:
 1. Ultra-Sharp Micro-Downscaling
-Crisp fine lines, slits, and clean light backgrounds down to 16px, with smooth curves.
+Crisp fine lines, slits, and clean light backgrounds down to 16px with smooth curves.
 
-2. Instant Auto-Save on Drag-and-Drop
-Drop an image (or folder in Pro) to start immediately and auto-save .ico or per-size images.
+2. Instant Drag-and-Drop &amp; Portable Ctrl+V Paste
+Drop an image or paste via Ctrl+V (stored in clipboard/, zero %TEMP% or registry writes) to auto-save immediately.
 
-3. All 11 Standard Windows Sizes &amp; Same-Format Output
-Supports 16, 20, 24, 32, 40, 48, 64, 72, 96, 128, and 256 px with one-click presets (All, Standard, Compact). Export as .ico or per-size original-format images (Free &amp; Pro, GUI &amp; CLI -f/--format same).
+3. 11 Windows Sizes, Same-Format &amp; Web Favicon Kit
+Supports 16-256px with presets. Export .ico, per-size original images, or 10-file Web Favicon &amp; PWA kits (favicon.ico, PNGs, site.webmanifest, favicon-tags.html + HTML copy; CLI -f favicon).
 
-4. Modern Shape Masks (Pro Edition)
-Clip icons into modern Rounded corners or circular shapes with anti-aliasing. Non-square photos are automatically centered.
+4. Preview Studio &amp; Per-Size Switching
+Horizontal dock with 3 backgrounds (Dark/Light/Checker), pixel-accurate hover loupe, Compare toggle (C), shareable Card copy, and per-size Original/Custom x PinSharp/Standard switching with direct image drop.
 
-5. Expanded Formats &amp; Batch Conversion (Pro Edition)
-Directly converts JPEG, BMP, WebP alongside PNG. Drop multiple images or entire directories to convert recursively.
+5. Modern Shape Masks (Pro)
+Clip icons to Rounded corners or Circle masks with anti-aliasing and auto-centering.
 
-6. Flexible Output Destinations (Pro Edition)
-Save next to source, auto-create an 'icons/' subfolder, or choose a custom folder. Auto-numbering prevents overwrites.
+6. Expanded Formats, Batch &amp; Output Routing (Pro)
+Supports JPEG, BMP, WebP alongside PNG, recursive folder batching, 'icons/' subfolders, custom destinations, and auto-numbering.
 
-7. Headless Command Line Interface (Pro Edition)
-Run batch icon generation directly from Command Prompt, PowerShell, or local build scripts.
-
-8. 16 Languages &amp; Native AOT Portability
-16 UI languages (OS auto-detect, popover menu, -l/--lang). Standalone .NET 10 Native AOT portable app; zero registry impact.
+7. Headless CLI (Pro) &amp; 16 Languages
+Scriptable local CLI, 16 UI languages, and standalone .NET 10 Native AOT portability.
 
 Editions:
-- Free Edition: 100% free for personal &amp; commercial use (PNG input, ICO or per-size PNG output, 1 file at a time, square shape).
-- Pro Edition: One-time purchase lifetime license (JPEG/BMP/WebP, batch &amp; folders, shape masks, CLI).</Char_Desc_2000>
+- Free Edition: 100% free for personal &amp; commercial use (PNG input, 1 file at a time, square shape).
+- Pro Edition: One-time lifetime license (JPEG/BMP/WebP, batch &amp; folders, shape masks, CLI).</Char_Desc_2000>
     </English>
   </Program_Descriptions>
   <Web_Info>

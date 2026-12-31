@@ -3,7 +3,7 @@
 Official Website: https://chililikobo.github.io/ (JP) | https://chililikobo.github.io/en/ (EN)  
 GitHub: https://github.com/chililikobo  
 Contact: chilili.kobo@gmail.com  
-Last Updated: 2026-12-30
+Last Updated: 2026-12-31
 
 All tools are built by chilili kobo, focusing on zero-install portability, zero registry footprint, fast native startup (.NET 10 Native AOT), and transparent security (VirusTotal scan reports published on product pages).
 
@@ -35,7 +35,7 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 
 ---
 
-## 2. PinSharp ICO (v26.12.20.0)
+## 2. PinSharp ICO (v26.12.31.0)
 - **URL (JP)**: https://chililikobo.github.io/pinsharpico.html
 - **URL (EN)**: https://chililikobo.github.io/en/pinsharpico.html
 - **Download**: https://github.com/chililikobo/PinSharpICO/releases/latest
@@ -44,9 +44,10 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 - **Problem Solved**: Standard bilinear/bicubic image downscaling blurs white borders into gray, closes narrow slits, and introduces halos when shrinking 256px art down to 16×16px icons.
 - **Key Features**:
   - Purpose-built 256px→16px edge-preserving downscaling (16–32px glyph/stroke fidelity, 32–64px stroke-width energy conservation, color-fringe suppression, zero halo clamping, clean white backgrounds)
-  - Drag-and-drop instant auto-save without Save dialogs
+  - Drag-and-drop & portable `Ctrl+V` clipboard paste (saved in `clipboard/` next to app, zero `%TEMP%` or registry writes) with instant auto-save without Save dialogs
   - All 11 standard Windows icon sizes (16, 20, 24, 32, 40, 48, 64, 72, 96, 128, 256px) with All / Standard / Compact presets
-  - Output formats: multi-size `.ico` or Same Format (per-size individual images, e.g., `icon_16px.png`)
+  - Output formats: multi-size `.ico`, Same Format (per-size individual images, e.g., `icon_16px.png`), or Web Favicon & PWA Kit (10 files + one-click HTML tag copy; CLI `-f favicon`)
+  - Preview Studio: horizontally scrollable dock with 3 backgrounds (Dark/Light/Checkerboard), pixel-accurate hover comparison loupe, global Compare toggle (`C`), shareable Card copy, and per-size Original/Custom × PinSharp/Standard switching with direct image drop
   - 16 UI languages (OS auto-detect, `[F2]` / `[Ctrl+L]`, `-l/--lang`); .NET 10 Native AOT portable
 - **Requirements**: Windows 10 / 11 (x64), zero installation, zero registry footprint
 - **Pricing & Licensing**:
@@ -54,7 +55,7 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
   - Pro Edition (one-time lifetime license, no subscription): Adds JPEG/BMP/WebP input, multi-file & recursive folder batch conversion, Square/Rounded/Circle shape masks, custom output folders (`icons/` or chosen path) with auto-numbering, and local headless CLI (ephemeral cloud CI/CD runners not supported).
   - Buy: [Gumroad Lifetime](https://chililikobo.gumroad.com/l/vefjk)
 - **External Listings**: Vector, Impress MadonoMori (窓の杜)
-- **Security**: VirusTotal Clean (0/64)
+- **Security**: VirusTotal Clean (0/67)
 
 ---
 
