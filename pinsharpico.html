@@ -225,13 +225,13 @@
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link active" id="tab-main" data-bs-toggle="pill" data-bs-target="#pane-main" type="button" role="tab" aria-controls="pane-main" aria-selected="true">メイン操作画面</button>
-                    </li>
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-compare" data-bs-toggle="pill" data-bs-target="#pane-compare" type="button" role="tab" aria-controls="pane-compare" aria-selected="false">16px 鮮鋭度比較</button>
+                        <button class="nav-link active" id="tab-compare" data-bs-toggle="pill" data-bs-target="#pane-compare" type="button" role="tab" aria-controls="pane-compare" aria-selected="true">16px 鮮鋭度比較</button>
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-compare-sizes" data-bs-toggle="pill" data-bs-target="#pane-compare-sizes" type="button" role="tab" aria-controls="pane-compare-sizes" aria-selected="false">サイズ別画質比較</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-main" data-bs-toggle="pill" data-bs-target="#pane-main" type="button" role="tab" aria-controls="pane-main" aria-selected="false">メイン操作画面</button>
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-license" data-bs-toggle="pill" data-bs-target="#pane-license" type="button" role="tab" aria-controls="pane-license" aria-selected="false">ライセンス認証</button>
@@ -239,23 +239,8 @@
                 </ul>
 
                 <div class="tab-content showcase-stage" id="showcaseTabContent">
-                    <div class="tab-pane fade show active" id="pane-main" role="tabpanel" aria-labelledby="tab-main">
+                    <div class="tab-pane fade show active" id="pane-compare" role="tabpanel" aria-labelledby="tab-compare">
                         <div class="screenshot-container" onclick="openGallery(0)">
-                            <img src="/img/pinsharpico-main.png" alt="PinSharp ICO メイン操作画面" class="screenshot-img">
-                            <div class="screenshot-overlay">
-                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
-                                </span>
-                            </div>
-                        </div>
-                        <div class="screenshot-description">
-                            <h4><i class="bi bi-window-fullscreen me-2 text-secondary"></i>メイン操作画面</h4>
-                            <p>画像をドロップするだけで同名ICOやサイズ別画像を即座に自動保存。</p>
-                        </div>
-                    </div>
-
-                    <div class="tab-pane fade" id="pane-compare" role="tabpanel" aria-labelledby="tab-compare">
-                        <div class="screenshot-container" onclick="openGallery(1)">
                             <img src="/img/pinsharpico-compare.png" alt="一般的な縮小ツールとの画質比較" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
@@ -270,7 +255,7 @@
                     </div>
 
                     <div class="tab-pane fade" id="pane-compare-sizes" role="tabpanel" aria-labelledby="tab-compare-sizes">
-                        <div class="screenshot-container" onclick="openGallery(2)">
+                        <div class="screenshot-container" onclick="openGallery(1)">
                             <img src="/img/pinsharpico-compare-sizes.png" alt="サイズ別画質比較（16×16〜40×40px）" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
@@ -281,6 +266,21 @@
                         <div class="screenshot-description">
                             <h4><i class="bi bi-grid-3x3-gap me-2 text-secondary"></i>サイズ別画質比較（16×16〜40×40px）</h4>
                             <p>通常の縮小（Bicubic）とPinSharp ICOをドット等倍拡大＋1:1実寸で並べて比較（アプリ内の比較画像出力機能で生成）。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-main" role="tabpanel" aria-labelledby="tab-main">
+                        <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/pinsharpico-main.png" alt="PinSharp ICO メイン操作画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-window-fullscreen me-2 text-secondary"></i>メイン操作画面</h4>
+                            <p>画像をドロップするだけで同名ICOやサイズ別画像を即座に自動保存。</p>
                         </div>
                     </div>
 
