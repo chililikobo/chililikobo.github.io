@@ -65,7 +65,7 @@
           ],
           "url": "https://chililikobo.github.io/en/definitelyworking.html",
           "downloadUrl": "https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip",
-          "image": "https://chililikobo.github.io/img/dw-ide.png",
+          "image": "https://chililikobo.github.io/img/dw-ide-en.png",
           "author": {
             "@type": "Organization",
             "name": "chilili kobo",
@@ -150,7 +150,7 @@
         </div>
     </div>
 
-    <!-- 1. Hero + 4-Tab Screen Showcase + Trust Bar -->
+    <!-- 1. Hero + 9-Tab Screen Showcase + Trust Bar -->
     <header class="hero-v2 text-center">
         <div class="container v2-container">
 
@@ -183,7 +183,7 @@
                 <p class="hero-reassurance mb-0">Portable from USB · Zero network requests · <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-underline">Release notes on GitHub</a></p>
             </div>
 
-            <!-- Interactive 4-Tab Screen Showcase -->
+            <!-- Interactive 9-Tab Screen Showcase -->
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
@@ -193,17 +193,32 @@
                         <button class="nav-link" id="tab-recon" data-bs-toggle="pill" data-bs-target="#pane-recon" type="button" role="tab" aria-controls="pane-recon" aria-selected="false">F2 Recon</button>
                     </li>
                     <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-ai" data-bs-toggle="pill" data-bs-target="#pane-ai" type="button" role="tab" aria-controls="pane-ai" aria-selected="false">F3 AI/GPU</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-market" data-bs-toggle="pill" data-bs-target="#pane-market" type="button" role="tab" aria-controls="pane-market" aria-selected="false">F4 Market</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-apm" data-bs-toggle="pill" data-bs-target="#pane-apm" type="button" role="tab" aria-controls="pane-apm" aria-selected="false">F5 APM</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-calc" data-bs-toggle="pill" data-bs-target="#pane-calc" type="button" role="tab" aria-controls="pane-calc" aria-selected="false">F6 Sheet</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-update" data-bs-toggle="pill" data-bs-target="#pane-update" type="button" role="tab" aria-controls="pane-update" aria-selected="false">F7 Update</button>
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-runner" data-bs-toggle="pill" data-bs-target="#pane-runner" type="button" role="tab" aria-controls="pane-runner" aria-selected="false">F8 Mini-Game</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-help" data-bs-toggle="pill" data-bs-target="#pane-help" type="button" role="tab" aria-controls="pane-help" aria-selected="false">H Help</button>
                     </li>
                 </ul>
 
                 <div class="tab-content showcase-stage" id="showcaseTabContent">
                     <div class="tab-pane fade show active" id="pane-ide" role="tabpanel" aria-labelledby="tab-ide">
                         <div class="screenshot-container" onclick="openGallery(0)">
-                            <img src="/img/dw-ide.png" alt="CodeWeaver Studio dark IDE screen" class="screenshot-img">
+                            <img src="/img/dw-ide-en.png" alt="CodeWeaver Studio dark IDE screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -218,7 +233,7 @@
 
                     <div class="tab-pane fade" id="pane-recon" role="tabpanel" aria-labelledby="tab-recon">
                         <div class="screenshot-container" onclick="openGallery(1)">
-                            <img src="/img/dw-recon.png" alt="Cobalt-Blue Recon Console screen" class="screenshot-img">
+                            <img src="/img/dw-recon-en.png" alt="Cobalt-Blue Recon Console screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -231,9 +246,69 @@
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-update" role="tabpanel" aria-labelledby="tab-update">
+                    <div class="tab-pane fade" id="pane-ai" role="tabpanel" aria-labelledby="tab-ai">
                         <div class="screenshot-container" onclick="openGallery(2)">
-                            <img src="/img/dw-update.png" alt="System Update Screen" class="screenshot-img">
+                            <img src="/img/dw-ai-en.png" alt="CortexForge AI/GPU Console screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-gpu-card me-2 text-secondary"></i>CortexForge AI/GPU Console (F3)</h4>
+                            <p>2×2 labeled training curves, 8-device SMI utilization table, process list, and structured logs.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-market" role="tabpanel" aria-labelledby="tab-market">
+                        <div class="screenshot-container" onclick="openGallery(3)">
+                            <img src="/img/dw-market-en.png" alt="APEX Market Terminal screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-graph-up-arrow me-2 text-secondary"></i>APEX Market Terminal (F4)</h4>
+                            <p>Top ticker ribbon, right-axis candlestick chart (MA5/MA14 + volatility band), Level-2 order book, and clickable / ↑↓ 12-ticker watchlist.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-apm" role="tabpanel" aria-labelledby="tab-apm">
+                        <div class="screenshot-container" onclick="openGallery(4)">
+                            <img src="/img/dw-apm-en.png" alt="Stratosphere APM screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-activity me-2 text-secondary"></i>Stratosphere APM (F5)</h4>
+                            <p>Query bar, 48-tick SLO uptime strip, dual telemetry charts, service table, and structured log stream.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-calc" role="tabpanel" aria-labelledby="tab-calc">
+                        <div class="screenshot-container" onclick="openGallery(5)">
+                            <img src="/img/dw-calc-en.png" alt="GridCalc spreadsheet screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-table me-2 text-secondary"></i>GridCalc Spreadsheet (F6)</h4>
+                            <p>Light-theme desktop spreadsheet with green ribbon, formula bar, live TOTAL row, and 3 clickable sheets.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-update" role="tabpanel" aria-labelledby="tab-update">
+                        <div class="screenshot-container" onclick="openGallery(6)">
+                            <img src="/img/dw-update-en.png" alt="System Update Screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -247,8 +322,8 @@
                     </div>
 
                     <div class="tab-pane fade" id="pane-runner" role="tabpanel" aria-labelledby="tab-runner">
-                        <div class="screenshot-container" onclick="openGallery(3)">
-                            <img src="/img/dw-runner.png" alt="Clock-Out Runner mini-game screen" class="screenshot-img">
+                        <div class="screenshot-container" onclick="openGallery(7)">
+                            <img src="/img/dw-runner-en.png" alt="Clock-Out Runner mini-game screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -258,6 +333,21 @@
                         <div class="screenshot-description">
                             <h4><i class="bi bi-controller me-2 text-secondary"></i>Clock-Out Runner (F8)</h4>
                             <p>Endless runner disguised as an offline diagnostic frame. Collect 3 espresso cups to deploy a Focus Shield.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-help" role="tabpanel" aria-labelledby="tab-help">
+                        <div class="screenshot-container" onclick="openGallery(8)">
+                            <img src="/img/dw-help-en.jpg" alt="Shortcuts &amp; Session Telemetry screen" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-question-circle me-2 text-secondary"></i>Shortcuts &amp; Session Telemetry (H)</h4>
+                            <p>Full shortcut reference and 5-stat focus telemetry with one-click Daily Report clipboard copy.</p>
                         </div>
                     </div>
                 </div>

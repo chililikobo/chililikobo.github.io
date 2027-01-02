@@ -65,7 +65,7 @@
           ],
           "url": "https://chililikobo.github.io/definitelyworking.html",
           "downloadUrl": "https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip",
-          "image": "https://chililikobo.github.io/img/dw-ide.png",
+          "image": "https://chililikobo.github.io/img/dw-ide.jpg",
           "author": {
             "@type": "Organization",
             "name": "ちりり工房（chilili kobo）",
@@ -150,7 +150,7 @@
         </div>
     </div>
 
-    <!-- 1. ヒーロー ＋ 4タブ画面ショーケース ＋ 信頼バー -->
+    <!-- 1. ヒーロー ＋ 9タブ画面ショーケース ＋ 信頼バー -->
     <header class="hero-v2 text-center">
         <div class="container v2-container">
 
@@ -183,7 +183,7 @@
                 <p class="hero-reassurance mb-0">インストール不要・USBから直接起動OK ／ 外部通信ゼロ ／ <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-underline">GitHub Releases</a></p>
             </div>
 
-            <!-- インタラクティブ 4タブ 画面ショーケース -->
+            <!-- インタラクティブ 9タブ 画面ショーケース -->
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
@@ -193,17 +193,32 @@
                         <button class="nav-link" id="tab-recon" data-bs-toggle="pill" data-bs-target="#pane-recon" type="button" role="tab" aria-controls="pane-recon" aria-selected="false">F2 解析端末</button>
                     </li>
                     <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-ai" data-bs-toggle="pill" data-bs-target="#pane-ai" type="button" role="tab" aria-controls="pane-ai" aria-selected="false">F3 AI/GPU</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-market" data-bs-toggle="pill" data-bs-target="#pane-market" type="button" role="tab" aria-controls="pane-market" aria-selected="false">F4 金融端末</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-apm" data-bs-toggle="pill" data-bs-target="#pane-apm" type="button" role="tab" aria-controls="pane-apm" aria-selected="false">F5 APM</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-calc" data-bs-toggle="pill" data-bs-target="#pane-calc" type="button" role="tab" aria-controls="pane-calc" aria-selected="false">F6 表計算</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-update" data-bs-toggle="pill" data-bs-target="#pane-update" type="button" role="tab" aria-controls="pane-update" aria-selected="false">F7 更新画面</button>
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-runner" data-bs-toggle="pill" data-bs-target="#pane-runner" type="button" role="tab" aria-controls="pane-runner" aria-selected="false">F8 ミニゲーム</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-help" data-bs-toggle="pill" data-bs-target="#pane-help" type="button" role="tab" aria-controls="pane-help" aria-selected="false">H ヘルプ</button>
                     </li>
                 </ul>
 
                 <div class="tab-content showcase-stage" id="showcaseTabContent">
                     <div class="tab-pane fade show active" id="pane-ide" role="tabpanel" aria-labelledby="tab-ide">
                         <div class="screenshot-container" onclick="openGallery(0)">
-                            <img src="/img/dw-ide.png" alt="CodeWeaver Studio（ダークIDE）画面" class="screenshot-img">
+                            <img src="/img/dw-ide.jpg" alt="CodeWeaver Studio（ダークIDE）画面" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>拡大表示
@@ -231,8 +246,68 @@
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-update" role="tabpanel" aria-labelledby="tab-update">
+                    <div class="tab-pane fade" id="pane-ai" role="tabpanel" aria-labelledby="tab-ai">
                         <div class="screenshot-container" onclick="openGallery(2)">
+                            <img src="/img/dw-ai.png" alt="CortexForge AI/GPU監視画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-gpu-card me-2 text-secondary"></i>CortexForge AI/GPU監視 (F3)</h4>
+                            <p>Y軸目盛り付き2×2学習曲線・8基デバイスのSMI稼働表・プロセス一覧・構造化ログを表示。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-market" role="tabpanel" aria-labelledby="tab-market">
+                        <div class="screenshot-container" onclick="openGallery(3)">
+                            <img src="/img/dw-market.png" alt="APEX 金融端末画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-graph-up-arrow me-2 text-secondary"></i>APEX 金融端末 (F4)</h4>
+                            <p>ティッカー帯・右軸ローソク足（MA5/MA14＋ボラ帯）・Level-2板情報・クリック＆↑↓切替12銘柄表を表示。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-apm" role="tabpanel" aria-labelledby="tab-apm">
+                        <div class="screenshot-container" onclick="openGallery(4)">
+                            <img src="/img/dw-apm.png" alt="Stratosphere APM監視画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-activity me-2 text-secondary"></i>Stratosphere APM (F5)</h4>
+                            <p>クエリバー・48本SLO稼働帯・2面波形グラフ・ノード表・構造化ログストリームを表示。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-calc" role="tabpanel" aria-labelledby="tab-calc">
+                        <div class="screenshot-container" onclick="openGallery(5)">
+                            <img src="/img/dw-calc.png" alt="GridCalc 表計算画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-table me-2 text-secondary"></i>GridCalc 表計算 (F6)</h4>
+                            <p>白背景グリッド・濃緑リボン・数式バー・リアルタイムTOTAL合計行・クリック切替3シートを搭載。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-update" role="tabpanel" aria-labelledby="tab-update">
+                        <div class="screenshot-container" onclick="openGallery(6)">
                             <img src="/img/dw-update.png" alt="システム更新画面" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
@@ -247,7 +322,7 @@
                     </div>
 
                     <div class="tab-pane fade" id="pane-runner" role="tabpanel" aria-labelledby="tab-runner">
-                        <div class="screenshot-container" onclick="openGallery(3)">
+                        <div class="screenshot-container" onclick="openGallery(7)">
                             <img src="/img/dw-runner.png" alt="定時退社ランナー（ミニゲーム）画面" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
@@ -258,6 +333,21 @@
                         <div class="screenshot-description">
                             <h4><i class="bi bi-controller me-2 text-secondary"></i>定時退社ランナー (F8)</h4>
                             <p>オフライン待機診断画面に偽装した無限ランナー。エスプレッソを3杯集めると「集中バリア」が展開します。</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="pane-help" role="tabpanel" aria-labelledby="tab-help">
+                        <div class="screenshot-container" onclick="openGallery(8)">
+                            <img src="/img/dw-help.jpg" alt="ショートカット &amp; 稼働テレメトリ画面" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-question-circle me-2 text-secondary"></i>ショートカット &amp; 稼働テレメトリ (H)</h4>
+                            <p>全ショートカット一覧と5指標の擬態稼働テレメトリを確認でき、日報風ステータスをワンクリックでコピー可能。</p>
                         </div>
                     </div>
                 </div>
