@@ -50,20 +50,20 @@
           "name": "Simple Stats",
           "operatingSystem": "Windows 10, Windows 11 (x64)",
           "applicationCategory": "UtilitiesApplication",
-          "softwareVersion": "26.11.28.0",
+          "softwareVersion": "27.1.2.0",
           "inLanguage": "en",
-          "description": "Ultra-lightweight Win32/GDI+ & .NET 10 NativeAOT desktop telemetry HUD (~3.0 MB, zero registry) tracking CPU, GPU (usage/VRAM/temp), RAM, Disk I/O, and active NIC.",
+          "description": "Ultra-lightweight Win32/GDI+ & .NET 10 NativeAOT desktop telemetry HUD (~3.0 MB, zero registry) tracking CPU, GPU (usage/VRAM/temp/% TDP/fan RPM), RAM, Disk I/O, and active NIC.",
           "featureList": [
-            "Real-time CPU, GPU (usage/VRAM/SHM/temp), RAM, physical Disk I/O, per-drive bars, and network monitoring with 60s sparklines",
-            "Vendor-neutral DXGI / D3DKMT GPU telemetry (NVIDIA, AMD & Intel) with hybrid laptop dGPU D3cold sleep protection",
-            "Dual display modes: Wallpaper Layer (survives Win+D) and Ghost Overlay (click-through with proximity fade)",
+            "Real-time CPU (utility, GHz clock, physical/P+E cores, Max Core %, Top 1 process), GPU (usage, engine tag, VRAM/SHM, temp, % TDP, fan RPM), RAM (with Commit charge), physical Disk I/O (IOPS, latency ms, NVMe/SSD temp), drive space, and network (peak scale, opt-in LAN-only GW Ping) monitoring with 60s sparklines",
+            "Vendor-neutral DXGI / D3DKMT GPU telemetry (NVIDIA, AMD & Intel) with dynamic System32 NVML/NVAPI fallback for NVIDIA and hybrid laptop dGPU D3cold sleep protection",
+            "Dual display modes: Wallpaper Layer (survives Win+D) and Ghost Overlay (click-through with proximity fade) plus global hotkeys (Ctrl+Alt+Shift+S show/hide, Ctrl+Alt+Shift+G mode toggle)",
             "Per-monitor Fullscreen Auto-Pause that hides HUD and suspends timers during games or presentations",
-            "4 themes (Obsidian Glass, Pure Wallpaper, Cyber Cyan, Frost Light), 3 layouts, and 3 font sizes",
-            "Active NIC auto-tracking (link speed, IPv4/CIDR, GW, DNS), 1-click row copy, and full snapshot copy",
+            "4 themes, 3 layouts, 3 font sizes, Technical Monospace (Cascadia Mono / Consolas), and privacy section toggles (hide Drives or IP/GW/DNS)",
+            "Active GPU/NIC auto-tracking with reboot-persistent pinning, mixed-DPI multi-monitor move, 1-click copy on all cards/gauges/rows, and full snapshot copy",
             "~3.0 MB single-file .NET 10 NativeAOT executable, zero registry footprint, auto EN/JA UI switching"
           ],
           "url": "https://chililikobo.github.io/en/simple-stats.html",
-          "downloadUrl": "https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip",
+          "downloadUrl": "https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip",
           "image": "https://chililikobo.github.io/img/simplestats-main-en.png",
           "author": {
             "@type": "Organization",
@@ -86,7 +86,7 @@
               "name": "Will it get in the way of work windows or fullscreen games?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. In default Wallpaper Layer Mode (WALL), the HUD stays behind windows, survives Win+D, and stays hidden from the Taskbar and Alt+Tab. In Ghost Overlay Mode, it is click-through and fades out when your cursor nears (hold Ctrl + Alt to unlock). Fullscreen Auto-Pause hides the HUD during fullscreen apps on the same monitor."
+                "text": "No. In default Wallpaper Layer Mode (WALL), the HUD stays behind windows, survives Win+D, and stays hidden from the Taskbar and Alt+Tab. In Ghost Overlay Mode, it is click-through and fades out when your cursor nears (hold Ctrl + Alt to unlock). Global hotkeys (Ctrl+Alt+Shift+S to show/hide, Ctrl+Alt+Shift+G to switch modes) are supported, and Fullscreen Auto-Pause hides the HUD during fullscreen apps on the same monitor."
               }
             },
             {
@@ -110,7 +110,7 @@
               "name": "Is it free for commercial use? Does it send any data externally?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, it is 100% freeware for personal and commercial use (secondary distribution is prohibited in principle). It makes zero external network requests and never transmits any system or network data."
+                "text": "Yes, it is 100% freeware for personal and commercial use (secondary distribution is prohibited in principle). It makes zero external network requests and never transmits any system or network data (the opt-in LAN-only Gateway Ping is OFF by default and makes no internet traffic)."
               }
             },
             {
@@ -139,7 +139,7 @@
                 <span class="sticky-cta-title">Simple Stats</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>Free Download
                 </a>
                 <a href="#how-to-use" class="btn-v2-secondary">
@@ -149,7 +149,7 @@
         </div>
     </div>
 
-    <!-- 1. Hero + 6-Tab HUD Showcase + Trust Bar -->
+    <!-- 1. Hero + 7-Tab HUD Showcase + Trust Bar -->
     <header class="hero-v2 text-center">
         <div class="container v2-container">
 
@@ -172,7 +172,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>Download Free (ZIP)
                     </a>
                     <a href="#how-to-use" class="btn-v2-secondary">
@@ -182,7 +182,7 @@
                 <p class="hero-reassurance mb-0">Zero install or .NET runtime (.NET 10 NativeAOT) · Zero telemetry · <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-underline">Release notes on GitHub</a></p>
             </div>
 
-            <!-- Interactive 6-Tab HUD Showcase -->
+            <!-- Interactive 7-Tab HUD Showcase -->
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
@@ -202,6 +202,9 @@
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-mini" data-bs-toggle="pill" data-bs-target="#pane-mini" type="button" role="tab" aria-controls="pane-mini" aria-selected="false">Compact Mini</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-privacy" data-bs-toggle="pill" data-bs-target="#pane-privacy" type="button" role="tab" aria-controls="pane-privacy" aria-selected="false">Monospace &amp; Privacy</button>
                     </li>
                 </ul>
 
@@ -295,7 +298,23 @@
                             <p>Horizontal bar with 5 mini gauges and auto-wrapping drive space for minimal screen usage.</p>
                         </div>
                     </div>
+
+                    <div class="tab-pane fade" id="pane-privacy" role="tabpanel" aria-labelledby="tab-privacy">
+                        <div class="screenshot-container" onclick="openGallery(6)">
+                            <img src="/img/simplestats-privacy-en.png" alt="Simple Stats Technical Monospace and Privacy Mode (Obsidian Glass)" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-eye-slash me-2 text-secondary"></i>Technical Monospace &amp; Privacy Mode (Obsidian Glass)</h4>
+                            <p>Aligns metrics in Cascadia Mono / Consolas while hiding Network Details (IP/GW/DNS) for streaming and screenshots.</p>
+                        </div>
+                    </div>
                 </div>
+                <p class="small text-white-50 mt-2 mb-0">Note: Hostname, IP addresses, and metrics shown in screenshots are sample values.</p>
             </div>
 
             <!-- Trust Bar -->
@@ -313,7 +332,7 @@
                 <a href="https://forest.watch.impress.co.jp/docs/digest/2108789.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="/img/goforest.gif" alt="MadonoMori">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/36b09098b165776fcbca65c4bd20dfade4b15b6ec98bbfd3a9e607a3edf6a63e?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                <a href="https://www.virustotal.com/gui/file/2c6b52c336ee2751e6e1d6a69c9f49c396866922dfab41a70c8e739d0e84ee95?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
                     <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
@@ -335,7 +354,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-speedometer"></i></div>
                             <h3>Real-Time Metrics &amp; 60s Sparklines</h3>
-                            <p>Tracks CPU, GPU (usage/VRAM/temp), RAM, Disk I/O, and network load with color-shifting 60s sparklines.</p>
+                            <p>Tracks CPU clock/Max Core/Top 1, GPU % TDP/RPM, IOPS/SSD temp, and network with 60s sparklines.</p>
                         </div>
                     </div>
 
@@ -343,7 +362,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-layers"></i></div>
                             <h3>Dual Non-Intrusive Modes</h3>
-                            <p>Switch between Wallpaper Layer (survives Win+D) and click-through Ghost Overlay with proximity fade.</p>
+                            <p>Switch Wallpaper Layer and Ghost Overlay anytime via hotkeys (<code>Ctrl+Alt+Shift+S/G</code>).</p>
                         </div>
                     </div>
 
@@ -358,16 +377,16 @@
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-palette"></i></div>
-                            <h3>4 Themes, 3 Layouts &amp; 3 Fonts</h3>
-                            <p>Pick from frameless wallpaper styles to a compact horizontal bar with Small, Medium, or Large fonts.</p>
+                            <h3>Themes, Monospace &amp; Privacy</h3>
+                            <p>4 themes, 3 layouts, Technical Monospace, and hide Drives or IP/GW/DNS for clean sharing.</p>
                         </div>
                     </div>
 
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-hdd-network"></i></div>
-                            <h3>Active NIC &amp; 1-Click Copy</h3>
-                            <p>Follows your active adapter with link speed, IPv4/CIDR, GW, and DNS. Left-click any row to copy.</p>
+                            <h3>GPU/NIC Pinning &amp; Full Copy</h3>
+                            <p>Persistent GPU/NIC pinning, mixed-DPI monitor move, and 1-click copy on every card and row.</p>
                         </div>
                     </div>
 
@@ -397,21 +416,21 @@
                         <div class="step-card">
                             <div class="step-num">01</div>
                             <h3 class="h6 fw-bold text-white mb-2">Launch &amp; Place</h3>
-                            <p class="small text-white-50 mb-0">Run <code>SimpleStats.exe</code> from any folder and drag it into place (16px magnetic snapping) or pick a corner preset.</p>
+                            <p class="small text-white-50 mb-0">Run <code>SimpleStats.exe</code> from any folder and drag (16px snapping), pick a corner preset, or move across monitors.</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">02</div>
                             <h3 class="h6 fw-bold text-white mb-2">Right-Click to Customize</h3>
-                            <p class="small text-white-50 mb-0">Configure Display Mode, Theme, Layout, Font Size, Opacity, Refresh Interval (<code>1s</code>/<code>2s</code>/<code>5s</code>/<code>60s</code>), and Auto-Start.</p>
+                            <p class="small text-white-50 mb-0">Set Mode, Theme, Layout, Monospace font, interval, Sections &amp; Telemetry (Top 1, LAN GW Ping, hotkeys), and GPU/NIC pinning.</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">1-Click Copy &amp; Tray Controls</h3>
-                            <p class="small text-white-50 mb-0">Click any row to copy values. Hold <code>Ctrl + Alt</code> in Ghost mode to move, or double-click the tray icon for a full snapshot.</p>
+                            <p class="small text-white-50 mb-0">Click any card/gauge/row to copy. Hold <code>Ctrl+Alt</code> to move in Ghost mode, press <code>Ctrl+Alt+Shift+S/G</code>, or double-click tray for full report.</p>
                         </div>
                     </div>
                 </div>
@@ -429,7 +448,7 @@
                         <h2 class="h4 fw-bold text-white mb-1">100% Free for Personal &amp; Commercial Use</h2>
                         <p class="small text-white-50 mb-0">~3.0MB single executable, zero installation, zero registry. Download the latest release from GitHub.</p>
                     </div>
-                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>Download Free (ZIP)
                     </a>
                 </div>
@@ -486,7 +505,7 @@
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    No. In default <strong class="text-white">Wallpaper Layer Mode</strong> (shown as <code>WALL</code> in the header), the HUD stays behind windows, survives <code>Win+D</code>, and stays hidden from the Taskbar and <code>Alt+Tab</code>. In <strong class="text-white">Ghost Overlay Mode</strong>, it stays always-on-top with click-through and fades out automatically when your cursor nears (hold <code>Ctrl + Alt</code> to temporarily interact). <strong class="text-white">Fullscreen Auto-Pause</strong> automatically hides the HUD and suspends timers while a fullscreen game or presentation runs on the same monitor, restoring it on exit (while staying visible on other monitors).
+                                    No. In default <strong class="text-white">Wallpaper Layer Mode</strong> (shown as <code>WALL</code> in the header), the HUD stays behind windows, survives <code>Win+D</code>, and stays hidden from the Taskbar and <code>Alt+Tab</code>. In <strong class="text-white">Ghost Overlay Mode</strong>, it stays always-on-top with click-through and fades out automatically when your cursor nears (hold <code>Ctrl + Alt</code> to temporarily interact). Global hotkeys (<code>Ctrl+Alt+Shift+S</code> to show/hide, <code>Ctrl+Alt+Shift+G</code> to switch modes) are supported, and <strong class="text-white">Fullscreen Auto-Pause</strong> automatically hides the HUD and suspends timers while a fullscreen game or presentation runs on the same monitor, restoring it on exit (while staying visible on other monitors).
                                 </div>
                             </div>
                         </div>
@@ -525,7 +544,7 @@
                             </h3>
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes, it is 100% freeware for personal and commercial use (secondary distribution is prohibited in principle). It makes zero external network requests and never transmits any system or network data.
+                                    Yes, it is 100% freeware for personal and commercial use (secondary distribution is prohibited in principle). It makes zero external network requests and never transmits any system or network data (the opt-in LAN-only Gateway Ping is OFF by default and generates zero internet traffic).
                                 </div>
                             </div>
                         </div>
@@ -538,7 +557,7 @@
                             </h3>
                             <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Yes, completely safe. Because this indie utility lacks an EV code-signing certificate, SmartScreen may appear once—click <strong class="text-white">More info</strong> → <strong class="text-white">Run anyway</strong>. It makes zero external requests and scored 0/66 detections on VirusTotal (<a href="https://www.virustotal.com/gui/file/36b09098b165776fcbca65c4bd20dfade4b15b6ec98bbfd3a9e607a3edf6a63e?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View Scan Report (0/66)</a>).
+                                    Yes, completely safe. Because this indie utility lacks an EV code-signing certificate, SmartScreen may appear once—click <strong class="text-white">More info</strong> → <strong class="text-white">Run anyway</strong>. It makes zero external requests and scored 0/66 detections on VirusTotal (<a href="https://www.virustotal.com/gui/file/2c6b52c336ee2751e6e1d6a69c9f49c396866922dfab41a70c8e739d0e84ee95?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">View Scan Report (0/66)</a>).
                                 </div>
                             </div>
                         </div>
@@ -552,24 +571,30 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.28.0</span>
-                            <span class="text-white-50 small">Nov 28, 2026</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v27.1.2.0</span>
+                            <span class="text-white-50 small">Jan 2, 2027</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Added vendor-neutral GPU telemetry via native Windows <code>DXGI</code> / <code>D3DKMT</code> APIs (usage, VRAM/SHM, temperature, model name) across all 3 layouts, 4 themes, 1-click copy, and tray tooltip, with multi-GPU handling and <code>D3cold</code> sleep protection.
+                            Major feature &amp; polish release adding enthusiast-grade telemetry: CPU clock (<code>GHz</code>), physical/P+E core topology, <code>Max Core %</code>, and Top 1 process; GPU active engine tags, <code>% TDP</code> power, and fan <code>RPM</code> (with dynamic <code>System32</code> NVML/NVAPI fallback for NVIDIA); RAM Commit charge (<code>Cmt</code>), Disk IOPS, average latency (<code>ms</code>), and NVMe/SSD temperature; NET sparkline peak scale (<code>max ...</code>) and opt-in LAN-only Gateway Ping. Also enabled 1-click copy on all cards/gauges/rows, Technical Monospace, privacy section toggles, reboot-persistent GPU/NIC pinning, mixed-DPI multi-monitor move, global hotkeys (<code>Ctrl+Alt+Shift+S/G</code>), and fixed <code>DISK</code>/<code>NET</code> label-sparkline overlap and stability issues.
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>View older releases (3)
+                                        <i class="bi bi-clock-history me-2"></i>View older releases (4)
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
                                             <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.28.0</span> <span class="text-white-50 small">Nov 28, 2026</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    Added vendor-neutral GPU telemetry via native Windows <code>DXGI</code> / <code>D3DKMT</code> APIs (usage, VRAM/SHM, temperature, model name) across all 3 layouts, 4 themes, 1-click copy, and tray tooltip, with multi-GPU handling and <code>D3cold</code> sleep protection.
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
                                                 <span class="badge bg-secondary me-2">v26.11.27.0</span> <span class="text-white-50 small">Nov 27, 2026</span>
                                                 <div class="mt-2 ps-1 text-white-75 small">
                                                     <ul class="mb-0 ps-3">

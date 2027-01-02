@@ -129,9 +129,9 @@
                 </a>
             </div>
 
-            <a href="/en/pinsharpico.html" class="hero-news-pill">
+            <a href="/en/simple-stats.html" class="hero-news-pill">
                 <span class="hero-news-badge">NEW</span>
-                <span>2027.01.01 · PinSharp ICO v27.1.1.0 Released</span>
+                <span>2027.01.02 · Simple Stats v27.1.2.0 Released</span>
                 <i class="bi bi-arrow-right-short"></i>
             </a>
         </div>
@@ -249,7 +249,7 @@
                             <p class="home-product-desc">Ultra-lightweight ~3MB desktop telemetry HUD. Monitor CPU, GPU (VRAM/temp), RAM, Disk, and active NIC with Wallpaper or Ghost modes.</p>
                             <div class="home-card-actions">
                                 <a href="/en/simple-stats.html" class="home-btn-detail">Details <i class="bi bi-arrow-right"></i></a>
-                                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="Download Simple Stats (ZIP)">
+                                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="Download Simple Stats (ZIP)">
                                     <i class="bi bi-download"></i><span>DL</span>
                                 </a>
                             </div>
@@ -371,6 +371,20 @@
                     <!-- Latest 3 -->
                     <div class="accordion-item">
                         <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-37">
+                                <span class="home-info-date">2027.01.02</span> Simple Stats v27.1.2.0 Update
+                            </button>
+                        </h3>
+                        <div id="info-item-37" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                            <div class="accordion-body">
+                                Major feature &amp; polish release bringing enthusiast-grade hardware telemetry while staying ultra-lightweight and portable. Added real-time CPU clock (<code>GHz</code>), physical/P+E core topology, <code>Max Core %</code>, and Top 1 CPU process; GPU active engine tags, <code>% TDP</code> power, and fan <code>RPM</code> (with dynamic <code>System32</code> NVML/NVAPI fallback for NVIDIA); RAM Commit charge (<code>Cmt</code>), Disk IOPS, average latency (<code>ms</code>), and NVMe/SSD temperature; NET sparkline peak scale and opt-in LAN-only Gateway Ping (OFF by default). Also enabled 1-click copy on all cards/gauges/rows, Technical Monospace, privacy section toggles (Drives / IP), reboot-persistent GPU/NIC pinning, mixed-DPI multi-monitor move, global hotkeys (<code>Ctrl+Alt+Shift+S/G</code>), and stability/visual fixes.
+                                <div class="mt-2"><a href="/en/simple-stats.html" class="text-accent text-decoration-none fw-semibold">View Simple Stats →</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-36">
                                 <span class="home-info-date">2027.01.01</span> PinSharp ICO v27.1.1.0 Update
                             </button>
@@ -397,29 +411,28 @@
                         </div>
                     </div>
 
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-34">
-                                <span class="home-info-date">2026.12.30</span> Ohnuki-san Hub v26.12.30.0 Update
-                            </button>
-                        </h3>
-                        <div id="info-item-34" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                            <div class="accordion-body">
-                                Bundled OhnukiSan.exe v26.12.30.0 with major antivirus false-positive reductions while preserving 100% data parity, deployment formats, and license compatibility. Replaced automatic post-scan browser launch with a localized [Enter] key prompt (added <code>--open</code> and <code>-n</code> / <code>--no-open</code>), removed <code>netsh.exe</code> subprocess calls in favor of direct <code>wlanapi.dll</code> queries, lowered process/disk/event-log privilege access, trimmed <code>OhnukiSan.exe</code> by ~22% via Native AOT optimization, embedded native PE <code>VERSIONINFO</code> metadata, and stored the bundled scanner as an in-memory Deflate stream (zero temp files).
-                                <div class="mt-2"><a href="/en/ohnuki-san-hub.html" class="text-accent text-decoration-none fw-semibold">View Ohnuki-san Hub →</a></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Older Announcements (33 items collapsed) -->
+                    <!-- Older Announcements (34 items collapsed) -->
                     <div class="accordion-item">
                         <h3 class="accordion-header" id="olderInfoHeading">
                             <button id="olderInfoBtn" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderInfoCollapse" aria-expanded="false" aria-controls="olderInfoCollapse">
-                                <i class="bi bi-clock-history me-2"></i>View Older Announcements (33)
+                                <i class="bi bi-clock-history me-2"></i>View Older Announcements (34)
                             </button>
                         </h3>
                         <div id="olderInfoCollapse" class="accordion-collapse collapse" aria-labelledby="olderInfoHeading">
                             <div class="accordion accordion-flush" id="olderInfoAccordion">
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-34">
+                                            <span class="home-info-date">2026.12.30</span> Ohnuki-san Hub v26.12.30.0 Update
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-34" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            Bundled OhnukiSan.exe v26.12.30.0 with major antivirus false-positive reductions while preserving 100% data parity, deployment formats, and license compatibility. Replaced automatic post-scan browser launch with a localized [Enter] key prompt (added <code>--open</code> and <code>-n</code> / <code>--no-open</code>), removed <code>netsh.exe</code> subprocess calls in favor of direct <code>wlanapi.dll</code> queries, lowered process/disk/event-log privilege access, trimmed <code>OhnukiSan.exe</code> by ~22% via Native AOT optimization, embedded native PE <code>VERSIONINFO</code> metadata, and stored the bundled scanner as an in-memory Deflate stream (zero temp files).
+                                        </div>
+                                    </div>
+                                </div>
 
                                 <div class="accordion-item">
                                     <h3 class="accordion-header">

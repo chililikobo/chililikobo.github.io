@@ -3,7 +3,7 @@
 Official Website: https://chililikobo.github.io/ (JP) | https://chililikobo.github.io/en/ (EN)  
 GitHub: https://github.com/chililikobo  
 Contact: chilili.kobo@gmail.com  
-Last Updated: 2027-01-01
+Last Updated: 2027-01-02
 
 All tools are built by chilili kobo, focusing on zero-install portability, zero registry footprint, fast native startup (.NET 10 Native AOT), and transparent security (VirusTotal scan reports published on product pages).
 
@@ -109,13 +109,13 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 
 ---
 
-## 5. Simple Stats (v26.11.28.0)
+## 5. Simple Stats (v27.1.2.0)
 - **URL (JP)**: https://chililikobo.github.io/simple-stats.html
 - **URL (EN)**: https://chililikobo.github.io/en/simple-stats.html
 - **Download**: https://github.com/chililikobo/SimpleStats/releases/latest
 - **PAD XML**: https://chililikobo.github.io/pad/simple-stats.xml
 - **Category**: System Monitor / Desktop Telemetry HUD
-- **Key Features**: Win32/GDI+ & .NET 10 Native AOT (~3.0 MB single EXE, zero registry). Task-Manager-aligned CPU, GPU (DXGI/D3DKMT, NVIDIA/AMD/Intel utilization, VRAM/SHM, temp), RAM, physical Disk I/O, drive space bars, active NIC auto-tracking with link speed & IPv4/CIDR. 60s sparklines, Wallpaper Layer (`Win+D` persistent) & Ghost Overlay modes, Fullscreen Auto-Pause, 4 themes, 3 layouts, 1-click copy, EN/JA auto-detect.
+- **Key Features**: Win32/GDI+ & .NET 10 Native AOT (~3.0 MB single EXE, zero registry). Task-Manager-aligned CPU (utility, real-time GHz clock, physical/P+E core topology, Max Core %, Top 1 process), GPU (DXGI/D3DKMT + dynamic System32 NVML/NVAPI fallback for NVIDIA, active engine tag, VRAM/SHM, temp, % TDP, fan RPM, D3cold sleep protection), RAM & Commit charge, physical Disk I/O (IOPS, average latency ms, NVMe/SSD temp), drive space bars, and active NIC auto-tracking (link speed, IPv4/CIDR, sparkline peak scale, opt-in LAN-only GW Ping default OFF). 60s sparklines, Wallpaper Layer (`Win+D` persistent) & Ghost Overlay modes, global hotkeys (`Ctrl+Alt+Shift+S/G`), Fullscreen Auto-Pause, 4 themes, 3 layouts, Technical Monospace, privacy section toggles (Drives / IP/GW/DNS), reboot-persistent GPU/NIC pinning, mixed-DPI multi-monitor move, 1-click copy on all cards/gauges/rows, EN/JA auto-detect.
 - **Pricing**: 100% free (personal & commercial).
 - **External Listings**: Softpedia (100% FREE), AlternativeTo, Vector, Impress MadonoMori (窓の杜)
 - **Security**: VirusTotal Clean (0/66)

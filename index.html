@@ -129,9 +129,9 @@
                 </a>
             </div>
 
-            <a href="/pinsharpico.html" class="hero-news-pill">
+            <a href="/simple-stats.html" class="hero-news-pill">
                 <span class="hero-news-badge">NEW</span>
-                <span>2027.01.01 · PinSharp ICO v27.1.1.0 公開</span>
+                <span>2027.01.02 · Simple Stats v27.1.2.0 公開</span>
                 <i class="bi bi-arrow-right-short"></i>
             </a>
         </div>
@@ -249,7 +249,7 @@
                             <p class="home-product-desc"><span class="ib">約3MBの超軽量デスクトップHUD。</span><span class="ib">CPU・GPU（VRAM/温度）・メモリ・アクティブNICを壁紙レイヤーやゴースト表示で監視。</span></p>
                             <div class="home-card-actions">
                                 <a href="/simple-stats.html" class="home-btn-detail">詳細を見る <i class="bi bi-arrow-right"></i></a>
-                                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="Simple Stats をダウンロード (ZIP)">
+                                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="home-btn-dl" aria-label="Simple Stats をダウンロード (ZIP)">
                                     <i class="bi bi-download"></i><span>DL</span>
                                 </a>
                             </div>
@@ -373,6 +373,20 @@
                     <!-- 最新3件 -->
                     <div class="accordion-item">
                         <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-37">
+                                <span class="home-info-date">2027.01.02</span> Simple Stats v27.1.2.0 アップデート
+                            </button>
+                        </h3>
+                        <div id="info-item-37" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                            <div class="accordion-body">
+                                低レイヤ拡張監視＆UI・安定性を刷新する大型アップデートをリリースしました。CPU 実動クロック（<code>GHz</code>）・物理/P+E コア構成・<code>Max Core %</code>・Top 1 高負荷プロセス、GPU 稼働エンジン種別タグ・<code>% TDP</code>・ファン <code>RPM</code>（NVIDIA 向け <code>System32</code> NVML/NVAPI 動的フォールバック対応）、RAM コミットチャージ（<code>Cmt</code>）、ディスク IOPS・平均応答時間（<code>ms</code>）・NVMe/SSD 温度、NET 波形上限スケール・オプトイン LAN 限定ゲートウェイ Ping（デフォルト OFF）に対応。さらに全カード／ゲージ／行のワンクリックコピー、等幅テクニカルフォント、配信向けドライブ／IP 秘匿、再起動不変キーでの GPU/NIC 固定監視、異 DPI マルチモニター移動、グローバルホットキー（<code>Ctrl+Alt+Shift+S/G</code>）の追加および表示・安定性改善も行っています。
+                                <div class="mt-2"><a href="/simple-stats.html" class="text-accent text-decoration-none fw-semibold">Simple Stats の詳細を見る →</a></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-36">
                                 <span class="home-info-date">2027.01.01</span> PinSharp ICO v27.1.1.0 アップデート
                             </button>
@@ -399,29 +413,28 @@
                         </div>
                     </div>
 
-                    <div class="accordion-item">
-                        <h3 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-34">
-                                <span class="home-info-date">2026.12.30</span> Ohnuki-san Hub v26.12.30.0 アップデート
-                            </button>
-                        </h3>
-                        <div id="info-item-34" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
-                            <div class="accordion-body">
-                                内蔵スキャナー OhnukiSan.exe v26.12.30.0 を同梱し、取得項目・展開方式・既存ライセンス互換性を100%維持したままセキュリティ誤検知対策を大幅に強化しました。診断完了後のレポート表示を [Enter] キー対話プロンプト方式へ変更（<code>--open</code> / <code>-n</code>・<code>--no-open</code> 対応）し、Wi-Fi 取得での <code>netsh.exe</code> 廃止と <code>wlanapi.dll</code> 直接化、プロセス・ディスク・ログ取得の低権限化、Native AOT 最適化による約22%の軽量化、PEバージョン情報改善、および Deflate 圧縮ストリーム内蔵方式（メモリ上解凍・一時ファイル不使用）への変更を実施しています。
-                                <div class="mt-2"><a href="/ohnuki-san-hub.html" class="text-accent text-decoration-none fw-semibold">Ohnuki-san Hub の詳細を見る →</a></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 過去のお知らせ（33件を折りたたみ格納） -->
+                    <!-- 過去のお知らせ（34件を折りたたみ格納） -->
                     <div class="accordion-item">
                         <h3 class="accordion-header" id="olderInfoHeading">
                             <button id="olderInfoBtn" class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderInfoCollapse" aria-expanded="false" aria-controls="olderInfoCollapse">
-                                <i class="bi bi-clock-history me-2"></i>過去のお知らせを見る（33件）
+                                <i class="bi bi-clock-history me-2"></i>過去のお知らせを見る（34件）
                             </button>
                         </h3>
                         <div id="olderInfoCollapse" class="accordion-collapse collapse" aria-labelledby="olderInfoHeading">
                             <div class="accordion accordion-flush" id="olderInfoAccordion">
+
+                                <div class="accordion-item">
+                                    <h3 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#info-item-34">
+                                            <span class="home-info-date">2026.12.30</span> Ohnuki-san Hub v26.12.30.0 アップデート
+                                        </button>
+                                    </h3>
+                                    <div id="info-item-34" class="accordion-collapse collapse" data-bs-parent="#olderInfoAccordion">
+                                        <div class="accordion-body">
+                                            内蔵スキャナー OhnukiSan.exe v26.12.30.0 を同梱し、取得項目・展開方式・既存ライセンス互換性を100%維持したままセキュリティ誤検知対策を大幅に強化しました。診断完了後のレポート表示を [Enter] キー対話プロンプト方式へ変更（<code>--open</code> / <code>-n</code>・<code>--no-open</code> 対応）し、Wi-Fi 取得での <code>netsh.exe</code> 廃止と <code>wlanapi.dll</code> 直接化、プロセス・ディスク・ログ取得の低権限化、Native AOT 最適化による約22%の軽量化、PEバージョン情報改善、および Deflate 圧縮ストリーム内蔵方式（メモリ上解凍・一時ファイル不使用）への変更を実施しています。
+                                        </div>
+                                    </div>
+                                </div>
 
                                 <div class="accordion-item">
                                     <h3 class="accordion-header">

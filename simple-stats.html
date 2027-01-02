@@ -50,20 +50,20 @@
           "name": "Simple Stats",
           "operatingSystem": "Windows 10, Windows 11 (x64)",
           "applicationCategory": "UtilitiesApplication",
-          "softwareVersion": "26.11.28.0",
+          "softwareVersion": "27.1.2.0",
           "inLanguage": "ja",
-          "description": "Win32 / GDI+ と .NET 10 NativeAOT 製の超軽量デスクトップテレメトリHUD（約3.0MB・レジストリ不使用）。CPU・GPU（使用率/VRAM/温度）・メモリ・ディスク・ネットワークを壁紙レイヤー固定や最前面ゴーストモードで可視化。",
+          "description": "Win32 / GDI+ と .NET 10 NativeAOT 製の超軽量デスクトップテレメトリHUD（約3.0MB・レジストリ不使用）。CPU・GPU（使用率/VRAM/温度/% TDP/ファンRPM）・メモリ・ディスクI/O・ネットワークを壁紙レイヤー固定や最前面ゴーストモードで可視化。",
           "featureList": [
-            "CPU・GPU（使用率/VRAM/共有メモリ/温度）・メモリ・物理ディスクI/O・ドライブ容量・ネットワークのリアルタイム監視と60秒スパークライン",
-            "NVIDIA / AMD / Intel 非依存のDXGI / D3DKMT GPU監視とハイブリッドノートPC向けD3cold省電力保護",
-            "壁紙レイヤー固定（Win+Dでも維持）と最前面ゴーストHUD（クリック透過＆マウス接近フェード）の2モード切替",
+            "CPU（使用率/実動クロックGHz/物理・P+Eコア構成/Max Core %/Top 1プロセス）、GPU（使用率/稼働エンジン種別/VRAM・SHM/温度/% TDP/ファンRPM）、RAM（コミットチャージ含む）、物理ディスクI/O（IOPS・応答時間ms・NVMe/SSD温度）、ドライブ容量、ネットワーク（波形上限スケール・オプトインLAN限定GW Ping）のリアルタイム監視と60秒スパークライン",
+            "NVIDIA / AMD / Intel 非依存のDXGI / D3DKMT GPU監視（NVIDIA向けSystem32 NVML/NVAPI動的フォールバック・ハイブリッドノートPC向けD3cold省電力保護）",
+            "壁紙レイヤー固定（Win+Dでも維持）と最前面ゴーストHUD（クリック透過＆マウス接近フェード）、グローバルホットキー（Ctrl+Alt+Shift+S 表示切替 / Ctrl+Alt+Shift+G モード切替）",
             "同一モニターでのフルスクリーンゲーム・プレゼン実行時に自動一時停止＆終了時自動復帰",
-            "4テーマ（Obsidian Glass / Pure Wallpaper / Cyber Cyan / Frost Light）・3レイアウト・3フォントサイズ",
-            "アクティブNIC自動追従（リンク速度/IPv4/CIDR/GW/DNS）・各行1クリックコピー・一括レポートコピー",
+            "4テーマ・3レイアウト・3フォントサイズ・等幅テクニカルフォント（Cascadia Mono / Consolas）・配信向け表示セクション秘匿（ドライブ・IP/GW/DNS）",
+            "GPU/NIC自動追従＆再起動不変キー固定監視、異DPIマルチモニター移動、全カード・ゲージ・行の1クリックコピー＆一括レポートコピー",
             "約3.0MB単一ファイル（.NET 10 NativeAOT）・完全レジストリ不使用・日英UI自動切替"
           ],
           "url": "https://chililikobo.github.io/simple-stats.html",
-          "downloadUrl": "https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip",
+          "downloadUrl": "https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip",
           "image": "https://chililikobo.github.io/img/simplestats-main.png",
           "author": {
             "@type": "Organization",
@@ -86,7 +86,7 @@
               "name": "作業ウィンドウや全画面ゲームの邪魔になりませんか？表示モードの違いは？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "デフォルトの「壁紙レイヤー固定」（WALL表示）ではウィンドウ背面に貼り付き、Win+Dでも消えずタスクバーやAlt+Tabにも出ません。「最前面ゴーストHUD」に切り替えるとクリック透過かつマウス接近時のみ自動フェードします（Ctrl + Alt押下中のみ一時操作可）。同じモニターでの全画面ゲームやプレゼン中は自動一時非表示になり、終了時に復帰します。"
+                "text": "デフォルトの「壁紙レイヤー固定」（WALL表示）ではウィンドウ背面に貼り付き、Win+Dでも消えずタスクバーやAlt+Tabにも出ません。「最前面ゴーストHUD」に切り替えるとクリック透過かつマウス接近時のみ自動フェードします（Ctrl + Alt押下中のみ一時操作可）。グローバルホットキー（Ctrl+Alt+Shift+Sで表示切替、Ctrl+Alt+Shift+Gでモード切替）にも対応し、同じモニターでの全画面ゲームやプレゼン中は自動一時非表示になり、終了時に復帰します。"
               }
             },
             {
@@ -110,7 +110,7 @@
               "name": "商用利用や企業内での利用は無料ですか？外部通信は行いますか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "はい、個人・法人問わず完全無料で利用できます（二次配布は原則禁止）。取得したシステム・ネットワーク情報を外部送信することも一切ありません。"
+                "text": "はい、個人・法人問わず完全無料で利用できます（二次配布は原則禁止）。取得したシステム・ネットワーク情報を外部送信することも一切ありません（オプトインのLAN内限定ゲートウェイPingもデフォルトOFFでインターネット通信は行いません）。"
               }
             },
             {
@@ -139,7 +139,7 @@
                 <span class="sticky-cta-title">Simple Stats</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>無料ダウンロード
                 </a>
                 <a href="#how-to-use" class="btn-v2-secondary">
@@ -149,7 +149,7 @@
         </div>
     </div>
 
-    <!-- 1. ヒーロー ＋ 6タブ HUDショーケース ＋ 信頼バー -->
+    <!-- 1. ヒーロー ＋ 7タブ HUDショーケース ＋ 信頼バー -->
     <header class="hero-v2 text-center">
         <div class="container v2-container">
 
@@ -172,7 +172,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                     </a>
                     <a href="#how-to-use" class="btn-v2-secondary">
@@ -182,7 +182,7 @@
                 <p class="hero-reassurance mb-0">インストール・.NETランタイム不要（NativeAOT） ／ 外部通信ゼロ ／ <a href="https://github.com/chililikobo/SimpleStats/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-underline">GitHub Releases</a></p>
             </div>
 
-            <!-- インタラクティブ 6タブ HUDショーケース -->
+            <!-- インタラクティブ 7タブ HUDショーケース -->
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
@@ -202,6 +202,9 @@
                     </li>
                     <li class="nav-item" role="presentation">
                         <button class="nav-link" id="tab-mini" data-bs-toggle="pill" data-bs-target="#pane-mini" type="button" role="tab" aria-controls="pane-mini" aria-selected="false">Compact Mini</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="tab-privacy" data-bs-toggle="pill" data-bs-target="#pane-privacy" type="button" role="tab" aria-controls="pane-privacy" aria-selected="false">等幅・IP秘匿</button>
                     </li>
                 </ul>
 
@@ -295,7 +298,23 @@
                             <p>5連ミニゲージとドライブ容量（3台以上は自動折り返し）を横長バーに凝縮。</p>
                         </div>
                     </div>
+
+                    <div class="tab-pane fade" id="pane-privacy" role="tabpanel" aria-labelledby="tab-privacy">
+                        <div class="screenshot-container" onclick="openGallery(6)">
+                            <img src="/img/simplestats-privacy.png" alt="Simple Stats 等幅フォント＆IP秘匿モード（Obsidian Glass）" class="screenshot-img">
+                            <div class="screenshot-overlay">
+                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
+                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
+                                </span>
+                            </div>
+                        </div>
+                        <div class="screenshot-description">
+                            <h4><i class="bi bi-eye-slash me-2 text-secondary"></i>等幅フォント＆IP秘匿モード（Obsidian Glass）</h4>
+                            <p>等幅テクニカルフォントで数値を揃えつつ、配信・スクショ用にネットワーク詳細（IP/GW/DNS）を非表示化。</p>
+                        </div>
+                    </div>
                 </div>
+                <p class="small text-white-50 mt-2 mb-0">※ スクリーンショット内のホスト名・IPアドレス・各種数値は表示例（サンプル値）です。</p>
             </div>
 
             <!-- 信頼バー -->
@@ -313,7 +332,7 @@
                 <a href="https://forest.watch.impress.co.jp/docs/digest/2108789.html" target="_blank" rel="noopener noreferrer" class="trust-badge-link">
                     <img src="/img/goforest.gif" alt="窓の杜">
                 </a>
-                <a href="https://www.virustotal.com/gui/file/36b09098b165776fcbca65c4bd20dfade4b15b6ec98bbfd3a9e607a3edf6a63e?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
+                <a href="https://www.virustotal.com/gui/file/2c6b52c336ee2751e6e1d6a69c9f49c396866922dfab41a70c8e739d0e84ee95?nocache=1" target="_blank" rel="noopener noreferrer" class="trust-vt-pill">
                     <i class="bi bi-shield-check"></i>VirusTotal Clean (0/66)
                 </a>
             </div>
@@ -335,7 +354,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-speedometer"></i></div>
                             <h3>リアルタイム監視＆60秒波形</h3>
-                            <p>CPU・GPU（使用率/VRAM/温度）・RAM・Disk I/O・通信量を60秒波形と3段階カラーで表示。</p>
+                            <p>CPUクロック/Max Core/Top1、GPU電力/RPM、IOPS/SSD温度・通信量を60秒波形で表示。</p>
                         </div>
                     </div>
 
@@ -343,7 +362,7 @@
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-layers"></i></div>
                             <h3>邪魔しない2つの表示モード</h3>
-                            <p>Win+Dでも消えない「壁紙レイヤー固定」と、透過フェードする「最前面ゴーストHUD」を切替。</p>
+                            <p>壁紙レイヤー固定とゴーストHUDを切替。ホットキー（<code>Ctrl+Alt+Shift+S/G</code>）対応。</p>
                         </div>
                     </div>
 
@@ -358,16 +377,16 @@
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-palette"></i></div>
-                            <h3>4テーマ・3レイアウト・3文字サイズ</h3>
-                            <p>壁紙になじむ透過スタイルから省スペースな横長ミニバーまで、好みに合わせて自在に変更。</p>
+                            <h3>4テーマ・3レイアウト・等幅＆秘匿</h3>
+                            <p>4テーマ・3レイアウト・等幅フォントに加え、配信・スクショ向けIP/ドライブ秘匿に対応。</p>
                         </div>
                     </div>
 
                     <div class="col-md-6 col-lg-4">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-hdd-network"></i></div>
-                            <h3>NIC自動追従＆1クリックコピー</h3>
-                            <p>使用中NICの速度・IPv4/CIDR・GW・DNSを追従表示。各行クリックで即コピーできます。</p>
+                            <h3>GPU/NIC固定＆全要素コピー</h3>
+                            <p>GPU/NIC固定監視や異DPIモニター移動に対応。全カード・ゲージ・行をクリックでコピー。</p>
                         </div>
                     </div>
 
@@ -397,21 +416,21 @@
                         <div class="step-card">
                             <div class="step-num">01</div>
                             <h3 class="h6 fw-bold text-white mb-2">起動と配置</h3>
-                            <p class="small text-white-50 mb-0"><code>SimpleStats.exe</code> を任意のフォルダで起動し、ドラッグ（16px吸着）や四隅プリセットで配置します。</p>
+                            <p class="small text-white-50 mb-0"><code>SimpleStats.exe</code> を任意のフォルダで起動し、ドラッグ（16px吸着）や四隅プリセット・マルチモニター移動で配置。</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">02</div>
                             <h3 class="h6 fw-bold text-white mb-2">右クリックで設定</h3>
-                            <p class="small text-white-50 mb-0">表示モード・テーマ・レイアウト・文字サイズ・不透明度・更新間隔（<code>1s</code>/<code>2s</code>/<code>5s</code>/<code>60s</code>）・自動起動を選択。</p>
+                            <p class="small text-white-50 mb-0">モード・テーマ・レイアウト・等幅フォント・更新間隔・表示セクション/拡張監視（Top 1・LAN GW Ping・ホットキー）・GPU/NIC固定を選択。</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">1クリックコピー＆操作</h3>
-                            <p class="small text-white-50 mb-0">各行クリックで値を個別コピー。ゴーストHUD時は <code>Ctrl + Alt</code> で一時移動、トレイダブルクリックで全情報コピー。</p>
+                            <p class="small text-white-50 mb-0">全カード/ゲージ/行クリックでコピー。ゴーストHUD時は <code>Ctrl+Alt</code> で移動、<code>Ctrl+Alt+Shift+S/G</code> で切替、トレイダブルクリックで一括コピー。</p>
                         </div>
                     </div>
                 </div>
@@ -429,7 +448,7 @@
                         <h2 class="h4 fw-bold text-white mb-1"><span class="ib">個人・法人を問わず</span><span class="ib">完全無料で利用可能</span></h2>
                         <p class="small text-white-50 mb-0">約3.0MB単一ファイル・インストール不要・二次配布禁止。GitHub Releases から最新版をすぐ取得できます。</p>
                     </div>
-                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats2611280.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/SimpleStats/releases/latest/download/SimpleStats.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                     </a>
                 </div>
@@ -486,7 +505,7 @@
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    デフォルトの<strong class="text-white">「壁紙レイヤー固定」</strong>（HUD右上に <code>WALL</code> 表示）ではウィンドウ背面に貼り付き、<code>Win+D</code> でも消えず、タスクバーや <code>Alt+Tab</code> にも出ません。最前面表示したい場合は<strong class="text-white">「最前面ゴーストHUD」</strong>に切り替えると、クリック透過かつマウス接近時のみ自動フェードします（<code>Ctrl + Alt</code> 押下中のみ一時操作可）。同じモニターで全画面ゲームやプレゼンが実行されている間は自動で一時非表示にして描画・補助タイマーを停止し、終了時に自動復帰します（別モニター配置時は表示を継続）。
+                                    デフォルトの<strong class="text-white">「壁紙レイヤー固定」</strong>（HUD右上に <code>WALL</code> 表示）ではウィンドウ背面に貼り付き、<code>Win+D</code> でも消えず、タスクバーや <code>Alt+Tab</code> にも出ません。最前面表示したい場合は<strong class="text-white">「最前面ゴーストHUD」</strong>に切り替えると、クリック透過かつマウス接近時のみ自動フェードします（<code>Ctrl + Alt</code> 押下中のみ一時操作可）。グローバルホットキー（<code>Ctrl+Alt+Shift+S</code> で表示切替、<code>Ctrl+Alt+Shift+G</code> でモード切替）にも対応し、同じモニターで全画面ゲームやプレゼンが実行されている間は自動で一時非表示にして描画・補助タイマーを停止し、終了時に自動復帰します（別モニター配置時は表示を継続）。
                                 </div>
                             </div>
                         </div>
@@ -525,7 +544,7 @@
                             </h3>
                             <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    はい、個人・法人問わず完全無料で利用できます（二次配布は原則禁止）。取得したシステム・ネットワーク情報を外部送信することも一切ありません。
+                                    はい、個人・法人問わず完全無料で利用できます（二次配布は原則禁止）。取得したシステム・ネットワーク情報を外部送信することも一切ありません（オプトインの LAN 内限定ゲートウェイ Ping もデフォルト OFF で、インターネット通信は行いません）。
                                 </div>
                             </div>
                         </div>
@@ -538,7 +557,7 @@
                             </h3>
                             <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    はい、安全です。EVコードサイン証明書を持たないため初回起動時に警告が出る場合がありますが、<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます。外部通信ゼロで、VirusTotal でも検知数ゼロ（0/66）を確認済みです（<a href="https://www.virustotal.com/gui/file/36b09098b165776fcbca65c4bd20dfade4b15b6ec98bbfd3a9e607a3edf6a63e?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">スキャンレポートを見る (0/66)</a>）。
+                                    はい、安全です。EVコードサイン証明書を持たないため初回起動時に警告が出る場合がありますが、<strong class="text-white">「詳細情報」→「実行」</strong>で起動できます。外部通信ゼロで、VirusTotal でも検知数ゼロ（0/66）を確認済みです（<a href="https://www.virustotal.com/gui/file/2c6b52c336ee2751e6e1d6a69c9f49c396866922dfab41a70c8e739d0e84ee95?nocache=1" target="_blank" rel="noopener noreferrer" class="text-accent text-decoration-none">スキャンレポートを見る (0/66)</a>）。
                                 </div>
                             </div>
                         </div>
@@ -552,24 +571,30 @@
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.11.28.0</span>
-                            <span class="text-white-50 small">2026.11.28</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v27.1.2.0</span>
+                            <span class="text-white-50 small">2027.01.02</span>
                         </div>
                         <p class="small text-white-75 mb-2">
-                            Windows標準 <code>DXGI</code> / <code>D3DKMT</code> によるベンダー非依存GPU監視（使用率・VRAM/SHM・温度・モデル名）を全3レイアウト・全4テーマ・コピー・トレイに統合。マルチGPU制御と <code>D3cold</code> 省電力保護に対応。
+                            大型アップデート（低レイヤ拡張監視＆UI・安定性刷新）。CPU実動クロック（<code>GHz</code>）/物理・P+Eコア構成/<code>Max Core %</code>/Top 1プロセス、GPU稼働エンジンタグ/<code>% TDP</code>/ファン<code>RPM</code>（NVIDIA向け<code>System32</code> NVML/NVAPI動的フォールバック）、RAMコミット（<code>Cmt</code>）、ディスクIOPS・応答時間（<code>ms</code>）・NVMe/SSD温度、NET波形上限スケール（<code>max ...</code>）・オプトインLAN限定GW Pingを追加。さらに全カード/ゲージ/行の1クリックコピー、等幅テクニカルフォント、配信向けドライブ/IP秘匿、再起動不変キーでのGPU/NIC固定、異DPIマルチモニター移動、グローバルホットキー（<code>Ctrl+Alt+Shift+S/G</code>）、<code>DISK</code>/<code>NET</code>サブラベル重なり解消等の安定性改善を実施。
                         </p>
 
                         <div class="accordion accordion-flush" id="olderChangelogAccordion">
                             <div class="accordion-item bg-transparent border-0">
                                 <div class="accordion-header" id="olderChangelogHeading">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
-                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（3件）
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（4件）
                                     </button>
                                 </div>
                                 <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
                                     <div class="accordion-body">
                                         <ul class="changelog-list mb-0">
                                             <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.11.28.0</span> <span class="text-white-50 small">2026.11.28</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    Windows標準 <code>DXGI</code> / <code>D3DKMT</code> によるベンダー非依存GPU監視（使用率・VRAM/SHM・温度・モデル名）を全3レイアウト・全4テーマ・コピー・トレイに統合。マルチGPU制御と <code>D3cold</code> 省電力保護に対応。
+                                                </div>
+                                            </li>
+                                            <li class="changelog-item mt-3">
                                                 <span class="badge bg-secondary me-2">v26.11.27.0</span> <span class="text-white-50 small">2026.11.27</span>
                                                 <div class="mt-2 ps-1 text-white-75 small">
                                                     <ul class="mb-0 ps-3">
