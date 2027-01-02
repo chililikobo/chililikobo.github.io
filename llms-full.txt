@@ -147,13 +147,14 @@ All tools are built by chilili kobo, focusing on zero-install portability, zero 
 
 ---
 
-## 8. DefinitelyWorking (v26.9.19.0)
+## 8. DefinitelyWorking (v27.1.2.0)
 - **URL (JP)**: https://chililikobo.github.io/definitelyworking.html
 - **URL (EN)**: https://chililikobo.github.io/en/definitelyworking.html
-- **Download**: https://github.com/chililikobo/DefinitelyWorking/releases/latest
+- **Download**: https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip (Release notes: https://github.com/chililikobo/DefinitelyWorking/releases/latest)
 - **PAD XML**: https://chililikobo.github.io/pad/definitelyworking.xml
 - **Category**: Entertainment / Joke Utility
-- **Key Features**: Fullscreen fake-busy dashboard across 5 themes (`F1`–`F5`: SysAdmin, AI Research, Stonks, DevOps, Quantum Sync), stealth bottom-right hover menu, joke logs, zero real network traffic, .NET 10 Native AOT portable.
+- **Key Features**: Stealth productivity simulator with 7 high-density pro workspaces (`F1` CodeWeaver Studio IDE, `F2` Cobalt-Blue Recon Console, `F3` CortexForge AI/GPU Console, `F4` APEX Market Terminal, `F5` Stratosphere APM, `F6` GridCalc spreadsheet, `F7` 60 FPS System Update Screen), original 60 FPS endless runner mini-game (`F8` Clock-Out Runner with Focus Shield and panic auto-pause), Boss Guard mode (`F9`) swapping jokes into dry technical/accounting terms, live EN/JA switch (`F10`), borderless fullscreen (`F11`), key-mash typing boost, dynamic window title camouflage, hover-reveal stealth dock, session telemetry with Daily Report copy (`H`), zero real network traffic, Native AOT portable (ZIP with EXE + required DLLs, zero registry).
+- **Latest Update (v27.1.2.0, 2027-01-02)**: Completely revamped `F1`–`F7` workspaces, added `F8` Clock-Out Runner, sharper clean workplace humor across all 8 screens, Boss Guard / bilingual switch, telemetry modal, and stability fixes.
 - **Pricing**: 100% free.
 - **External Listings**: Vector
 

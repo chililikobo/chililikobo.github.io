@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DefinitelyWorking - Fake Busy Hacker &amp; Dev Dashboard Joke App | chilili kobo</title>
-    <meta name="description" content="A stealth productivity simulator and joke app that displays ultra-complex, high-tech screens on your PC. 5 themes (F1-F5), portable, zero install, powered by .NET 10 Native AOT.">
+    <meta name="description" content="A stealth productivity simulator and joke app that turns your PC into realistic, high-density workspaces: IDE, recon console, AI/GPU monitor, market terminal, APM, spreadsheet, and update screen. 7 screens (F1-F7), mini-game (F8), Boss Guard (F9), EN/JA switch. Portable, zero install, Native AOT.">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="chilili kobo">
@@ -50,19 +50,22 @@
           "name": "DefinitelyWorking",
           "operatingSystem": "Windows 10, Windows 11, Windows Server 2016+ (x64)",
           "applicationCategory": "EntertainmentApplication",
-          "softwareVersion": "26.9.19.0",
+          "softwareVersion": "27.1.2.0",
           "inLanguage": "en",
-          "description": "Full-screen joke application that transforms your display into high-tech consoles—SysAdmin, AI Research, Stonks, DevOps, and Quantum Sync—with zero network activity.",
+          "description": "Stealth productivity simulator and clean workplace-humor joke app that turns your monitor into realistic, high-density engineering and business workspaces—7 screens (F1-F7), an original endless runner (F8), Boss Guard (F9), and EN/JA switch (F10)—with zero network activity.",
           "featureList": [
-            "5 instant high-tech themes switched via F1-F5 (SysAdmin, AI Research, Stonks, DevOps, Quantum Sync)",
-            "Dynamic real-time developer humor logs",
-            "Stealth bottom-right hover dropdown menu",
+            "7 switchable professional workspaces via F1-F7 (CodeWeaver Studio IDE, Cobalt-Blue Recon Console, CortexForge AI/GPU Console, APEX Market Terminal, Stratosphere APM, GridCalc spreadsheet, 60 FPS System Update Screen)",
+            "Original 60 FPS endless runner mini-game on F8 (Clock-Out Runner) with Focus Shield and panic auto-pause",
+            "Boss Guard mode (F9) that swaps every joke into dry technical and accounting terminology",
+            "Auto-detected English/Japanese UI with live F10 switching",
+            "Key-mash typing boost, dynamic window title camouflage, F11 borderless fullscreen, and hover-reveal stealth dock",
+            "Session telemetry (H) with 5 stats and one-click Daily Report clipboard copy",
             "100% synthetic local data with zero external network requests",
-            ".NET 10 Native AOT portable executable with zero installation or registry footprint"
+            "Native AOT portable app with zero installation or registry footprint"
           ],
           "url": "https://chililikobo.github.io/en/definitelyworking.html",
-          "downloadUrl": "https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip",
-          "image": "https://chililikobo.github.io/img/dw-sysadmin.png",
+          "downloadUrl": "https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip",
+          "image": "https://chililikobo.github.io/img/dw-ide.png",
           "author": {
             "@type": "Organization",
             "name": "chilili kobo",
@@ -84,7 +87,23 @@
               "name": "Does it require administrator privileges or installation?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. DefinitelyWorking does not write to the Windows registry or require admin rights. Simply double-click the portable executable from a USB flash drive or any folder."
+                "text": "No. DefinitelyWorking does not write to the Windows registry or require admin rights. Simply double-click the executable from a USB flash drive or any folder. To uninstall, just delete the folder."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I delete the DLL files bundled in the ZIP?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The bundled libSkiaSharp.dll, libHarfBuzzSharp.dll, and av_libglesv2.dll are required. Keep them in the same folder as DefinitelyWorking.exe."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if someone walks by while I'm playing the F8 mini-game?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Press any of F1-F7 to instantly switch back to a full business screen; the game pauses automatically. It also pauses when the window loses focus, and F9 (Boss Guard) swaps all jokes into dead-serious terminology."
               }
             },
             {
@@ -100,7 +119,7 @@
               "name": "Does it transmit network requests or actual cyber attacks?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Absolutely not. All network IP logs, trading charts, and status indicators are entirely synthetic and generated locally for parody purposes."
+                "text": "Absolutely not. All network IP logs, trading charts, order books, and status indicators are entirely synthetic and generated locally for parody purposes."
               }
             }
           ]
@@ -121,7 +140,7 @@
                 <span class="sticky-cta-title">DefinitelyWorking</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>Free Download
                 </a>
                 <a href="#how-to-use" class="btn-v2-secondary">
@@ -131,7 +150,7 @@
         </div>
     </div>
 
-    <!-- 1. Hero + 5-Tab Theme Showcase + Trust Bar -->
+    <!-- 1. Hero + 4-Tab Screen Showcase + Trust Bar -->
     <header class="hero-v2 text-center">
         <div class="container v2-container">
 
@@ -145,7 +164,7 @@
             <div class="hero-meta-pills mb-4">
                 <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
                 <span class="hero-meta-dot" aria-hidden="true"></span>
-                <span><i class="bi bi-display"></i>5 Themes (F1–F5)</span>
+                <span><i class="bi bi-display"></i>7 Screens + Mini-Game (F1–F8)</span>
                 <span class="hero-meta-dot" aria-hidden="true"></span>
                 <span><i class="bi bi-lightning-charge"></i>Native AOT · Zero Registry</span>
                 <span class="hero-meta-dot" aria-hidden="true"></span>
@@ -154,7 +173,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>Download Free (ZIP)
                     </a>
                     <a href="#how-to-use" class="btn-v2-secondary">
@@ -164,30 +183,27 @@
                 <p class="hero-reassurance mb-0">Portable from USB · Zero network requests · <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-underline">Release notes on GitHub</a></p>
             </div>
 
-            <!-- Interactive 5-Tab Theme Showcase -->
+            <!-- Interactive 4-Tab Screen Showcase -->
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link active" id="tab-sysadmin" data-bs-toggle="pill" data-bs-target="#pane-sysadmin" type="button" role="tab" aria-controls="pane-sysadmin" aria-selected="true">F1 SysAdmin</button>
+                        <button class="nav-link active" id="tab-ide" data-bs-toggle="pill" data-bs-target="#pane-ide" type="button" role="tab" aria-controls="pane-ide" aria-selected="true">F1 IDE</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-ai" data-bs-toggle="pill" data-bs-target="#pane-ai" type="button" role="tab" aria-controls="pane-ai" aria-selected="false">F2 AI Research</button>
+                        <button class="nav-link" id="tab-recon" data-bs-toggle="pill" data-bs-target="#pane-recon" type="button" role="tab" aria-controls="pane-recon" aria-selected="false">F2 Recon</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-stonks" data-bs-toggle="pill" data-bs-target="#pane-stonks" type="button" role="tab" aria-controls="pane-stonks" aria-selected="false">F3 Stonks</button>
+                        <button class="nav-link" id="tab-update" data-bs-toggle="pill" data-bs-target="#pane-update" type="button" role="tab" aria-controls="pane-update" aria-selected="false">F7 Update</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-devops" data-bs-toggle="pill" data-bs-target="#pane-devops" type="button" role="tab" aria-controls="pane-devops" aria-selected="false">F4 DevOps</button>
-                    </li>
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-quantum" data-bs-toggle="pill" data-bs-target="#pane-quantum" type="button" role="tab" aria-controls="pane-quantum" aria-selected="false">F5 Quantum Sync</button>
+                        <button class="nav-link" id="tab-runner" data-bs-toggle="pill" data-bs-target="#pane-runner" type="button" role="tab" aria-controls="pane-runner" aria-selected="false">F8 Mini-Game</button>
                     </li>
                 </ul>
 
                 <div class="tab-content showcase-stage" id="showcaseTabContent">
-                    <div class="tab-pane fade show active" id="pane-sysadmin" role="tabpanel" aria-labelledby="tab-sysadmin">
+                    <div class="tab-pane fade show active" id="pane-ide" role="tabpanel" aria-labelledby="tab-ide">
                         <div class="screenshot-container" onclick="openGallery(0)">
-                            <img src="/img/dw-sysadmin.png" alt="SysAdmin Screen" class="screenshot-img">
+                            <img src="/img/dw-ide.png" alt="CodeWeaver Studio dark IDE screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -195,14 +211,14 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-terminal me-2 text-secondary"></i>SysAdmin Mode (F1)</h4>
-                            <p>Matrix-style digital rain and live synthetic cyber security telemetry.</p>
+                            <h4><i class="bi bi-code-slash me-2 text-secondary"></i>CodeWeaver Studio (F1)</h4>
+                            <p>Dark IDE with activity bar, clickable folder tree &amp; 3 editor tabs, diff gutter, minimap, and integrated build output.</p>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-ai" role="tabpanel" aria-labelledby="tab-ai">
+                    <div class="tab-pane fade" id="pane-recon" role="tabpanel" aria-labelledby="tab-recon">
                         <div class="screenshot-container" onclick="openGallery(1)">
-                            <img src="/img/dw-airesearch.png" alt="AI Research Screen" class="screenshot-img">
+                            <img src="/img/dw-recon.png" alt="Cobalt-Blue Recon Console screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -210,14 +226,14 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-cpu me-2 text-secondary"></i>AI Research Mode (F2)</h4>
-                            <p>AGI training cluster simulation tracking epochs, sanity loss, and GPU temperature.</p>
+                            <h4><i class="bi bi-terminal me-2 text-secondary"></i>Cobalt-Blue Recon Console (F2)</h4>
+                            <p>6-pane terminal with live typed CLI, radar-sweep 7-hop relay map, packet capture table, and disassembly.</p>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-stonks" role="tabpanel" aria-labelledby="tab-stonks">
+                    <div class="tab-pane fade" id="pane-update" role="tabpanel" aria-labelledby="tab-update">
                         <div class="screenshot-container" onclick="openGallery(2)">
-                            <img src="/img/dw-stonks.png" alt="Stonks Quant Trading Screen" class="screenshot-img">
+                            <img src="/img/dw-update.png" alt="System Update Screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -225,14 +241,14 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-graph-up-arrow me-2 text-secondary"></i>Stonks Mode (F3)</h4>
-                            <p>High-frequency algorithmic trading charts and rapidly ticking stock feeds.</p>
+                            <h4><i class="bi bi-arrow-repeat me-2 text-secondary"></i>System Update Screen (F7)</h4>
+                            <p>Flat corporate-blue update screen with a true 60 FPS chasing-dot spinner; the cursor auto-hides after 3 seconds.</p>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-devops" role="tabpanel" aria-labelledby="tab-devops">
+                    <div class="tab-pane fade" id="pane-runner" role="tabpanel" aria-labelledby="tab-runner">
                         <div class="screenshot-container" onclick="openGallery(3)">
-                            <img src="/img/dw-devops.png" alt="DevOps Infrastructure Screen" class="screenshot-img">
+                            <img src="/img/dw-runner.png" alt="Clock-Out Runner mini-game screen" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>Enlarge
@@ -240,23 +256,8 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-hdd-network me-2 text-secondary"></i>DevOps Mode (F4)</h4>
-                            <p>Infrastructure dashboard for burning servers, interns' laptops, and tech debt meters.</p>
-                        </div>
-                    </div>
-
-                    <div class="tab-pane fade" id="pane-quantum" role="tabpanel" aria-labelledby="tab-quantum">
-                        <div class="screenshot-container" onclick="openGallery(4)">
-                            <img src="/img/dw-quantumsync.png" alt="Quantum Sync Screen" class="screenshot-img">
-                            <div class="screenshot-overlay">
-                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                    <i class="bi bi-zoom-in me-1"></i>Enlarge
-                                </span>
-                            </div>
-                        </div>
-                        <div class="screenshot-description">
-                            <h4><i class="bi bi-diagram-3 me-2 text-secondary"></i>Quantum Sync Mode (F5)</h4>
-                            <p>Schrödinger's bug alerts and quantum RAM downloads in full sci-fi style.</p>
+                            <h4><i class="bi bi-controller me-2 text-secondary"></i>Clock-Out Runner (F8)</h4>
+                            <p>Endless runner disguised as an offline diagnostic frame. Collect 3 espresso cups to deploy a Focus Shield.</p>
                         </div>
                     </div>
                 </div>
@@ -285,33 +286,49 @@
                 <div class="row g-3 g-md-4">
                     <div class="col-md-6">
                         <div class="bento-card">
-                            <div class="bento-icon"><i class="bi bi-display"></i></div>
-                            <h3>5 High-Tech Themes</h3>
-                            <p>Switch instantly between SysAdmin, AI Research, Stonks, DevOps, and Quantum Sync with <code>F1</code>–<code>F5</code>.</p>
+                            <div class="bento-icon"><i class="bi bi-window-stack"></i></div>
+                            <h3>7 Pro Workspaces</h3>
+                            <p>IDE, recon console, AI/GPU monitor, market terminal, APM, spreadsheet, and update screen on <code>F1</code>–<code>F7</code>.</p>
                         </div>
                     </div>
 
                     <div class="col-md-6">
                         <div class="bento-card">
-                            <div class="bento-icon"><i class="bi bi-terminal"></i></div>
-                            <h3>Dynamic Humor Logs</h3>
-                            <p>Continuous fake telemetry like "Downloading more RAM" and "Encrypting boss's coffee machine."</p>
+                            <div class="bento-icon"><i class="bi bi-keyboard"></i></div>
+                            <h3>Key-Mash Boost</h3>
+                            <p>Tap any letter key to advance code lines and sheet rows, print logs, and raise your live APM counter.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-controller"></i></div>
+                            <h3>F8 Clock-Out Runner</h3>
+                            <p>An original 60 FPS endless runner that auto-pauses the instant you switch back to <code>F1</code>–<code>F7</code>.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-shield-check"></i></div>
+                            <h3>Boss Guard &amp; EN/JA Switch</h3>
+                            <p><code>F9</code> swaps every joke into dry technical and accounting terms. <code>F10</code> toggles English / Japanese live.</p>
                         </div>
                     </div>
 
                     <div class="col-md-6">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-eye-slash"></i></div>
-                            <h3>Stealth UI Switching</h3>
-                            <p>A discreet dropdown appears only when hovering the bottom-right corner to keep things subtle.</p>
+                            <h3>Stealth Dock &amp; Title Camouflage</h3>
+                            <p>A discreet dock appears only on bottom-right hover, and the window title matches the active tool.</p>
                         </div>
                     </div>
 
                     <div class="col-md-6">
                         <div class="bento-card">
-                            <div class="bento-icon"><i class="bi bi-lightning"></i></div>
-                            <h3>Native AOT Performance</h3>
-                            <p>Zero .NET runtime required. Instant startup, negligible CPU/memory, and zero network requests.</p>
+                            <div class="bento-icon"><i class="bi bi-clipboard-data"></i></div>
+                            <h3>Telemetry &amp; Daily Report</h3>
+                            <p>Press <code>H</code> to check 5 focus stats and copy a clean daily-report-style status in one click.</p>
                         </div>
                     </div>
                 </div>
@@ -333,21 +350,21 @@
                         <div class="step-card">
                             <div class="step-num">01</div>
                             <h3 class="h6 fw-bold text-white mb-2">Extract &amp; Launch</h3>
-                            <p class="small text-white-50 mb-0">Unzip and run <code>DefinitelyWorking.exe</code> to open the simulated dashboard full-screen.</p>
+                            <p class="small text-white-50 mb-0">Unzip and run <code>DefinitelyWorking.exe</code>, keeping the bundled DLLs in the same folder.</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">02</div>
-                            <h3 class="h6 fw-bold text-white mb-2">Toggle Themes</h3>
-                            <p class="small text-white-50 mb-0">Press <code>F1</code>–<code>F5</code> on your keyboard, or hover the bottom-right corner for the stealth menu.</p>
+                            <h3 class="h6 fw-bold text-white mb-2">Switch Screens</h3>
+                            <p class="small text-white-50 mb-0"><code>F1</code>–<code>F7</code> workspaces, <code>F8</code> mini-game, <code>F9</code> Boss Guard, <code>F10</code> EN/JA, <code>F11</code> fullscreen, <code>H</code> help.</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">Quick Exit</h3>
-                            <p class="small text-white-50 mb-0">Press <code>Alt</code> + <code>F4</code> or click the close button anytime to return to your normal desktop.</p>
+                            <p class="small text-white-50 mb-0">Press <code>Alt</code> + <code>F4</code> anytime to return to your normal desktop. <code>Esc</code> exits fullscreen.</p>
                         </div>
                     </div>
                 </div>
@@ -365,7 +382,7 @@
                         <h2 class="h4 fw-bold text-white mb-1">100% Free for Personal &amp; Commercial Use</h2>
                         <p class="small text-white-50 mb-0">Zero installation, zero registry. Use at your own risk (parody app) and download from GitHub.</p>
                     </div>
-                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>Download Free (ZIP)
                     </a>
                 </div>
@@ -396,7 +413,7 @@
                         </div>
                         <div class="spec-item">
                             <div class="spec-label">Format</div>
-                            <div class="spec-value">Portable EXE<br><span class="small fw-normal text-white-50">Zero Registry</span></div>
+                            <div class="spec-value">Portable ZIP (EXE + DLLs)<br><span class="small fw-normal text-white-50">Zero Registry</span></div>
                         </div>
                     </div>
                 </div>
@@ -414,7 +431,7 @@
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    No. DefinitelyWorking does not write to the Windows registry or require admin rights. Simply double-click the portable executable from a USB flash drive or any folder.
+                                    No. DefinitelyWorking does not write to the Windows registry or require admin rights. Simply double-click the executable from a USB flash drive or any folder. To uninstall, just delete the folder.
                                 </div>
                             </div>
                         </div>
@@ -422,12 +439,12 @@
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading2">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    Will this slow down my computer?
+                                    Can I delete the DLL files bundled in the ZIP?
                                 </button>
                             </h3>
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Not at all. Built with Native AOT compilation, the software utilizes efficient, low-overhead rendering that consumes negligible CPU cycles and memory.
+                                    No. The bundled <code>libSkiaSharp.dll</code>, <code>libHarfBuzzSharp.dll</code>, and <code>av_libglesv2.dll</code> are required. Keep them in the same folder as <code>DefinitelyWorking.exe</code>.
                                 </div>
                             </div>
                         </div>
@@ -435,12 +452,38 @@
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading3">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    Does it transmit network requests or actual cyber attacks?
+                                    What if someone walks by while I'm playing the F8 mini-game?
                                 </button>
                             </h3>
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    Absolutely not. All network IP logs, trading charts, and status indicators are entirely synthetic and generated locally for parody purposes. No malicious network operations are performed.
+                                    Press any of <code>F1</code>–<code>F7</code> to instantly switch back to a full business screen; the game pauses automatically. It also pauses when the window loses focus, and <code>F9</code> (Boss Guard) swaps all jokes into dead-serious terminology.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqHeading4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                    Will this slow down my computer?
+                                </button>
+                            </h3>
+                            <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Not at all. Built with Native AOT compilation, the software utilizes efficient, low-overhead rendering that consumes negligible CPU cycles and memory.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqHeading5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                    Does it transmit network requests or actual cyber attacks?
+                                </button>
+                            </h3>
+                            <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely not. All network IP logs, trading charts, order books, and status indicators are entirely synthetic and generated locally for parody purposes. No malicious network operations are performed.
                                 </div>
                             </div>
                         </div>
@@ -448,18 +491,40 @@
                     </div>
                 </div>
 
-                <!-- Changelog -->
+                <!-- Changelog (Latest 1 + Older collapsed) -->
                 <div>
                     <h2 class="h5 fw-bold text-white mb-3">Changelog</h2>
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.9.19.0</span>
-                            <span class="text-white-50 small">Sep 19, 2026</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v27.1.2.0</span>
+                            <span class="text-white-50 small">Jan 2, 2027</span>
                         </div>
-                        <p class="small text-white-75 mb-0">
-                            Initial launch. Includes 5 high-tech themes, stealth UI menu, and Native AOT portable execution.
+                        <p class="small text-white-75 mb-2">
+                            Major update. Completely redesigned <code>F1</code>–<code>F7</code> into 7 high-density pro workspaces (CodeWeaver Studio IDE, Cobalt-Blue Recon Console, CortexForge AI/GPU Console, APEX Market Terminal, Stratosphere APM, GridCalc spreadsheet, and a 60 FPS System Update Screen). Added the original <code>F8</code> Clock-Out Runner mini-game (Focus Shield &amp; panic auto-pause), <code>F9</code> Boss Guard, <code>F10</code> EN/JA switch, <code>H</code> telemetry with Daily Report copy, <code>F11</code> borderless fullscreen, key-mash boost, and dynamic title camouflage, with sharper clean humor across all 8 screens. Also synchronized market data, live spreadsheet YOY% recalculation, and clean timer shutdown.
                         </p>
+
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>View Older Changelog (1)
+                                    </button>
+                                </div>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.19.0</span> <span class="text-white-50 small">Sep 19, 2026</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    Initial launch. Includes 5 high-tech themes, stealth UI menu, and Native AOT portable execution.
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 

@@ -21,19 +21,19 @@
 	</Company_Info>
 	<Program_Info>
 		<Program_Name>DefinitelyWorking</Program_Name>
-		<Program_Version>26.9.19.0</Program_Version>
-		<Program_Release_Month>09</Program_Release_Month>
-		<Program_Release_Day>19</Program_Release_Day>
-		<Program_Release_Year>2026</Program_Release_Year>
+		<Program_Version>27.1.2.0</Program_Version>
+		<Program_Release_Month>01</Program_Release_Month>
+		<Program_Release_Day>02</Program_Release_Day>
+		<Program_Release_Year>2027</Program_Release_Year>
 		<Program_Cost_Dollars>0</Program_Cost_Dollars>
 		<Program_Cost_Other_CP />
 		<Program_Cost_Other />
 		<Program_Type>Freeware</Program_Type>
-		<Program_Release_Status>New Release</Program_Release_Status>
+		<Program_Release_Status>Major Update</Program_Release_Status>
 		<Program_Install_Support>No Install Support</Program_Install_Support>
 		<Program_OS_Support>Win10,Win11,WinServer2016+</Program_OS_Support>
 		<Program_Language>English,Japanese</Program_Language>
-		<Program_Change_Info />
+		<Program_Change_Info>Revamped 7 pro workspaces (F1-F7), new F8 Clock-Out Runner mini-game, Boss Guard (F9), EN/JA switch (F10), telemetry (H), fullscreen (F11), sharper humor and stability fixes.</Program_Change_Info>
 		<Program_Specific_Category>Desktop</Program_Specific_Category>
 		<Program_Category_Class>Desktop::Other</Program_Category_Class>
 		<Program_System_Requirements>Windows 10/11, Windows Server 2016+</Program_System_Requirements>
@@ -57,29 +57,31 @@
 			<Char_Desc_45>Display a fake complex working screen.</Char_Desc_45>
 			<Char_Desc_80>A stealth joke tool displaying a fake ultra-complex working screen on monitor.</Char_Desc_80>
 			<Char_Desc_250>DefinitelyWorking is a stealth productivity simulator and joke application designed to display ultra-complex, high-tech-looking screens on your monitor. It gives the illusion that you are engaged in deep, critical engineering work.</Char_Desc_250>
-			<Char_Desc_450>DefinitelyWorking is a stealth productivity simulator and joke application designed to display ultra-complex, high-tech-looking screens on your monitor. It gives the illusion that you are engaged in deep, critical engineering work when you need to make your screen look extremely busy. Instantly toggle between 5 high-tech themes (SysAdmin, AI Research, Stonks, DevOps, Quantum Sync) using F1-F5 keys. Portable, no installation or runtime required.</Char_Desc_450>
+			<Char_Desc_450>DefinitelyWorking is a stealth productivity simulator and clean workplace-humor joke app that turns your monitor into realistic, high-density engineering or business workspaces. Instantly switch between 7 pro screens (IDE, recon console, AI/GPU monitor, market terminal, APM, spreadsheet, system update) with F1-F7, play a hidden endless runner (F8), and press F9 Boss Guard to make every joke dead serious. Portable, no install or runtime required.</Char_Desc_450>
 			<Char_Desc_2000>
-				DefinitelyWorking is a stealth productivity simulator and joke application designed to display ultra-complex, high-tech-looking screens on your monitor. 
-
-				It gives the illusion that you are engaged in deep, critical engineering work when you need to make your screen look "extremely busy" at the office or during remote work sessions.
+				DefinitelyWorking is a stealth productivity simulator and clean workplace-humor joke app that turns your monitor into a realistic, high-density engineering or business workspace.
 
 				Key Features:
-				1. 5 Switchable "Working Hard" Themes
-				Instantly toggle between 5 high-tech theme presets using F1-F5 hotkeys:
-				- F1: SysAdmin / Cyberpunk Hacker (Matrix code rain and live attack logs)
-				- F2: AI Research / AGI LLM Cluster (Epoch, loss function, GPU temp)
-				- F3: Stonks / Wall Street Quant (Diamond Hands trading engine and live tickers)
-				- F4: DevOps / Server Infrastructure Monitor (CPU, memory leaks, tech debt)
-				- F5: Quantum Sync / Subspace Analyzer (Schrodinger's bug debugging)
+				1. 7 Switchable Professional Workspaces (F1-F7)
+				- F1: CodeWeaver Studio (dark IDE with folder tree, 3 editor tabs, diff gutter, minimap, build output)
+				- F2: Cobalt-Blue Recon Console (6-pane terminal, live typed CLI, radar-sweep relay map, packet table, disassembly)
+				- F3: CortexForge AI/GPU Console (2x2 training curves, 8-device SMI table, process list)
+				- F4: APEX Market Terminal (ticker ribbon, candlestick chart with MA5/MA14, Level-2 order book, 12-ticker watchlist)
+				- F5: Stratosphere APM Console (48-tick SLO strip, telemetry charts, service table, structured logs)
+				- F6: GridCalc spreadsheet (light theme, formula bar, live TOTAL row, 3 sheets)
+				- F7: System Update Screen (60 FPS chasing-dot spinner, auto-hiding cursor)
 
-				2. Dynamic Humor Log Generation
-				Displays hilarious real-time updating progress bars, terminal output, and status metrics packed with programmer and office worker memes.
+				2. Original Endless Mini-Game (F8 Clock-Out Runner)
+				A 60 FPS endless runner disguised as an offline diagnostic frame. Collect 3 espresso cups to deploy a Focus Shield. Switching back to F1-F7 instantly pauses the game.
 
-				3. Stealth UI Switching
-				In addition to key bindings (F1-F5), a semi-transparent stealth dropdown appears in the bottom-right corner when hovered over with the mouse for discreet theme switching.
+				3. Boss Guard (F9) and Bilingual Switch (F10)
+				F9 swaps every joke, filename, and memo into dry technical and accounting terminology. F10 toggles English / Japanese live.
 
-				4. Ultra-Fast Portable Operation
-				Compiled with Native AOT technology, it launches instantly without footprint or dependency overhead. No .NET Runtime or installation is required.
+				4. Stealth UX
+				Key-mash typing boost, dynamic window title camouflage, borderless fullscreen (F11), hover-reveal stealth dock, and session telemetry with one-click Daily Report copy (H).
+
+				5. Ultra-Fast Portable Operation
+				Compiled with Native AOT technology, it launches instantly with no .NET Runtime, installation, or registry writes. Keep the bundled DLLs in the same folder as the EXE.
 
 				Developed by chilili kobo. Available as freeware for personal and commercial use.
 			</Char_Desc_2000>
@@ -89,7 +91,7 @@
 		<Application_URLs>
 			<Application_Info_URL>https://chililikobo.github.io/en/definitelyworking.html</Application_Info_URL>
 			<Application_Order_URL>https://github.com/chililikobo/DefinitelyWorking/releases/latest</Application_Order_URL>
-			<Application_Screenshot_URL>https://chililikobo.github.io/img/dw-sysadmin.png</Application_Screenshot_URL>
+			<Application_Screenshot_URL>https://chililikobo.github.io/img/dw-ide.png</Application_Screenshot_URL>
 			<Application_Icon_URL>https://chililikobo.github.io/img/definitelyworking-icon256.png</Application_Icon_URL>
 			<Application_XML_File_URL>https://chililikobo.github.io/pad/definitelyworking.xml</Application_XML_File_URL>
 		</Application_URLs>

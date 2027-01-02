@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DefinitelyWorking - 多忙なエンジニア風ダミー画面を表示するステルスジョークツール | ちりり工房（chilili kobo）</title>
-    <meta name="description" content="PC画面上に「高度で複雑な作業を行っている風」のダミー画面を全画面表示するステルスジョークツール。5テーマ切替（F1〜F5）、ポータブルでインストール不要、.NET 10 Native AOT採用。">
+    <meta name="description" content="PC画面をIDE・解析端末・AI/GPU監視・金融端末・APM・表計算・更新画面の高密度な業務画面へ一瞬で切り替えるステルスジョークツール。7画面切替（F1〜F7）、ミニゲーム（F8）、Boss Guard（F9）、日英切替。ポータブルでインストール不要、Native AOT採用。">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="ちりり工房（chilili kobo）">
@@ -50,19 +50,22 @@
           "name": "DefinitelyWorking",
           "operatingSystem": "Windows 10, Windows 11, Windows Server 2016+ (x64)",
           "applicationCategory": "EntertainmentApplication",
-          "softwareVersion": "26.9.19.0",
+          "softwareVersion": "27.1.2.0",
           "inLanguage": "ja",
-          "description": "PC画面上に「高度で複雑な作業を行っている風」のダミー画面を全画面表示するステルスジョークツール。5テーマ切替（F1〜F5）、ステルスUIメニュー、.NET 10 Native AOT採用。",
+          "description": "PC画面を実務ツールに近い高密度な業務画面へ一瞬で切り替えるステルスジョークツール。7画面切替（F1〜F7）、オリジナル無限ランナー（F8）、Boss Guard（F9）、日英切替（F10）、Native AOT採用のポータブル動作。",
           "featureList": [
-            "F1〜F5キーで瞬時に切替可能な5つの偽装作業テーマ（SysAdmin / AI Research / Stonks / DevOps / Quantum Sync）",
-            "エンジニアあるあるネタ満載のリアルタイム・ジョークログ表示",
-            "右下ホバー時のみ出現するステルスUI切替メニュー",
+            "F1〜F7キーで瞬時に切替可能な7種類の本格ワークスペース（CodeWeaver Studio IDE / ブルー系マルチペイン解析端末 / CortexForge AI/GPU監視 / APEX 金融端末 / Stratosphere APM / GridCalc 表計算 / 60FPSシステム更新画面）",
+            "F8キーで遊べる60FPSオリジナル無限ランナー「定時退社ランナー」（集中バリア・業務画面切替時の自動ポーズ）",
+            "F9キーでジョーク文言を無味乾燥なガチ技術・経理用語へ一斉に差し替えるBoss Guardモード",
+            "OS言語の自動判定とF10キーによる日英ワンタッチ切替",
+            "打鍵連動ブースト・動的ウィンドウタイトル偽装・F11ボーダレス全画面・右下ステルス操作ドック",
+            "Hキーで稼働テレメトリ（5指標）の確認と日報風ステータスのワンクリックコピー",
             "外部通信ゼロの完全ローカルダミーデータ生成",
-            ".NET 10 Native AOTによる超高速起動・完全ポータブル・レジストリ不使用"
+            "Native AOTによる超高速起動・完全ポータブル・レジストリ不使用"
           ],
           "url": "https://chililikobo.github.io/definitelyworking.html",
-          "downloadUrl": "https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip",
-          "image": "https://chililikobo.github.io/img/dw-sysadmin.png",
+          "downloadUrl": "https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip",
+          "image": "https://chililikobo.github.io/img/dw-ide.png",
           "author": {
             "@type": "Organization",
             "name": "ちりり工房（chilili kobo）",
@@ -84,7 +87,23 @@
               "name": "PCへのインストールや管理者権限は必要ですか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "不要です。レジストリやシステム領域への書き込みは一切行わず、管理者権限も不要です。USBメモリや任意のフォルダから直接ダブルクリックするだけでご利用いただけます。"
+                "text": "不要です。レジストリやシステム領域への書き込みは一切行わず、管理者権限も不要です。USBメモリや任意のフォルダから直接ダブルクリックするだけでご利用いただけます。アンインストールはフォルダごと削除するだけです。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ZIPに同梱されているDLLは削除してもよいですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "削除しないでください。同梱の libSkiaSharp.dll・libHarfBuzzSharp.dll・av_libglesv2.dll は動作に必須です。DefinitelyWorking.exe と同じフォルダに置いたまま実行してください。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "ミニゲーム（F8）で遊んでいる最中に人が来たら？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "F1〜F7 キーを押せば一瞬で本格業務画面へ戻り、ゲームはその場で自動ポーズされます。ウィンドウが非アクティブになった場合も自動で一時停止します。さらに F9（Boss Guard）でジョーク文言をガチ業務用語へ差し替えられます。"
               }
             },
             {
@@ -100,7 +119,7 @@
               "name": "実際のネットワーク通信や攻撃は行われますか？",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "一切行われません。画面上に流れるログ、IPアドレス、チャート、グラフなどはすべてジョークとして生成されたダミーデータです。外部への不要な通信も発生しませんのでご安心ください。"
+                "text": "一切行われません。画面上に流れるログ、IPアドレス、チャート、板情報などはすべてジョークとして生成されたダミーデータです。外部への不要な通信も発生しませんのでご安心ください。"
               }
             }
           ]
@@ -121,7 +140,7 @@
                 <span class="sticky-cta-title">DefinitelyWorking</span>
             </div>
             <div class="d-flex align-items-center gap-2">
-                <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                     <i class="bi bi-download"></i>無料ダウンロード
                 </a>
                 <a href="#how-to-use" class="btn-v2-secondary">
@@ -131,7 +150,7 @@
         </div>
     </div>
 
-    <!-- 1. ヒーロー ＋ 5タブ画面ショーケース ＋ 信頼バー -->
+    <!-- 1. ヒーロー ＋ 4タブ画面ショーケース ＋ 信頼バー -->
     <header class="hero-v2 text-center">
         <div class="container v2-container">
 
@@ -145,7 +164,7 @@
             <div class="hero-meta-pills mb-4">
                 <span><i class="bi bi-windows"></i>Windows 10 / 11 / Server</span>
                 <span class="hero-meta-dot" aria-hidden="true"></span>
-                <span><i class="bi bi-display"></i>5テーマ切替（F1〜F5）</span>
+                <span><i class="bi bi-display"></i>7画面＋ミニゲーム（F1〜F8）</span>
                 <span class="hero-meta-dot" aria-hidden="true"></span>
                 <span><i class="bi bi-lightning-charge"></i>Native AOT・レジストリ不使用</span>
                 <span class="hero-meta-dot" aria-hidden="true"></span>
@@ -154,7 +173,7 @@
 
             <div class="hero-cta-group">
                 <div class="d-flex justify-content-center gap-3 flex-wrap mb-2">
-                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                     </a>
                     <a href="#how-to-use" class="btn-v2-secondary">
@@ -164,30 +183,27 @@
                 <p class="hero-reassurance mb-0">インストール不要・USBから直接起動OK ／ 外部通信ゼロ ／ <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest" target="_blank" rel="noopener noreferrer" class="text-white-50 text-decoration-underline">GitHub Releases</a></p>
             </div>
 
-            <!-- インタラクティブ 5タブ テーマショーケース -->
+            <!-- インタラクティブ 4タブ 画面ショーケース -->
             <div class="showcase-wrap">
                 <ul class="nav nav-pills v2-tabs mb-3" id="showcaseTabs" role="tablist">
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link active" id="tab-sysadmin" data-bs-toggle="pill" data-bs-target="#pane-sysadmin" type="button" role="tab" aria-controls="pane-sysadmin" aria-selected="true">F1 SysAdmin</button>
+                        <button class="nav-link active" id="tab-ide" data-bs-toggle="pill" data-bs-target="#pane-ide" type="button" role="tab" aria-controls="pane-ide" aria-selected="true">F1 IDE</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-ai" data-bs-toggle="pill" data-bs-target="#pane-ai" type="button" role="tab" aria-controls="pane-ai" aria-selected="false">F2 AI Research</button>
+                        <button class="nav-link" id="tab-recon" data-bs-toggle="pill" data-bs-target="#pane-recon" type="button" role="tab" aria-controls="pane-recon" aria-selected="false">F2 解析端末</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-stonks" data-bs-toggle="pill" data-bs-target="#pane-stonks" type="button" role="tab" aria-controls="pane-stonks" aria-selected="false">F3 Stonks</button>
+                        <button class="nav-link" id="tab-update" data-bs-toggle="pill" data-bs-target="#pane-update" type="button" role="tab" aria-controls="pane-update" aria-selected="false">F7 更新画面</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-devops" data-bs-toggle="pill" data-bs-target="#pane-devops" type="button" role="tab" aria-controls="pane-devops" aria-selected="false">F4 DevOps</button>
-                    </li>
-                    <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="tab-quantum" data-bs-toggle="pill" data-bs-target="#pane-quantum" type="button" role="tab" aria-controls="pane-quantum" aria-selected="false">F5 Quantum Sync</button>
+                        <button class="nav-link" id="tab-runner" data-bs-toggle="pill" data-bs-target="#pane-runner" type="button" role="tab" aria-controls="pane-runner" aria-selected="false">F8 ミニゲーム</button>
                     </li>
                 </ul>
 
                 <div class="tab-content showcase-stage" id="showcaseTabContent">
-                    <div class="tab-pane fade show active" id="pane-sysadmin" role="tabpanel" aria-labelledby="tab-sysadmin">
+                    <div class="tab-pane fade show active" id="pane-ide" role="tabpanel" aria-labelledby="tab-ide">
                         <div class="screenshot-container" onclick="openGallery(0)">
-                            <img src="/img/dw-sysadmin.png" alt="SysAdmin 画面" class="screenshot-img">
+                            <img src="/img/dw-ide.png" alt="CodeWeaver Studio（ダークIDE）画面" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>拡大表示
@@ -195,14 +211,14 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-terminal me-2 text-secondary"></i>SysAdmin モード (F1)</h4>
-                            <p>マトリックスレインとリアルタイムな攻撃検知ログが表示されるハッカー風画面。</p>
+                            <h4><i class="bi bi-code-slash me-2 text-secondary"></i>CodeWeaver Studio (F1)</h4>
+                            <p>アクティビティバー・クリック切替ツリー＆3タブ・差分ガター・ミニマップ・下部ビルド出力を備えたダークIDE画面。</p>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-ai" role="tabpanel" aria-labelledby="tab-ai">
+                    <div class="tab-pane fade" id="pane-recon" role="tabpanel" aria-labelledby="tab-recon">
                         <div class="screenshot-container" onclick="openGallery(1)">
-                            <img src="/img/dw-airesearch.png" alt="AI Research 画面" class="screenshot-img">
+                            <img src="/img/dw-recon.png" alt="ブルー系マルチペイン解析端末画面" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>拡大表示
@@ -210,14 +226,14 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-cpu me-2 text-secondary"></i>AI Research モード (F2)</h4>
-                            <p>AGI学習クラスタ・エポック進行や正気度ロス（Sanity Loss）グラフが流れるAI研究画面。</p>
+                            <h4><i class="bi bi-terminal me-2 text-secondary"></i>マルチペイン解析端末 (F2)</h4>
+                            <p>黒×コバルトブルーの6ペイン構成。打鍵連動CLI・レーダースイープ付き7段中継地図・パケット解析表・逆アセンブリを表示。</p>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-stonks" role="tabpanel" aria-labelledby="pane-stonks">
+                    <div class="tab-pane fade" id="pane-update" role="tabpanel" aria-labelledby="tab-update">
                         <div class="screenshot-container" onclick="openGallery(2)">
-                            <img src="/img/dw-stonks.png" alt="Stonks 画面" class="screenshot-img">
+                            <img src="/img/dw-update.png" alt="システム更新画面" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>拡大表示
@@ -225,14 +241,14 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-graph-up-arrow me-2 text-secondary"></i>Stonks モード (F3)</h4>
-                            <p>高頻度アルゴリズム取引・Quantを模した、高速変動チャートと株価ティッカー画面。</p>
+                            <h4><i class="bi bi-arrow-repeat me-2 text-secondary"></i>システム更新画面 (F7)</h4>
+                            <p>フラットブルー背景に60FPSのチェイシングドット。3秒無操作でマウスカーソルも自動で隠れます。</p>
                         </div>
                     </div>
 
-                    <div class="tab-pane fade" id="pane-devops" role="tabpanel" aria-labelledby="tab-devops">
+                    <div class="tab-pane fade" id="pane-runner" role="tabpanel" aria-labelledby="tab-runner">
                         <div class="screenshot-container" onclick="openGallery(3)">
-                            <img src="/img/dw-devops.png" alt="DevOps 画面" class="screenshot-img">
+                            <img src="/img/dw-runner.png" alt="定時退社ランナー（ミニゲーム）画面" class="screenshot-img">
                             <div class="screenshot-overlay">
                                 <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
                                     <i class="bi bi-zoom-in me-1"></i>拡大表示
@@ -240,23 +256,8 @@
                             </div>
                         </div>
                         <div class="screenshot-description">
-                            <h4><i class="bi bi-hdd-network me-2 text-secondary"></i>DevOps モード (F4)</h4>
-                            <p>炎上サーバーやインターンPC監視、メモリリークや技術的負債メーターを表示。</p>
-                        </div>
-                    </div>
-
-                    <div class="tab-pane fade" id="pane-quantum" role="tabpanel" aria-labelledby="tab-quantum">
-                        <div class="screenshot-container" onclick="openGallery(4)">
-                            <img src="/img/dw-quantumsync.png" alt="Quantum Sync 画面" class="screenshot-img">
-                            <div class="screenshot-overlay">
-                                <span class="badge bg-dark bg-opacity-75 border border-secondary text-white">
-                                    <i class="bi bi-zoom-in me-1"></i>拡大表示
-                                </span>
-                            </div>
-                        </div>
-                        <div class="screenshot-description">
-                            <h4><i class="bi bi-diagram-3 me-2 text-secondary"></i>Quantum Sync モード (F5)</h4>
-                            <p>シュレーディンガーのバグ検知と量子RAMダウンロードを演出するシミュレーション画面。</p>
+                            <h4><i class="bi bi-controller me-2 text-secondary"></i>定時退社ランナー (F8)</h4>
+                            <p>オフライン待機診断画面に偽装した無限ランナー。エスプレッソを3杯集めると「集中バリア」が展開します。</p>
                         </div>
                     </div>
                 </div>
@@ -285,33 +286,49 @@
                 <div class="row g-3 g-md-4">
                     <div class="col-md-6">
                         <div class="bento-card">
-                            <div class="bento-icon"><i class="bi bi-display"></i></div>
-                            <h3>5種類の偽装作業テーマ</h3>
-                            <p><code>F1</code>〜<code>F5</code>キーで SysAdmin / AI Research / Stonks / DevOps / Quantum Sync を一瞬で切替。</p>
+                            <div class="bento-icon"><i class="bi bi-window-stack"></i></div>
+                            <h3>7種類の本格ワークスペース</h3>
+                            <p>IDE・解析端末・AI/GPU監視・金融端末・APM・表計算・更新画面を <code>F1</code>〜<code>F7</code> で瞬時に切替。</p>
                         </div>
                     </div>
 
                     <div class="col-md-6">
                         <div class="bento-card">
-                            <div class="bento-icon"><i class="bi bi-terminal"></i></div>
-                            <h3>リアルタイム・ジョークログ</h3>
-                            <p>「RAMのダウンロード中」など開発者あるあるネタ満載のダミーログがリアルタイムに流れます。</p>
+                            <div class="bento-icon"><i class="bi bi-keyboard"></i></div>
+                            <h3>打鍵連動ブースト</h3>
+                            <p>文字キーを叩くとコード行や表計算のカーソルが進み、APMやログ出力が一時的に加速します。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-controller"></i></div>
+                            <h3>F8 定時退社ランナー</h3>
+                            <p>60FPSのオリジナル無限ランナー。<code>F1</code>〜<code>F7</code> で業務画面へ戻るとその場で自動ポーズ。</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="bento-card">
+                            <div class="bento-icon"><i class="bi bi-shield-check"></i></div>
+                            <h3>Boss Guard・日英切替</h3>
+                            <p><code>F9</code> でジョーク文言をガチ技術・経理用語へ一斉に差し替え。<code>F10</code> で日英を即時切替。</p>
                         </div>
                     </div>
 
                     <div class="col-md-6">
                         <div class="bento-card">
                             <div class="bento-icon"><i class="bi bi-eye-slash"></i></div>
-                            <h3>ステルスUI切替メニュー</h3>
-                            <p>画面右下にマウスをホバーした時だけうっすら出現。周囲に気付かれずスマートに変更できます。</p>
+                            <h3>ステルスドック＆タイトル偽装</h3>
+                            <p>右下ホバーで極薄の操作ドックが出現。ウィンドウタイトルも業務ツール名へ自動で変わります。</p>
                         </div>
                     </div>
 
                     <div class="col-md-6">
                         <div class="bento-card">
-                            <div class="bento-icon"><i class="bi bi-lightning"></i></div>
-                            <h3>Native AOT 超高速ポータブル</h3>
-                            <p>.NETランタイム不要でミリ秒起動。CPU・メモリ負荷は極小で、外部通信も一切行いません。</p>
+                            <div class="bento-icon"><i class="bi bi-clipboard-data"></i></div>
+                            <h3>稼働テレメトリ＆日報コピー</h3>
+                            <p><code>H</code> で擬態稼働時間や偽装打鍵数など5指標を確認し、日報風テキストをワンクリックでコピー。</p>
                         </div>
                     </div>
                 </div>
@@ -333,21 +350,21 @@
                         <div class="step-card">
                             <div class="step-num">01</div>
                             <h3 class="h6 fw-bold text-white mb-2">解凍・起動</h3>
-                            <p class="small text-white-50 mb-0">ZIPを展開し <code>DefinitelyWorking.exe</code> を実行すると全画面でダミー画面が起動します。</p>
+                            <p class="small text-white-50 mb-0">ZIPを展開し、同梱のDLLと同じフォルダのまま <code>DefinitelyWorking.exe</code> を実行します。</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">02</div>
-                            <h3 class="h6 fw-bold text-white mb-2">テーマ切り替え</h3>
-                            <p class="small text-white-50 mb-0">キーボードの <code>F1</code>〜<code>F5</code> キー、または右下のステルス隠しメニューでテーマを変更します。</p>
+                            <h3 class="h6 fw-bold text-white mb-2">画面切り替え</h3>
+                            <p class="small text-white-50 mb-0"><code>F1</code>〜<code>F7</code> で業務画面、<code>F8</code> でミニゲーム、<code>F9</code> でBoss Guard、<code>F10</code> で日英、<code>F11</code> で全画面、<code>H</code> でヘルプ。</p>
                         </div>
                     </div>
                     <div class="col-md-4">
                         <div class="step-card">
                             <div class="step-num">03</div>
                             <h3 class="h6 fw-bold text-white mb-2">即座に終了</h3>
-                            <p class="small text-white-50 mb-0"><code>Alt</code> + <code>F4</code> キーまたは右上の閉じるボタンで瞬時に通常画面へ復帰します。</p>
+                            <p class="small text-white-50 mb-0"><code>Alt</code> + <code>F4</code> キーで瞬時に通常画面へ復帰します。全画面は <code>Esc</code> で解除できます。</p>
                         </div>
                     </div>
                 </div>
@@ -365,7 +382,7 @@
                         <h2 class="h4 fw-bold text-white mb-1"><span class="ib">個人・法人を問わず</span><span class="ib">完全無料で利用可能</span></h2>
                         <p class="small text-white-50 mb-0">インストール不要・二次配布禁止。免責事項にご同意の上、ジョークツールとしてお楽しみください。</p>
                     </div>
-                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking269190.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
+                    <a href="https://github.com/chililikobo/DefinitelyWorking/releases/latest/download/DefinitelyWorking.zip" target="_blank" rel="noopener noreferrer" class="btn-v2-primary">
                         <i class="bi bi-download"></i>無料でダウンロード (ZIP)
                     </a>
                 </div>
@@ -396,7 +413,7 @@
                         </div>
                         <div class="spec-item">
                             <div class="spec-label">配布形態</div>
-                            <div class="spec-value">単体EXE<br><span class="small fw-normal text-white-50">レジストリ不使用</span></div>
+                            <div class="spec-value">ZIP（EXE＋DLL）<br><span class="small fw-normal text-white-50">レジストリ不使用</span></div>
                         </div>
                     </div>
                 </div>
@@ -414,7 +431,7 @@
                             </h3>
                             <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    不要です。レジストリやシステム領域への書き込みは一切行わず、管理者権限も不要です。USBメモリや任意のフォルダから直接ダブルクリックするだけでご利用いただけます。
+                                    不要です。レジストリやシステム領域への書き込みは一切行わず、管理者権限も不要です。USBメモリや任意のフォルダから直接ダブルクリックするだけでご利用いただけます。アンインストールはフォルダごと削除するだけです。
                                 </div>
                             </div>
                         </div>
@@ -422,12 +439,12 @@
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading2">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
-                                    画面表示中にPCの動作が重くなりませんか？
+                                    ZIPに同梱されているDLLは削除してもよいですか？
                                 </button>
                             </h3>
                             <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    重くなりません。DefinitelyWorkingは.NET 10のNative AOT技術を用いてコンパイルされており、極めて軽量かつ効率的な描画処理を行うため、CPUやメモリをほとんど消費しません。
+                                    削除しないでください。同梱の <code>libSkiaSharp.dll</code>・<code>libHarfBuzzSharp.dll</code>・<code>av_libglesv2.dll</code> は動作に必須です。<code>DefinitelyWorking.exe</code> と同じフォルダに置いたまま実行してください。
                                 </div>
                             </div>
                         </div>
@@ -435,12 +452,38 @@
                         <div class="accordion-item">
                             <h3 class="accordion-header" id="faqHeading3">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
-                                    実際のネットワーク通信や攻撃は行われますか？
+                                    ミニゲーム（F8）で遊んでいる最中に人が来たら？
                                 </button>
                             </h3>
                             <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body">
-                                    一切行われません。画面上に流れるログ、IPアドレス、チャート、グラフなどはすべてジョークとして生成されたダミーデータです。外部への不要な通信も発生しませんのでご安心ください。
+                                    <code>F1</code>〜<code>F7</code> キーを押せば一瞬で本格業務画面へ戻り、ゲームはその場で自動ポーズされます。ウィンドウが非アクティブになった場合も自動で一時停止します。さらに <code>F9</code>（Boss Guard）でジョーク文言をガチ業務用語へ差し替えられます。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqHeading4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                    画面表示中にPCの動作が重くなりませんか？
+                                </button>
+                            </h3>
+                            <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    重くなりません。DefinitelyWorkingは.NET 10のNative AOT技術を用いてコンパイルされており、極めて軽量かつ効率的な描画処理を行うため、CPUやメモリをほとんど消費しません。
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="faqHeading5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                    実際のネットワーク通信や攻撃は行われますか？
+                                </button>
+                            </h3>
+                            <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    一切行われません。画面上に流れるログ、IPアドレス、チャート、板情報などはすべてジョークとして生成されたダミーデータです。外部への不要な通信も発生しませんのでご安心ください。
                                 </div>
                             </div>
                         </div>
@@ -448,18 +491,40 @@
                     </div>
                 </div>
 
-                <!-- 更新履歴 -->
+                <!-- 更新履歴（最新1件 ＋ 過去履歴折りたたみ） -->
                 <div>
                     <h2 class="h5 fw-bold text-white mb-3">更新履歴</h2>
                     <div class="changelog-summary-bar">
                         <div class="d-flex align-items-center gap-2 flex-wrap mb-1">
                             <span class="badge-pro">Latest</span>
-                            <span class="badge bg-dark border border-secondary text-white font-monospace">v26.9.19.0</span>
-                            <span class="text-white-50 small">2026.09.19</span>
+                            <span class="badge bg-dark border border-secondary text-white font-monospace">v27.1.2.0</span>
+                            <span class="text-white-50 small">2027.01.02</span>
                         </div>
-                        <p class="small text-white-75 mb-0">
-                            初版公開（ローンチ）。5つのテーマ、ステルスUIメニュー、Native AOTによる軽量動作を実装。
+                        <p class="small text-white-75 mb-2">
+                            大型アップデート。<code>F1</code>〜<code>F7</code> の7画面を実務ツール風の高密度レイアウト（CodeWeaver Studio IDE・マルチペイン解析端末・CortexForge AI/GPU監視・APEX 金融端末・Stratosphere APM・GridCalc 表計算・60FPSシステム更新画面）へ全面刷新。<code>F8</code> オリジナル無限ランナー「定時退社ランナー」（集中バリア・自動ポーズ）、<code>F9</code> Boss Guard、<code>F10</code> 日英切替、<code>H</code> 稼働テレメトリ＆日報風コピー、<code>F11</code> ボーダレス全画面、打鍵連動ブースト、動的タイトル偽装を追加し、全8画面のジョークを強化。金融端末データの同期、表計算の前年比自動再計算、終了時のタイマー停止処理など安定性も改善。
                         </p>
+
+                        <div class="accordion accordion-flush" id="olderChangelogAccordion">
+                            <div class="accordion-item bg-transparent border-0">
+                                <div class="accordion-header" id="olderChangelogHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#olderChangelogCollapse" aria-expanded="false" aria-controls="olderChangelogCollapse">
+                                        <i class="bi bi-clock-history me-2"></i>過去の更新履歴を見る（1件）
+                                    </button>
+                                </div>
+                                <div id="olderChangelogCollapse" class="accordion-collapse collapse" aria-labelledby="olderChangelogHeading" data-bs-parent="#olderChangelogAccordion">
+                                    <div class="accordion-body">
+                                        <ul class="changelog-list mb-0">
+                                            <li class="changelog-item">
+                                                <span class="badge bg-secondary me-2">v26.9.19.0</span> <span class="text-white-50 small">2026.09.19</span>
+                                                <div class="mt-2 ps-1 text-white-75 small">
+                                                    初版公開（ローンチ）。5つのテーマ、ステルスUIメニュー、Native AOTによる軽量動作を実装。
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
